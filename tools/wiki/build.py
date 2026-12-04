@@ -572,7 +572,9 @@ class Builder(WikiNavigation, WikiPresentation):
         renamed={'Заказать зелья':'Покупка благословения',
                  'Potion Petition':'Покупка благословения',
                  'Костяная чешуя':'Доспех костяного дракона',
-                 'Bone scales':'Доспех костяного дракона'}
+                 'Bone scales':'Доспех костяного дракона',
+                 'Размах':'Рассеч+',
+                 'Cleave':'Рассеч+'}
         for old,new in renamed.items():
             if new in pages and old not in pages:
                 pages[old]=dict(text='#REDIRECT [['+new+']]',key='redirect:'+old,kind='redirect')
