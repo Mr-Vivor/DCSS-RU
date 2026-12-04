@@ -4706,6 +4706,7 @@ static string _player_spell_stats(const spell_type spell)
     if (damage_string != "")
     {
         string damage = damage_string;
+        const string max_dam_string = spell_max_damage_string(spell);
 
         if (!max_dam_string.empty())
             damage += localise(" (max ") + max_dam_string + ")";
