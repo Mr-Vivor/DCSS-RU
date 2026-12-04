@@ -731,6 +731,8 @@ const char* potion_type_name(int potiontype)
     case POT_LIGNIFY:           return "lignification";
 
     case POT_MIST:              return "mist";
+    case POT_BERSERK_SAGE:      return "berserk sage";
+    case POT_EXPEDIENCE:        return "expedience";
 
     // FIXME: Remove this once known-items no longer uses this as a sentinel.
     default:
@@ -762,6 +764,9 @@ const char* scroll_type_name(int scrolltype)
     case SCR_VULNERABILITY:      return "vulnerability";
     case SCR_SILENCE:            return "silence";
     case SCR_AMNESIA:            return "amnesia";
+
+    case SCR_FROG:               return "frog";
+    case SCR_PLINKING:           return "plinking";
 #if TAG_MAJOR_VERSION == 34
     case SCR_HOLY_WORD:          return "holy word";
     case SCR_CURSE_WEAPON:       return "curse weapon";
@@ -1603,6 +1608,9 @@ string item_def::name_aux(description_level_type desc, bool terse, bool ident,
         if (!terse && cursed())
             buff << "bound ";
 
+        if (testbits(flags, ISFLAG_CHAOTIC))
+            buff << "chaotic ";
+
         // Don't list unenchantable armor as +0.
         if (identified && !dbname && !qualname && armour_is_enchantable(*this))
             buff << make_stringf("%+d ", plus);
@@ -1831,6 +1839,8 @@ string item_def::name_aux(description_level_type desc, bool terse, bool ident,
     }
 
     case OBJ_TALISMANS:
+        if (!dbname && !basename && testbits(flags, ISFLAG_CHAOTIC))
+            buff << "chaotic ";
         if (is_random_artefact(*this) && !dbname && !basename)
             buff << get_artefact_name(*this, ident);
         else
@@ -2940,6 +2950,7 @@ bool is_good_item(const item_def &item)
         switch (item.sub_type)
         {
         case POT_EXPERIENCE:
+        case POT_EXPEDIENCE:
             return true;
         default:
             return false;
@@ -3140,6 +3151,7 @@ string cannot_read_item_reason(const item_def *item, bool temp, bool ident,
 
         case SCR_SUMMONING:
         case SCR_BUTTERFLIES:
+        case SCR_FROG:
             if (you.allies_forbidden())
                 return "You cannot coerce anything to answer your summons.";
             break;
@@ -3286,7 +3298,7 @@ string cannot_drink_item_reason(const item_def *item, bool temp,
         return "";
 
     // Oni can drink any potion at any time, provided an enemy is nearby.
-    if (you.has_mutation(MUT_DRUNKEN_BRAWLING) && !get_player_attack_targets().empty())
+    if (you.has_mutation(MUT_DRUNKEN_BRAWLING) && !get_player_attack_targets(true).empty())
         return "";
 
     get_potion_effect(ptyp)->can_quaff(&r, true);
@@ -3355,7 +3367,10 @@ bool is_useless_item(const item_def &item, bool temp, bool ident)
         if (god_forbids_item(item, temp))
             return true;
 
-        return !is_throwable(&you, item);
+        if (temp && !form_can_wield())
+            return true;
+
+        return !is_throwable(&you, item, !temp);
 
     case OBJ_ARMOUR:
         if (!can_equip_item(item, temp))

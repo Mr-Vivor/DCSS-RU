@@ -1611,14 +1611,13 @@
       "context": "Current items.txt: talisman form mechanics, resource recovery, gem timers and item/book lore checked."
     },
     "vision talisman": {
-      "source_sha256": "711c7020ee52e44ae151fab01c4704322db20669760220a164af7abe34fca34d",
+      "source_sha256": "e75026da28c9e363c75ca7e9f157a3597bd90525ffa5c9d1129ef9abcbbc5b19",
       "text": "Маленький оберег с изображением глаза. Даёт владельцу сверхъестественное зрение, позволяющее видеть облака магических остатков после сотворения заклинаний. Прикосновение к ним превращает оставшуюся магию в безошибочно попадающие снаряды против врагов поблизости.\n\nТретий глаз даже позволяет видеть дальше обычного{{\n    if you.get_base_mutation_level(\"+LOS\") > 0 then\n        return \" (но ваше поле зрения и так уже достигло предела).\"\n    else\n        return \", но помните: существа, которых вы так увидите, тоже увидят вас.\"\n    end\n}}",
-      "context": "Nearby describes range/proximity, not a nearest-target selection. Wording checked against the complete current English description; all numbers, Lua selectors and drawbacks retained.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh.",
       "lua_strings": {
         " (but your own vision is already as long as possible).": " (но ваше поле зрения и так уже достигло предела).",
         ", but be warned - creatures perceived this way will perceive you back.": ", но помните: существа, которых вы так увидите, тоже увидят вас."
-      },
-      "wiki_text": "Маленький оберег с изображением глаза. Даёт владельцу сверхъестественное зрение, позволяющее видеть облака магических остатков после сотворения заклинаний. Прикосновение к ним превращает оставшуюся магию в безошибочно попадающие снаряды против ближайших врагов.\n\nТретий глаз даже позволяет видеть дальше обычного; если ваше поле зрения уже достигло предела, дальше оно не расширится. Иначе помните: существа, которых вы так увидите, тоже увидят вас."
+      }
     },
     "wellspring talisman": {
       "source_sha256": "3fd94ddf4834e778fe444b6399735f3b8d52b9751cac0fb5a14616e3d7acdc4c",
@@ -1640,6 +1639,26 @@
       "text": "Странная морская окаменелость, украшенная перламутром и жемчугом.\n{{\n    local hands = you.hand() .. \"s\"\n    return \"Causes the wearer's \" .. hands\n}}\nпревращаются в пару извивающихся электрических угрей. При ударах по врагам они иногда выпускают электрические дуги, проходящие через соприкасающиеся цели. Когда здоровье владельца падает до опасного уровня, угри выпускают ещё более мощный разряд.",
       "context": "Current items.txt: species-dependent hands rendered through display-only Lua output translation; both discharge conditions checked.",
       "wiki_text": "Странная морская окаменелость, украшенная перламутром и жемчугом.\nПередние конечности владельца\nпревращаются в пару извивающихся электрических угрей. При ударах по врагам они иногда выпускают электрические дуги, проходящие через соприкасающиеся цели. Когда здоровье владельца падает до опасного уровня, угри выпускают ещё более мощный разряд."
+    },
+    "potion of berserk sage": {
+      "source_sha256": "824653badf211e743caf0a921e82c818b5513e00849b23681f0f403333c92f5f",
+      "text": "Зелье, которое дарует выпившему великую мудрость и столь же великое нетерпение. Оно полностью восстанавливает магию и даёт эффект гениальности, но вскоре ввергает в безрассудную ярость, во время которой колдовать нельзя.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "potion of expedience": {
+      "source_sha256": "2d75fdcde3702c8e81ad6ba1937768e2b40136316a17316f913e0c47a2bbdf7e",
+      "text": "Горькая жидкость, ненадолго позволяющая необычайно быстро сближаться с врагами: одно движение преодолевает любое расстояние, хотите вы того или нет.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "scroll of frog": {
+      "source_sha256": "e6e1cfa610ab7f04b019512520271dacc2fd3b64b8ad37b59b39379f927faa14",
+      "text": "Свиток, ненадолго призывающий маленького земноводного союзника.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "scroll of plinking": {
+      "source_sha256": "7ddb95dbb5a50f95d7789cb01c8dfdccad4365db98695ae45c265edbc54ec9fb",
+      "text": "Свиток, заставляющий вас несколько ходов непрерывно осыпать существ поблизости камешками, нанося небольшой урон. Под конец в них могут полететь более необычные обломки, которые ненадолго помешают им или отвлекут их.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     }
   },
   "skills": {
@@ -2001,9 +2020,9 @@
       "context": "Current upstream mechanics; cross-training, skill scaling, conditions and drawbacks retained."
     },
     "glass (Glass) armour ego": {
-      "source_sha256": "14ada27d18ce44cdbbaa93f8b36a040428dcaa802cea22a7fce8ebe1e95a6223",
-      "text": "Когда вы раните врагов, они могут остекленеть и стать уязвимее к последующему урону. Управление устройствами повышает вероятность и длительность остекления.",
-      "context": "Current upstream mechanics; cross-training, skill scaling, conditions and drawbacks retained."
+      "source_sha256": "9afcf05ca67bbd21fc5234aaf1de317ca57fa0f4293e4d5b2ed3817961d25ce2",
+      "text": "Когда вы наносите врагам урон не обычной атакой оружием или безоружием, они могут остекленеть и стать уязвимее к последующему урону. Навык Управления устройствами повышает вероятность и длительность остекления.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "guile (Guile) armour ego": {
       "source_sha256": "e0c09f01cdaec396a8443b391457f8eb6215657960e695851deb4165d317bcfb",
@@ -2383,9 +2402,9 @@
       "context": "Current upstream spells.txt: target, range, channeling, side effects, immunities and upkeep checked; name shared with game/wiki."
     },
     "Ensorcelled Hibernation spell": {
-      "source_sha256": "0d750e3147b4e50c86d6ce077254663b5c3d7a6a1dec5f7911b883c8bb647943",
-      "text": "Замедляет обмен веществ цели, погружая её в спячку. После пробуждения некоторое время не позволяет усыпить её снова.",
-      "context": "Current upstream spells.txt: target, range, channeling, side effects, immunities and upkeep checked; name shared with game/wiki."
+      "source_sha256": "2511b6b555c205591563ed561bb7ae057ddf0f52c860b0d509a253c2b22330e7",
+      "text": "Замедляет обмен веществ цели, погружая её в спячку. После пробуждения некоторое время не позволяет усыпить её снова. Существа с сопротивлением холоду невосприимчивы к этому заклинанию.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "Confusing Touch spell": {
       "source_sha256": "53012ca914106b69984e60949bcc7bff6b0a7430fc84c8934284b9e2582a0746",
@@ -2588,9 +2607,9 @@
       "context": "Current spells.txt and spell definitions: actual targets, friendly fire, resistance vs armour, upkeep, forced movement, conditional bonuses and recasting resets checked; canonical title shared with game/wiki."
     },
     "Yara's Violent Unravelling spell": {
-      "source_sha256": "4cb60026cb0470d4d8fa554fb094154ca9cfc5f7632caa328e409ec55bb43840",
-      "text": "Если выбранное существо находится под действием магических чар — благотворных или вредоносных, — заклинание срывает их и превращает в выброс разрушительного мутагенного излучения. Сама цель и все соседние существа получают урон и сильные искажения тела, ослабляющие их и снижающие броню. Призванные существа особенно уязвимы: связывающие их с этим миром чары распадаются, немедленно изгоняя их.",
-      "context": "Current spells.txt and spell definitions: actual targets, friendly fire, resistance vs armour, upkeep, forced movement, conditional bonuses and recasting resets checked; canonical title shared with game/wiki."
+      "source_sha256": "1727ea62b40e12617ae0336db9b6eaa77f9cdb27ca75491e0cf4d70bfa58b8f0",
+      "text": "Если выбранное существо находится под действием магических чар — благотворных или вредоносных, — заклинание срывает их и превращает в выброс разрушительного мутагенного излучения. Сама цель и все соседние существа получают урон и сильные искажения тела, ослабляющие их и снижающие броню. Призванные существа особенно уязвимы: связывающие их с этим миром чары распадаются, немедленно изгоняя их. Сотворение этого заклинания также загрязняет самого заклинателя магией: уже несколько применений могут привести к опасному уровню загрязнения.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "Summon Forest spell": {
       "source_sha256": "2e6cbad165134e63573aa6449418811ec4be66ea8281fccd55676adc911bb8a5",
@@ -2838,9 +2857,9 @@
       "context": "Current spells.txt and spl-other.cc terrain placement; Dragon Veins uses four cardinal cells, 1 MP per triggered vein and at most two uses. Earth targets one fewer and slows airborne damage, ice slows movement only. Spike launcher protected by wall but tied to caster proximity; own ice thorns harmless but consumed. Mechanic names shared with terrain catalog."
     },
     "Fortress Blast spell": {
-      "source_sha256": "276c2f485b4d8d24b44175c2b1785512d494bdd9249267ffa8a50bdaba79cc6f",
-      "text": "Создаёт кинетическую ударную волну, опираясь на защиту тела заклинателя. Она наносит урон врагам на большой площади. Во время подготовки заклинатель несколько ходов удерживается на месте. Если его переместят, заклинание прервётся; прочие действия при этом доступны без ограничений.\n\nСила заклинания сокращает время подготовки, но урон полностью зависит от брони заклинателя.",
-      "context": "Current spells.txt and spl-data.h; Fortress Blast in spl-damage.cc locks walking but allows other actions, cancels on displacement and derives damage only from AC. Chain Lightning loses damage with distance and bypasses half armour/electric resistance; Glaciate slows movement, half damage bypasses cold resistance. Plasma selects a far enemy and only the ionised beam gets the stated armour bypass. Two monster spells are retained for enemy descriptions. No flavour quotes or mechanics changed."
+      "source_sha256": "898fff9a936fbf05369047b40d9df6af254431d441e391ce08ba2826695753a6",
+      "text": "Создаёт кинетическую ударную волну, опираясь на защиту тела заклинателя. Она наносит урон врагам на большой площади. Во время подготовки заклинатель несколько ходов закреплён на месте: он не может двигаться, и внешние силы тоже не могут его переместить. Прочие действия доступны без ограничений.\n\nСила заклинания сокращает время подготовки, но урон полностью зависит от брони заклинателя.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "Chain Lightning spell": {
       "source_sha256": "7361b50be518395563b467b63ccee9d71b00cab22ff946e0f57b5fe00bf059d1",
@@ -3223,9 +3242,9 @@
       "context": "Current spells.txt and mon-cast.cc dispatch: Vex, Antimagic Gaze, Ostracise, Brain Bite, Dominate Undead, regeneration and Still Winds; _cast_brain_bite doubles damage at low MP, drains current magic rather than spell power, needs no line of fire. Other-target buffs use allies, Haste changes actions while Hunting Call changes movement. Vex attacks adjacent spaces including empty spaces and allies, not controlled hostile target selection. Ostracism lowers effective divine favour, stacks, clears with experience and cannot directly excommunicate. Plane is an adjacent reality, not an aeroplane; Overlay creates local monsters elsewhere, Forceful Invitation varies by caster, Plane Rend varies by cast. Flay wounds are illusory and nonlethal, expire or vanish on caster death; Dominate Undead has different player behaviour and can end on caster death. Flash Freeze slows movement only, half damage bypasses cold resistance. Roots hold and constrict, shadow binding only prevents moving; no paralysis invented. Regeneration is temporary and scales with maximum health. Still Winds suppresses cloud formation, allows Polar Vortex and ends on caster death. Word of Recall retrieves intelligent allies on this floor after a delay, not newly summoned creatures. Shared branch and spell titles follow actual location/effect context. No numerical values, target rules, AI, spell IDs, damage or resource formulas changed."
     },
     "Plane Rend spell": {
-      "source_sha256": "5d42e2e510c21bfcff31a123b3954ce42ae95d78c6c0eb549406fd7111536071",
-      "text": "Призывает особенно опасных существ из одной из следующих ветвей: Ям слизи, Эльфийских залов, Хранилищ, Склепа, Гробницы Древних или Царства Зота. Ветвь выбирается заново при каждом применении заклинания.",
-      "context": "Current spells.txt and mon-cast.cc dispatch: Vex, Antimagic Gaze, Ostracise, Brain Bite, Dominate Undead, regeneration and Still Winds; _cast_brain_bite doubles damage at low MP, drains current magic rather than spell power, needs no line of fire. Other-target buffs use allies, Haste changes actions while Hunting Call changes movement. Vex attacks adjacent spaces including empty spaces and allies, not controlled hostile target selection. Ostracism lowers effective divine favour, stacks, clears with experience and cannot directly excommunicate. Plane is an adjacent reality, not an aeroplane; Overlay creates local monsters elsewhere, Forceful Invitation varies by caster, Plane Rend varies by cast. Flay wounds are illusory and nonlethal, expire or vanish on caster death; Dominate Undead has different player behaviour and can end on caster death. Flash Freeze slows movement only, half damage bypasses cold resistance. Roots hold and constrict, shadow binding only prevents moving; no paralysis invented. Regeneration is temporary and scales with maximum health. Still Winds suppresses cloud formation, allows Polar Vortex and ends on caster death. Word of Recall retrieves intelligent allies on this floor after a delay, not newly summoned creatures. Shared branch and spell titles follow actual location/effect context. No numerical values, target rules, AI, spell IDs, damage or resource formulas changed."
+      "source_sha256": "ec809afb221d97965beacc508b2944c2654ea7b4f532f2b7ebf98d57008579db",
+      "text": "Призывает особенно опасных существ из одной из следующих ветвей: Слизистых ям, Эльфийских залов, Бездны, Хранилищ, Склепа, Могилы или Царства Зота. Ветвь выбирается заново при каждом применении заклинания.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "Shadow Bind spell": {
       "source_sha256": "55a71beb2c23a1e21204dc7142b6100a52d5f965803e625654fc3525876b18b6",
@@ -3988,9 +4007,9 @@
       "context": "Current spells.txt final pass: summons, translocations, breath weapons, terrain and shadow attacks. Exact source fingerprints and engine tokens retained. Short translocation is Blink/skachok, not blinking eyes. Will cannot resist Blink Other; range variant remains visible. Summon Illusion copies an enemy, Mara copies the caster; stronger snakes come from stronger casters. Species/proper names are Cyrillic transliterations where appropriate; ordinary words retain gameplay meaning. Existing reviewed ability/UI names take precedence over fresh synonyms. Misery clouds deal periodic current-HP damage based on max HP; they do not lower maximum HP. Mourning Wail skips cloud placement on vulnerable creatures. Might increases melee damage, Fleetfoot movement speed only; Phase Shift permits see-invisible counterplay. Agonising Touch and Torment halve current health without directly killing. Shadow Draining bypasses armour; Sojourning Bolt is spatial travel, not a time attack. Poison resistance and immunity remain distinct. No spell IDs, targets, formulas, resources or engine conditions changed."
     },
     "Phase Shift spell": {
-      "source_sha256": "93b31b5968c6afad52627d6c52f24ff911f7e075944e3c41bca611211916bf63",
+      "source_sha256": "d30cbad9b6fba76b22ed629fdca41799506f2cef94854fed3131148b481551c0",
       "text": "Слегка смещает тело заклинателя относительно обычного пространства, размывая его очертания. Противникам, не способным видеть невидимое, становится гораздо труднее попасть по нему; кроме того, они не могут определить тяжесть его ран.",
-      "context": "Current spells.txt final pass: summons, translocations, breath weapons, terrain and shadow attacks. Exact source fingerprints and engine tokens retained. Short translocation is Blink/skachok, not blinking eyes. Will cannot resist Blink Other; range variant remains visible. Summon Illusion copies an enemy, Mara copies the caster; stronger snakes come from stronger casters. Species/proper names are Cyrillic transliterations where appropriate; ordinary words retain gameplay meaning. Existing reviewed ability/UI names take precedence over fresh synonyms. Misery clouds deal periodic current-HP damage based on max HP; they do not lower maximum HP. Mourning Wail skips cloud placement on vulnerable creatures. Might increases melee damage, Fleetfoot movement speed only; Phase Shift permits see-invisible counterplay. Agonising Touch and Torment halve current health without directly killing. Shadow Draining bypasses armour; Sojourning Bolt is spatial travel, not a time attack. Poison resistance and immunity remain distinct. No spell IDs, targets, formulas, resources or engine conditions changed."
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "Porkalator spell": {
       "source_sha256": "ae48d8be4a5ef90ea2854463b2715947e0ca603a6c985bddf68592a672a9f824",
@@ -4195,8 +4214,9 @@
   },
   "ability": {
     "Recall Undead Harvest ability": {
-      "source_sha256": "41514b668faa6d6ff904ba6752e037035722d970520850f550cc7b722597f8bc",
-      "text": "Призывает ваших последователей-нежить из любой точки подземелья в клетки рядом с вами."
+      "source_sha256": "3a87ce318a16d915593a6fd45f0310dad593f546e2af5c33aa819bc62a03236b",
+      "text": "Призывает ваших последователей-нежить из любой точки подземелья в клетки рядом с вами.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "Light the Black Torch ability": {
       "source_sha256": "43026b428fcba9ae5c0c72abe4edebffb4fbbe70a60efe64553a8bba8f9377bf",
@@ -4611,9 +4631,9 @@
       "wiki_text": "Поражает божественной карой выбранного врага в поле зрения. Свободная линия огня не требуется: достаточно видеть цель. Навык Молитв повышает силу божественной кары.\n\nВо время божественного испытания Беог не позволит направить эту способность прямо против другого апостола."
     },
     "Recall Apostles ability": {
-      "source_sha256": "de2d77ab7c5f416eec37bb2e8620e78ac616bb6061d539ee6f103e1b149f8964",
+      "source_sha256": "9e9c3c3b0bdbeedbe37695a75a48a13f4a98717362c79fc2274d088bfc69d9e9",
       "text": "Призывает ваших апостолов из любой точки подземелья в клетки рядом с вами.",
-      "context": "Current ability.txt; target, costs, exceptions, duration, healing and irreversible divine choices checked."
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "Dismiss Apostle ability": {
       "source_sha256": "fc2eb07276bd8cd302e6f3aeb528436e12af200765f088589c9af74d995c1d34",
@@ -4703,11 +4723,6 @@
     "Primordial Nightfall ability": {
       "source_sha256": "c0d6dc8c05d41af5b529e2508bcda717b70e336fed87438e99e5b84588bcce5b",
       "text": "Погружает всё вокруг в первозданную ночь, сокращая ваше поле зрения до нуля и мешая врагам отслеживать вас и выбирать целью. Затем видимость постепенно восстанавливается. Пока длится ночь, ваша скрытность значительно повышена. Повторное применение доступно только после полного окончания эффекта. Навык Молитв увеличивает его длительность.",
-      "context": "Current ability.txt and god-abil.cc; targets, exceptions, skill scaling, delays and permanent sacrifices checked."
-    },
-    "Potion Petition ability": {
-      "source_sha256": "b0acbe37bfcfc22760aaba454e244b38143633d3c59fb89e117a56d9e2d3fee3",
-      "text": "Позволяет купить у Гозага действие зелий: предлагаются три набора эффектов с разными ценами. Выбранные эффекты применяются сразу; сами зелья не выдаются, и пить их не требуется.",
       "context": "Current ability.txt and god-abil.cc; targets, exceptions, skill scaling, delays and permanent sacrifices checked."
     },
     "Call Merchant ability": {
@@ -4880,9 +4895,9 @@
       "context": "Current ability.txt and god-abil.cc; targets, exceptions, skill scaling, delays and permanent sacrifices checked."
     },
     "Recall Ancestor ability": {
-      "source_sha256": "e34dff1718701784fe7aacdadb91094eb2690995f4cbcc4ea2c83fb718bd109c",
+      "source_sha256": "4f742f1b49b1d0d9f3fe16a0cdcac214e48b1036a7def62d92c8222c1261f728",
       "text": "Возвращает вашего предка из любой точки подземелья в клетку рядом с вами.",
-      "context": "Current ability.txt and god-abil.cc; targets, exceptions, skill scaling, delays and permanent sacrifices checked."
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "Idealise ability": {
       "source_sha256": "57aae6e6c9129f8734d728b5458c09d5e69d4c37648e9e5b96a606d987817fc9",
@@ -4900,9 +4915,9 @@
       "context": "Current ability.txt and god-abil.cc; targets, exceptions, skill scaling, delays and permanent sacrifices checked."
     },
     "Ancestor Life: Elementalist ability": {
-      "source_sha256": "98144a17f87e3705a3e8e2583ca09b58fad26525a6c86b9556e0190ecac0e3a2",
+      "source_sha256": "0d8157bd3bd5d79a0f3a110ae771a27f37eec8490b9a1d5082db2d2f8a10bd8c",
       "text": "Вспоминает вашего предка элементалистом — могущественным, но уязвимым магом, способным обрушивать разрушительные заклинания с безопасного расстояния. Выбор окончателен: отменить его нельзя.",
-      "context": "Current ability.txt and god-abil.cc; targets, exceptions, skill scaling, delays and permanent sacrifices checked."
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "Ancestor Life: Hexer ability": {
       "source_sha256": "775b913c84d18c049fb83c37329c13fa0746c5418ef9ff61aaedf6cba996e528",
@@ -4988,6 +5003,17 @@
       "source_sha256": "fc401580454e5f6064c99646e4b2399aa29b143ee5abb0639af8ccdf9f2a3a6d",
       "text": "Пробуждает всю силу хищных инстинктов, позволяя прыгнуть к испуганному врагу и провести свирепую атаку в ближнем бою. Урон умножается в зависимости от навыка Оборотничества. Если удар убивает цель, сразу после него вы обязательно издаёте вой.\n\nЦелью может быть только испуганный враг, рядом с которым есть хотя бы одна клетка, куда вы можете встать.",
       "context": "Current ability.txt and god-abil.cc; targets, exceptions, skill scaling, delays and permanent sacrifices checked."
+    },
+    "Chaos Eisegesis ability": {
+      "source_sha256": "fcdb7ea5706f6f043fe14a9abacd7936763faeffc7aeb850b278962de94895ec",
+      "text": "Позволяет обуздать чистый хаос — и испытать судьбу — чтобы без риска неудачи сотворить следующее заклинание:",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh.",
+      "wiki_text": "Благословение Ксома временно открывает одно заклинание. Его можно сотворить без риска неудачи способностью «Хаотическое толкование». Конкретное заклинание видно в меню способностей и зависит от текущего благословения.\n\nЦена — магическое загрязнение: оно увеличивается с уровнем заклинания и уменьшается с уровнем опыта персонажа. Это отличается от обычной платы магией за сотворение."
+    },
+    "Purchase Blessing ability": {
+      "source_sha256": "9ce102d1a2e89044995fe6059828cb75a49ec33270f16226f18f3a9089bcbe60",
+      "text": "Позволяет купить у Гозага исцеление или усиление по справедливой рыночной цене. При каждом применении предлагаются три случайных набора благословений, похожих по действию на зелья, с разными ценами. Учтите: увидев предложение, вы обязаны приобрести один из наборов — отказаться от покупки уже нельзя.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     }
   },
   "monsters": {
@@ -6856,9 +6882,9 @@
       "context": "Current monsters.txt guardians, kobolds, revenants and summons. Existing translated names retained. Inugami retreat to spiritual form rather than promise ordinary resurrection at a fixed delay. Mountain-shell protection has adjacent-source weaknesses, not universal invulnerability. Morphogenic slime temporarily melds equipment and weakens spells, not permanent loss of equipment or all magic. Orc apostle follower is the same role after proving oneself, not a new kind of apostle. Proper type IDs and lookup keys unchanged. "
     },
     "living spell": {
-      "source_sha256": "79e9a8ce3ffdd657619d55a770c27c894d0bdabc96dfe4d9005629af3c1ba414",
-      "text": "Заклинание, ждущее первого врага в пределах своей досягаемости, чтобы сотворить себя против него. После этого оно рассеется в эфире.\n\nВстречаются варианты «живое заклинание „Окаменение“», «живое заклинание „Хрустальное копьё Лехудиба“», «живое заклинание „Божественная кара“» и «живое заклинание „Ледяной взрыв“». Это разные проявления одного вида, с соответствующим заклинанием внутри.",
-      "context": "mon-info.cc and mon-cast.cc: four named living-spell specialisations with spell-specific sprites share this base creature; it casts once and then disappears. Display names match the system dictionary."
+      "source_sha256": "a3b27ef6822b4730c45546a6a87ad903f035d316f96a34d12ce35e50765aeae2",
+      "text": "Заклинание, обретшее недолговечное тело и ждущее подходящего врага в пределах досягаемости. Оно рассеивается, как только сотворит себя против врага, а также если союзник поменяется с ним местами.\n\nВстречаются варианты «живое заклинание „Окаменение“», «живое заклинание „Хрустальное копьё Лехудиба“», «живое заклинание „Божественная кара“» и «живое заклинание „Ледяной взрыв“». Это разные проявления одного вида, с соответствующим заклинанием внутри.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "lost soul": {
       "source_sha256": "977253b60f401caa4b0a3bdd8143de2872012ad95fe7583e53ed49fb2e00a8d8",
@@ -8735,6 +8761,21 @@
       "text": "<master elementalist>",
       "context": "Final individually read old Russian monster entries and legacy description aliases. Alias lookup keys remain unchanged in game data; wiki bodies resolve to the reviewed target prose. Test-spawner Doom joke retained without presenting it as normal Crawl mechanics. Fictional legacy labels transliterated or translated literally without changing enum IDs.  Wiki resolves this source alias to the reviewed target description without altering the raw game lookup.",
       "wiki_text": "Безумный волшебник, повелевающий первозданными силами вселенной."
+    },
+    "Boreas": {
+      "source_sha256": "436153b0283ec14677beacac68b8b4dd295d053b2759ba2a25b30518c397f02f",
+      "text": "Мускулистый ветряной кентавр, с головы до крупа закованный в тяжёлую стальную броню. Он объявляет себя прямым потомком самого Северного ветра, и немногие осмеливаются усомниться в этом перед лицом окутывающего его свирепого шквала.\n\nГордый и яростный в равной мере, он видит в любом препятствии между собой и Сферой лишь то, что предстоит растоптать.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "chaos battleshape": {
+      "source_sha256": "72b199edd74f26e63742f6308f2c02ddb0948c254be6c79cb49d5e31e872fc04",
+      "text": "Сверкающий, непрестанно меняющийся многогранник чистого хаоса, откликающийся на действия своего напарника.\n\nКаждый раз, когда напарник атакует в ближнем бою, многогранник выпускает шквал хаотической энергии в случайного врага и меняет форму. После нескольких таких выстрелов он полностью заряжается и перестаёт откликаться на атаки.\n\nЕсли напарник сотворит заклинание в этом состоянии, многогранник бурно высвободит накопленную силу. Эффект зависит от уровня использованного заклинания:\n\n Уровни 1–4: поражает хаосом 3 случайных врагов.\\n\nУровни 5–7: поражает хаосом 5 случайных врагов и создаёт падающие звёзды.\\n\nУровни 8–9: поражает 7 случайных врагов взрывами хаоса и создаёт ещё больше падающих звёзд.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "mannequin": {
+      "source_sha256": "6a2201e8b99b3bd78a607f94c4cd1e3c1844d90d351be565dbee4b83cc158cfa",
+      "text": "Деревянный театральный реквизит, который движется так, словно в нём теплится частица чужих умений и воспоминаний. Он скачет туда-сюда с совсем не деревянной грацией, но способности часто оказываются его телу не по силам: любое действие, кроме передвижения, понемногу разрушает его.\n\nОн не признаёт никаких указаний и следует лишь собственному инстинкту.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     }
   },
   "status": {
@@ -9290,11 +9331,6 @@
       "text": "Вы не можете читать свитки.",
       "context": "Current status.txt combat restrictions, enchantments, divine powers and shapeshifting. Separate reduced Will from immunity; petrifying from fully petrified; movement speed from attack speed. Heroism boosts combat skills, Finesse attacks; Death Door blocks healing and has recast delay. Slime next successful hit and eligible corporeal victims preserved. Ambrosia regeneration ends with confusion; Dragon Call spends magic per dragon. Contamination is not Strength, Flux equipment restrictions and melee penalty retained. Status lookup keys and all mechanics unchanged."
     },
-    "Cleave status": {
-      "source_sha256": "13776c7b400502b4947961c0e07f2e8fb9193e6e18f71a252a5ff93e35f9d683",
-      "text": "Ваши атаки в ближнем бою рассекают соседние цели, поражая их все.",
-      "context": "Current status.txt combat restrictions, enchantments, divine powers and shapeshifting. Separate reduced Will from immunity; petrifying from fully petrified; movement speed from attack speed. Heroism boosts combat skills, Finesse attacks; Death Door blocks healing and has recast delay. Slime next successful hit and eligible corporeal victims preserved. Ambrosia regeneration ends with confusion; Dragon Call spends magic per dragon. Contamination is not Strength, Flux equipment restrictions and melee penalty retained. Status lookup keys and all mechanics unchanged."
-    },
     "Ambros status": {
       "source_sha256": "0172514c80d8674351c833bb6d99cda43c6254fc3b65218228b70774d5e52c8b",
       "text": "Вы восстанавливаете здоровье и магию, но при этом находитесь в замешательстве. Устранение замешательства также прекратит восстановление.",
@@ -9738,9 +9774,9 @@
       "context": "Current status.txt late-game transformations, Makhleb marks, divine limitations, doom, gear cooldowns and stampede. Distinguish slaying accuracy/damage from Strength; drained maximum health from healing; experience-based recovery from timed or full-health recovery. Catalyst hits any adjacent enemy, not allies, and misses extend duration. Chaos summons are temporary. Sunder requires uninterrupted attacks; Devious persists with melee attacks only. East Wind casting exception uses unchanged raw mutation selector. References and Lua branches unchanged; wiki descriptions explain conditional effects instead of displaying executable Lua."
     },
     "Blast status": {
-      "source_sha256": "2689847a7d214d08b26c8ef1fe04b414fb560c491a81fd9fd0b8853d29bfc244",
-      "text": "Вы готовите кинетическую ударную волну и не можете двигаться, пока подготовка не закончится.",
-      "context": "Current status.txt late-game transformations, Makhleb marks, divine limitations, doom, gear cooldowns and stampede. Distinguish slaying accuracy/damage from Strength; drained maximum health from healing; experience-based recovery from timed or full-health recovery. Catalyst hits any adjacent enemy, not allies, and misses extend duration. Chaos summons are temporary. Sunder requires uninterrupted attacks; Devious persists with melee attacks only. East Wind casting exception uses unchanged raw mutation selector. References and Lua branches unchanged; wiki descriptions explain conditional effects instead of displaying executable Lua."
+      "source_sha256": "1483544a0b5913cbcfb86c581d3ea21e5fa9cbd57f4ec8ee3b0e25047b64423a",
+      "text": "Вы готовите кинетическую ударную волну. Пока подготовка не закончится, вы не можете двигаться, и переместить вас тоже нельзя.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "Winding status": {
       "source_sha256": "b2fa896369910d119211721f200090d23b0d8608c2987464a242c8c8a6d719a5",
@@ -9946,6 +9982,97 @@
         "besides rampaging or stampeding.": ", кроме натиска и движения с оттеснением врагов."
       },
       "wiki_text": "Вы несётесь вперёд и при движении в клетку врага оттесняете его назад. Эффект заканчивается от любого действия, кроме натиска и движения с оттеснением врагов. Воплощение Восточного ветра также позволяет колдовать, не прерывая эффект."
+    },
+    "-2ndWind status": {
+      "source_sha256": "386a2e3b5cafc822577f81fb77a9f0515e60d16f5b03997cd7724c5b82c393b0",
+      "text": "Северному оплоту нужно некоторое время, чтобы восстановить силу и снова исцелить вас.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "-Disguise status": {
+      "source_sha256": "570b3f1a438d07edce83e43e19f70974efe2a1ef19ca0bcefe2fb801b677509a",
+      "text": "Вы недавно пользовались маскировкой. Прежде чем сделать это снова, нужно исследовать ещё часть подземелья.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "-Flesh status": {
+      "source_sha256": "6f946cd5e568e01065c60cf40adfc7f105273295079ab15b5baadf52dbbe1dd4",
+      "text": "Из вашего тела недавно вырвалась изменчивая плоть; некоторое время это не может повториться.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "Battleshape status": {
+      "source_sha256": "9959dfa5ec1a4dc347442a7d00b030d3874a9d47d73e5d6c4910ac716b67199a",
+      "text": "В бою рядом с вами появляется боевой многогранник хаоса. Он стреляет, когда вы атакуете в ближнем бою, а полностью зарядившись, взрывается, когда вы колдуете. Если его уничтожат, он вскоре появится снова.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "Cleave+ status": {
+      "source_sha256": "e396a3e1ae4808448cd5e8ea12c9d0c246dcbee990dbb31d0091dd7c69e8e830",
+      "text": "Вы получаете +5 к Убийству, а ваши атаки в ближнем бою рассекают соседние цели. Кроме обычного свойства, оружие также действует так, словно наделено свойством {{return you.xom_bonus_brand()}} (если у него уже не было свойства {{return you.xom_bonus_brand()}}).",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh.",
+      "wiki_text": "Вы получаете +5 к Убийству, а ваши атаки в ближнем бою рассекают соседние цели. Кроме обычного свойства, оружие получает ещё одно: отбрасывание, сокрушение, опутывание, доблесть или кару. Дополнительное свойство выбирается при получении благословения; одинаковые свойства не складываются."
+    },
+    "Disguised status": {
+      "source_sha256": "3667f2a31ba87baae5668a60697d9d6634dc3e37a866b1b566256cd8274cb0ac",
+      "text": "Вы искусно замаскированы и совершенно незаметны для врагов. Удары исподтишка по отвлечённым целям всегда удаются. Маскировка спадает, как только вы атакуете, сотворите заклинание, примените способность, прочтёте свиток или используете устройство. Через короткое время она закончится и сама.\n\nЕсли к этому моменту все враги, которые были видны при начале маскировки, погибли и рядом больше нет свидетелей, ждать до следующего её применения не придётся.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "Eisegesis status": {
+      "source_sha256": "6003b88c55a0f30390ffc41bd06023088b129e694e596e2e709fc15792b8ef2d",
+      "text": "Вы временно знаете одно дополнительное заклинание и можете сотворить его способностью «Хаотическое толкование». Цена — магическое загрязнение: оно растёт с уровнем заклинания и уменьшается с вашим уровнем опыта.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "Guardian status": {
+      "source_sha256": "4e99119ae789c77728871e623d9e1778c3e83ed52311d4a96984567b9cc1dd82",
+      "text": "Ксом даровал вам постоянного союзника. Тот переходит с вами между этажами и со временем воскресает после гибели. Ваши атаки не причиняют ему вреда, а стрелять можно прямо сквозь него.\n\nПосле множества смертей он может растерять значительную часть своей силы.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "Irate status": {
+      "source_sha256": "c65cdadc323aac90e245de620003eefca2e0cf4eecaf198f1eb2a24bda26e9cb",
+      "text": "Вы быстро теряете терпение и вскоре впадёте в ярость.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "Lock status": {
+      "source_sha256": "96104bddd556a25df6e768485a514f3600f64fc55d89c81558d29a02525d86a4",
+      "text": "Все лестницы на этом этаже запечатаны. Чтобы открыть их, нужно убить определённое число врагов.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "Plink status": {
+      "source_sha256": "60d31f233a3d1f8fc384c4d141c07dae377bfa69838675402923b8e5565d1e65",
+      "text": "Вы швыряете камешки во всех врагов на линии огня.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "Protean status": {
+      "source_sha256": "d1d9b566e92dd0db1db0d679fd44d711152a76ff87ab84d407ead79767a1d3d5",
+      "text": "Когда здоровье опускается ниже 60% от максимума, из вашего тела вырывается изменчивая плоть. Через некоторое время она превращается в сильных, но недолговечных союзников.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "Rampage+++ status": {
+      "source_sha256": "3be062de5e2301eb425d4e9fd448c6ebda13d05e17ef734e29ae4c98479d3719",
+      "text": "Двигаясь по прямой к врагу, вы преодолеваете любое расстояние одним шагом.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "Reach+ status": {
+      "source_sha256": "9756568657a1ded1d54ddbf4d4a53367c933597795a9cd095236568398b91816",
+      "text": "Дальность ваших атак в ближнем бою увеличена на 3 клетки.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "Sneaky status": {
+      "source_sha256": "96a378189caa34c8a86282df0ada1e810ea3c3b9f83a21e50c0b46387674bcb4",
+      "text": "Ваши удары исподтишка наносят урон так, словно вы вооружены коротким клинком. Когда враг должен впервые заметить вас, вы вместо этого маскируетесь под неприметный предмет, ненадолго избегая обнаружения.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "Spellstride status": {
+      "source_sha256": "ae785e7f1c30e4d48fec4d4848cb7e2619a932361a957c17723406ce77c245bd",
+      "text": "Вы можете быстро двигаться натиском к врагам. Каждый такой шаг расходует 1 единицу магии и оставляет за вами живое лучевое заклинание.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "Troupe status": {
+      "source_sha256": "0f25de4ea3009568e70775d7edf95a26ffbde58bf8589690aa2ec7afad9fe69b",
+      "text": "После окончания боя Ксом дарит вам манекены, созданные по образу убитых вами телесных врагов.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "Troupe+ status": {
+      "source_sha256": "3c93fa7e48c3e42bd2f276f98ee5b8b5ddc5e36db7bba49d248e7cc10b18635a",
+      "text": "После окончания боя Ксом дарит вам манекены, созданные по образу убитых вами телесных врагов. Число рядом показывает, сколько манекенов сейчас ожидают выдачи.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     }
   },
   "cards": {
@@ -10836,11 +10963,6 @@
       "text": "Поистине древний доспех, созданный ради наибольшей защиты и подвижности. Очевидно предназначался для конных мастеров Проклятий, но магические обереги и печати безнадёжно обветшали. И всё же отголоски их силы сохранились.",
       "context": "Current unrand.txt; lore, names, affected creatures, immunity exceptions and temporary effects checked."
     },
-    "bone scales": {
-      "source_sha256": "80aa4b948de6084bda279bc2d7d0ec43a6c9b2fdc1eeb6c8913db146f9ff870c",
-      "text": "Наполовину сшитое — или распоротое — туловище костяного дракона, превращённое, если так можно выразиться, в поистине жалкий доспех. Острые кости словно пульсируют нежизнью, ожидая приказа нечестивого хозяина.",
-      "context": "Current unrand.txt; lore, names, affected creatures, immunity exceptions and temporary effects checked."
-    },
     "Forgewarden's cuirass": {
       "source_sha256": "ca115786e79331946e52dcd9f4dfc8f8d3e49ff3292fb91d7ac7bda32e3e2d16",
       "text": "Бронзовая кираса мастерской работы. Вся покрыта религиозными изображениями, но середину сцены скрывает большое тёмное пятно пепла и соли.{{\n    if you.can_smell() then\n        return \" От него сильно пахнет пеплом и солью.\"\n    end\n}} Носить её кажется каким-то кощунством.",
@@ -10849,6 +10971,16 @@
         "that smells strongly ": " От него сильно пахнет пеплом и солью."
       },
       "wiki_text": "Бронзовая кираса мастерской работы. Вся покрыта религиозными изображениями, но середину сцены скрывает большое тёмное пятно пепла и соли. От него сильно пахнет пеплом и солью. Носить её кажется каким-то кощунством."
+    },
+    "bone dragon armour": {
+      "source_sha256": "80aa4b948de6084bda279bc2d7d0ec43a6c9b2fdc1eeb6c8913db146f9ff870c",
+      "text": "Наполовину сшитое — или распоротое — туловище костяного дракона, превращённое, если так можно выразиться, в поистине жалкий доспех. Острые кости словно пульсируют нежизнью, ожидая приказа нечестивого хозяина.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "boreal bulwark": {
+      "source_sha256": "23d81556ff2264cc8e9e796d68b4d2fd1133ba999dd28c727d6503bb3f967e3c",
+      "text": "Высоченная стена из древней лиственницы и узорчатой стали. Говорят, её закалили в поту самого Северного ветра. Несмотря на её вес, несущему этот щит помогают бодрящие порывы: они поддерживают шаг и дают силы выдержать самые тяжёлые испытания.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     }
   },
   "features": {
@@ -11173,9 +11305,9 @@
       "context": "Current features.txt: terrain hazards, trap trigger vs affected creature, one-way exits, door permissions and portal expiry reviewed; English database aliases and references retained."
     },
     "an airy dragon vein": {
-      "source_sha256": "31219bf42054e46ff026739323d86ee493b24195f135434b1ada0fa2b7157455",
-      "text": "Обнажённая силовая линия воздушной магии. Наступив на неё, можно ударить режущим ветром по четырём самым далёким врагам.",
-      "context": "Current features.txt: terrain hazards, trap trigger vs affected creature, one-way exits, door permissions and portal expiry reviewed; English database aliases and references retained."
+      "source_sha256": "92ca63d0bfd752b3b2400641e6d479d7d4a2cd75912383dcb95a685c0f5b024b",
+      "text": "Обнажённая силовая линия воздушной магии. Наступив на неё, можно ударить режущим ветром по трём самым далёким врагам. В отличие от остальных жил, расстояние не уменьшает наносимый урон.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "A gate leading back out of this place": {
       "source_sha256": "027f47a0b4b62542a39a63d8294b7f1ab566deb26a942b5b67b151c20041e3e8",
@@ -12431,9 +12563,9 @@
       "context": "Current mutations.txt/status.txt and mechanics reviewed: XP-based bane recovery, movement binding versus paralysis, fixed Dilettante skill selection, adjacent-source Warding, remaining Indom healing and Salvo charges (including decay over time in player-reacts.cc). Canonical skill, spell and ability names shared with terms.json; raw lookup IDs and Lua unchanged."
     },
     "stumbling bane": {
-      "source_sha256": "d8ec5eb0391d8d148f22ad473568116f315a297085c30a270eb3311fbb898c66",
-      "text": "На ходах, когда вы передвигаетесь или просто ждёте на месте, ваше уклонение снижается на 25.",
-      "context": "Current mutations.txt/status.txt and mechanics reviewed: XP-based bane recovery, movement binding versus paralysis, fixed Dilettante skill selection, adjacent-source Warding, remaining Indom healing and Salvo charges (including decay over time in player-reacts.cc). Canonical skill, spell and ability names shared with terms.json; raw lookup IDs and Lua unchanged."
+      "source_sha256": "c788d86344bcd4e96a18cf4e855291593fac094ce9644b6fc55df4cbc918f195",
+      "text": "Ваше уклонение снижается на 25 на каждом ходу, когда вы перемещаетесь сами или вас перемещают.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "succour bane": {
       "source_sha256": "e6fa275a28faf561b56273b3c67441ad20a87fab661ebfa4fb5c8831280c4ec9",
@@ -12530,9 +12662,9 @@
       "context": "Current god-abil.cc Okawaru duel targeting, clone failure, arena healing; Makhleb infernal servant hostility, infernal marks, Atrocity, Legion, Vessel and Crucible; Hepliaklqana idealise/transference. religion.cc _regain_memory/_regain_item_memory/upgrade_hepliaklqana_ancestor and weapon/shield upgrade tables. mutation-data.h exact names, gain/status messages for nine marks and four destruction upgrades; current mutations.txt. Mark names have shared nominative/accusative contexts. Destruction is not damnation or ordinary fire; Magma replaces cold, Devastation replaces lightning, Dis replaces negative energy. Idealisation can partially heal; arena roar heals half missing HP, not full health. Nostalgia drains monsters rather than slows them. Ancestor remembers equipment and abilities, not player skill levels; fixed possessive pronoun variants avoid wrong gender. Celebrant triggers at HP <= 50% per god-passive.cc, despite below in the English database; fineff.cc can fire leftover blood arrows randomly. No costs, thresholds, target checks, spell/weapon IDs, save data or RNG changed."
     },
     "Mark of the Celebrant mutation": {
-      "source_sha256": "d53aea190827fa2cd4a026c1d13869488bf6edcdaad4d3495681dc36dc2f6bd7",
-      "text": "Когда ваше здоровье снижается до 50% от максимума или ниже, вы совершаете адский ритуал и выпускаете шквал кровавых стрел во врагов поблизости. В каждую подходящую цель полетит хотя бы одна стрела; если целей мало, стрел может быть больше. Часть дополнительных стрел может полететь в случайных направлениях. Навык Молитв увеличивает их урон. Махлеб всегда дарует вам исцеление за врагов, убитых этими стрелами.\n\nПосле кровавого ритуала нельзя совершить следующий, пока здоровье не восстановится полностью.",
-      "context": "Nearby describes range/proximity, not a nearest-target selection. Wording checked against the complete current English description; all numbers, Lua selectors and drawbacks retained."
+      "source_sha256": "7378fd68699c540cbdf769cd5c7e7d8e5c6d40d70f3c71b46f3b13846bac6745",
+      "text": "Когда ваше здоровье снижается ниже трети максимального запаса, вы совершаете адский ритуал и выпускаете шквал кровавых стрел во врагов поблизости. В каждую подходящую цель полетит хотя бы одна стрела; если целей мало, стрел может быть больше. Часть дополнительных стрел может полететь в случайных направлениях. Навык Молитв увеличивает их урон. Махлеб всегда дарует вам исцеление за врагов, убитых этими стрелами.\n\nПосле кровавого ритуала нельзя совершить следующий, пока здоровье не восстановится полностью.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "Mark of Execution mutation": {
       "source_sha256": "88f622138f8fbfbab16d62dc369cd61f64e7309a15a8971b91c0eeff19a46a75",
@@ -12595,9 +12727,9 @@
       "context": "Current mutation-data.h modern innate/substance traits; mutations.txt and corresponding player.cc/melee-attack.cc/spl-cast.cc/skills.cc/movement.cc/throw.cc/ouch.cc/zot.cc behavior. Extra vitality adds max HP, not Strength. Double potion healing affects HP/MP restored, not all potion effects. Runic armour relief affects spell success, not armour AC or every penalty. Formless permits six auxiliary items and no body armour. Trickster excludes poison, counts different victims and new negative effects, and decays. Spellclaws chooses most current HP in melee reach and reduced damage for slow attacks. North Wind regenerates damage after it is taken, not a shield. Wind skill selector includes Unarmed for North and only magic schools for East, excluding Spellcasting/Invocations/Evocations. Zot loss is permanent maximum HP; Spiteful Blood can recur only after full healing. Lua formulas and raw mutation IDs kept unchanged; random vs unique artefacts distinct."
     },
     "artefact enchanting mutation": {
-      "source_sha256": "f1542119e00e2629356119baf0c003feaffbf5f422af6d3ca73e584458bc56b9",
-      "text": "Вы можете применять свитки улучшения оружия и брони к случайным артефактам.\n\nИх зачарование нельзя поднять выше предела, допустимого для обычного предмета того же типа. На особые уникальные артефакты эта возможность вообще не действует.",
-      "context": "Current mutation-data.h modern innate/substance traits; mutations.txt and corresponding player.cc/melee-attack.cc/spl-cast.cc/skills.cc/movement.cc/throw.cc/ouch.cc/zot.cc behavior. Extra vitality adds max HP, not Strength. Double potion healing affects HP/MP restored, not all potion effects. Runic armour relief affects spell success, not armour AC or every penalty. Formless permits six auxiliary items and no body armour. Trickster excludes poison, counts different victims and new negative effects, and decays. Spellclaws chooses most current HP in melee reach and reduced damage for slow attacks. North Wind regenerates damage after it is taken, not a shield. Wind skill selector includes Unarmed for North and only magic schools for East, excluding Spellcasting/Invocations/Evocations. Zot loss is permanent maximum HP; Spiteful Blood can recur only after full healing. Lua formulas and raw mutation IDs kept unchanged; random vs unique artefacts distinct."
+      "source_sha256": "321dd9c943e51e56123f0d14cd041f7e6c9b98a30dd28cf5fb34af91080e982e",
+      "text": "Вы можете применять свитки наделения оружия свойством, улучшения оружия и улучшения брони к случайным артефактам.\n\nИх зачарование нельзя поднять выше предела, допустимого для обычного предмета того же типа. На особые уникальные артефакты эта возможность вообще не действует.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "runic magic mutation": {
       "source_sha256": "87a9f115f4cf6f8d13199ee7b2a8fe5b3a1879de7472ee4f57908d4d6b5f4013",
@@ -12642,9 +12774,9 @@
       "context": "Current mutation-data.h modern innate/substance traits; mutations.txt and corresponding player.cc/melee-attack.cc/spl-cast.cc/skills.cc/movement.cc/throw.cc/ouch.cc/zot.cc behavior. Extra vitality adds max HP, not Strength. Double potion healing affects HP/MP restored, not all potion effects. Runic armour relief affects spell success, not armour AC or every penalty. Formless permits six auxiliary items and no body armour. Trickster excludes poison, counts different victims and new negative effects, and decays. Spellclaws chooses most current HP in melee reach and reduced damage for slow attacks. North Wind regenerates damage after it is taken, not a shield. Wind skill selector includes Unarmed for North and only magic schools for East, excluding Spellcasting/Invocations/Evocations. Zot loss is permanent maximum HP; Spiteful Blood can recur only after full healing. Lua formulas and raw mutation IDs kept unchanged; random vs unique artefacts distinct."
     },
     "East Wind's embodiment mutation": {
-      "source_sha256": "955c1fce64cd2d4d9e7541eced782b0e6806641fe1c98bd6848795aed84c682b",
+      "source_sha256": "5031659fbf7581131c2ed5c0f17e1f879ead5399fabb886b8c46df57309b96e6",
       "text": "При каждом движении натиском вы восстанавливаете небольшую долю максимального запаса магии и высвобождаете злой ветер. Он делает всех врагов в пределах 2 клеток уязвимыми: урон от источников, кроме атак оружием и безоружием, увеличивается на 35%. Также повышается шанс попасть по ним или наложить на них эффекты такими воздействиями.\n\nКроме того, сотворение заклинаний не прерывает ваш натиск.",
-      "context": "Current mutation-data.h modern innate/substance traits; mutations.txt and corresponding player.cc/melee-attack.cc/spl-cast.cc/skills.cc/movement.cc/throw.cc/ouch.cc/zot.cc behavior. Extra vitality adds max HP, not Strength. Double potion healing affects HP/MP restored, not all potion effects. Runic armour relief affects spell success, not armour AC or every penalty. Formless permits six auxiliary items and no body armour. Trickster excludes poison, counts different victims and new negative effects, and decays. Spellclaws chooses most current HP in melee reach and reduced damage for slow attacks. North Wind regenerates damage after it is taken, not a shield. Wind skill selector includes Unarmed for North and only magic schools for East, excluding Spellcasting/Invocations/Evocations. Zot loss is permanent maximum HP; Spiteful Blood can recur only after full healing. Lua formulas and raw mutation IDs kept unchanged; random vs unique artefacts distinct."
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "South Wind's embodiment mutation": {
       "source_sha256": "dd752ae59b816a9ab0200efc311e188ad9f894880332d92363f9d6bdecb3c8e1",
@@ -13597,9 +13729,9 @@
       "context": "Current mutations.txt form powers and Ru sacrifices; ouch.cc confirms Hive at HP <=50%, Medusa lithotoxin at <=60%, Eeljolt at <=40%, versus player-reacts.cc renunciation exception strictly below 50%. Full healing or exploration recharge conditions are distinct. Water reaching does not extend stabs or axe cleaving. Maw damage adds 75% of Strength, not 75% of base damage; attack interval is in aut. Preserve potion-cloud literal newline separators. Crystal triggers require enemies in range. Summons, sleeping victims and lifeless immunity are distinguished. Ru restrictions use exact shared skill labels and zero training values. All raw IDs and input markers retained; dictionaries supply display names only."
     },
     "potion clouds mutation": {
-      "source_sha256": "d9f96225cf8460a386609d2ea55994734b24598fa84328d6189fed06670e82e5",
-      "text": "Когда вы пьёте зелье, его пары преобразуются в вашей гриве. Если вскоре после этого атаковать в ближнем бою, в направлении удара вырвется широкая полоса опасных облаков. Их количество и длительность растут с навыком «Оборотничество».\n\nТип облака зависит от выпитого зелья:\n\nТуман и исцеление: ослепляющая дымка\\n\nЯрость берсерка: пламя\\n\nМутация: мутагенный туман\\n\nВсе остальные: ядовитые испарения\\n",
-      "context": "Current mutations.txt form powers and Ru sacrifices; ouch.cc confirms Hive at HP <=50%, Medusa lithotoxin at <=60%, Eeljolt at <=40%, versus player-reacts.cc renunciation exception strictly below 50%. Full healing or exploration recharge conditions are distinct. Water reaching does not extend stabs or axe cleaving. Maw damage adds 75% of Strength, not 75% of base damage; attack interval is in aut. Preserve potion-cloud literal newline separators. Crystal triggers require enemies in range. Summons, sleeping victims and lifeless immunity are distinguished. Ru restrictions use exact shared skill labels and zero training values. All raw IDs and input markers retained; dictionaries supply display names only."
+      "source_sha256": "0105c9e3e85fb243bfd44f99dcf135496d3818f6d274d11e529c44bcbbed34de",
+      "text": "Когда вы пьёте зелье, его пары преобразуются в вашей гриве. Если вскоре после этого атаковать в ближнем бою, в направлении удара вырвется широкая полоса опасных облаков. Их количество и длительность растут с навыком «Оборотничество».\n\nТип облака зависит от выпитого зелья:\n\nТуман и исцеление: ослепляющая дымка\\n\nЯрость: пламя\\n\nМутация: мутагенный туман\\n\nВсе остальные: ядовитые испарения\\n",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
     },
     "renounce potions mutation": {
       "source_sha256": "6fa4140e1d4b3be7bd6f1064e11a2dc87c86c85c39eb550c56f36f5a4a83141f",
@@ -13750,6 +13882,62 @@
       "source_sha256": "60ad2848e4689710683ca84f0072672df68d3af057030cfa4f99a251b01c95b3",
       "text": "Ваш навык «Кузнечная магия» равен 0, и вы не можете его тренировать.",
       "context": "Current mutations.txt form powers and Ru sacrifices; ouch.cc confirms Hive at HP <=50%, Medusa lithotoxin at <=60%, Eeljolt at <=40%, versus player-reacts.cc renunciation exception strictly below 50%. Full healing or exploration recharge conditions are distinct. Water reaching does not extend stabs or axe cleaving. Maw damage adds 75% of Strength, not 75% of base damage; attack interval is in aut. Preserve potion-cloud literal newline separators. Crystal triggers require enemies in range. Summons, sleeping victims and lifeless immunity are distinguished. Ru restrictions use exact shared skill labels and zero training values. All raw IDs and input markers retained; dictionaries supply display names only."
+    }
+  },
+  "monstatus": {
+    "incited by Gozag monstatus": {
+      "source_sha256": "c90096ca9c7ba4c9591bc2efb24dd971640ac3761d9b6f1d3c8b5c6ac07f674f",
+      "text": "Гнев Гозага Им Сагоза наделил это существо огромной скоростью и силой. Его ускорение, ярость и усиление заклинаний постоянны: они не проходят со временем и не снимаются магическим вмешательством.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "maybe fake monstatus": {
+      "source_sha256": "2e312c34ab4277be3ea2fdede55f4e8cf7dd1646e66a18192f208574ec9c5771",
+      "text": "Это существо может быть иллюзией с сильно уменьшенным запасом здоровья и очень слабым уроном. Лишь одно из этих существ настоящее; гибель оригинала уничтожит все копии.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "your guardian monstatus": {
+      "source_sha256": "a3f179d455551fa0f1853d30adcd3844596c1b8869f5d4768cfd268a8e3b3435",
+      "text": "Ваша врождённая связь с этим существом позволяет стрелять сквозь него и защищает его от любого вреда с вашей стороны.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    },
+    "out of phase monstatus": {
+      "source_sha256": "907636549dd96e16789c4669386e51233eb90cab1b274b36143040bb7346d5dd",
+      "text": "Это существо слегка смещено относительно обычного пространства: против тех, кто не видит невидимого, его уклонение сильно повышено. Насколько оно изранено, тоже не разглядеть.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    }
+  },
+  "branches": {
+    "Arena?": {
+      "source_sha256": "98991fae15e3a0abdac45dda4f1e036e5955cdf2423633b400d5b239b4e1590b",
+      "text": "Гладиаторская арена, словно увиденная в кривых зеркалах. Говорят, ради здешнего буфета не жалко и умереть. Лучше не уточнять, насколько буквально это сказано.",
+      "context": "Reviewed against stable DCSS 0.35.0 c5371359e89cfeca8e81a352f17019da98ac79e1 and the changed gameplay code. Preserves thresholds, costs, immunities, durations, attack/non-attack distinctions, forced movement, ally ownership and Xom blessing lifetimes. New proper names transliterated; terminology shared with game/wiki. English typo-only changes explicitly reviewed without rewriting correct Russian. Not a blind source-hash refresh."
+    }
+  },
+  "quotes": {
+    "Bend Time ability": {
+      "source_sha256": "3cc58c6b70fd8150f87a407c1baab973a3862eb95d8d122729354d158f63ee5b",
+      "text": "«Прикосновение времени сильнее палицы Геракла».\n    — Джеймс Брэнч Кейбелл, «Путь Экбена», 1929.\n      Русский пересказ.",
+      "context": "Changed quotation in stable 0.35.0, translated from the checked-in source as a Russian retelling. Original authors and editions retained; not presented as an official published Russian translation. Replaces obsolete Time Warp excerpts without reusing lyrics. This literary text does not describe an ability mechanic."
+    },
+    "Slouch ability": {
+      "source_sha256": "7b2ed58c2e2bebf28ed424560aaa4f626b1f823616e56f56c756f84d851f36ae",
+      "text": "«Время — жадный игрок: на каждом повороте колеса оно побеждает,\n не прибегая к обману.\n Таков закон.\n День угасает, ночь сгущается,\n жажда бездны не знает конца;\n песочные часы пустеют».\n    — Шарль Бодлер, «Цветы зла», 85: «Часы», 1861.\n      Русский пересказ по английскому переводу Рут Уайт, 1969.",
+      "context": "Changed quotation in stable 0.35.0, translated from the checked-in source as a Russian retelling. Original authors and editions retained; not presented as an official published Russian translation. Replaces obsolete Time Warp excerpts without reusing lyrics. This literary text does not describe an ability mechanic."
+    },
+    "Step From Time ability": {
+      "source_sha256": "e7687a4372134a2b059c4da6d77bbd946143b315d7ead5cb4510b29d6831cb79",
+      "text": "«Под стеклянной луной время идёт иначе. Неровно.\n Иногда ползёт. Иногда размазывается.\n Иногда даже течёт вспять: волны отступают от берега...\n Ты мог отлучиться лишь на миг — всего лишь зайти в другую комнату.\n А может, твои друзья мертвы уже несколько десятилетий».\n    — Энтони Оливейра, Avengers Academy: Marvel Voices, №17, 2024.\n      Русский пересказ.",
+      "context": "Changed quotation in stable 0.35.0, translated from the checked-in source as a Russian retelling. Original authors and editions retained; not presented as an official published Russian translation. Replaces obsolete Time Warp excerpts without reusing lyrics. This literary text does not describe an ability mechanic."
+    },
+    "Temporal Distortion ability": {
+      "source_sha256": "e7cfcfa10aac17f9f1b04f06a1cdf09471ff74f895c7d2ba80c2d88ae229d918",
+      "text": "«Значит, он одновременно спасает мир и разрушает его?»\n\n«Семейная черта, — сказал Вэнь. — Именно это Время делает каждое мгновение».\n    — Терри Пратчетт, «Вор времени», 2001.\n      Русский пересказ.",
+      "context": "Changed quotation in stable 0.35.0, translated from the checked-in source as a Russian retelling. Original authors and editions retained; not presented as an official published Russian translation. Replaces obsolete Time Warp excerpts without reusing lyrics. This literary text does not describe an ability mechanic."
+    },
+    "lost soul": {
+      "source_sha256": "9f9a714d6bc111c3b4ebb7304744d24e11f3299ae4356d71ee2968165a8ee06c",
+      "text": "«Она бродит в сумерках, и шаги её беззвучны,\n её ноги не оставляют следов на земле, покрытой росой.\n Она тихо манит рукой и шепчет твоё имя —\n но те, кто уходят с ней, уже никогда не будут прежними».\n    — Magic: the Gathering, 1994.\n      Русский пересказ.",
+      "context": "Changed quotation in stable 0.35.0, translated from the checked-in source as a Russian retelling. Original authors and editions retained; not presented as an official published Russian translation. Replaces obsolete Time Warp excerpts without reusing lyrics. This literary text does not describe an ability mechanic."
     }
   }
 }

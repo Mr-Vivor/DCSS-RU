@@ -592,3 +592,12 @@
 | `item.tin_of_tremorstones` | [Коробка сотрясающих камней](pages/item.tin_of_tremorstones.md) | tin of tremorstones | reviewed |
 | `item.gells_gravitambourine` | [Гравитационный бубен Гелла](pages/item.gells_gravitambourine.md) | Gell's gravitambourine | reviewed |
 | `item.phantom_mirror` | [Призрачное зеркало](pages/item.phantom_mirror.md) | phantom mirror | reviewed |
+| `monster.boreas` | [Борей](pages/monster.boreas.md) | Boreas | reviewed |
+| `monster.chaos_battleshape` | [Боевой многогранник хаоса](pages/monster.chaos_battleshape.md) | chaos battleshape | reviewed |
+| `monster.mannequin` | [Манекен](pages/monster.mannequin.md) | mannequin | reviewed |
+| `item.potion_of_berserk_sage` | [Зелье мудреца-берсерка](pages/item.potion_of_berserk_sage.md) | potion of berserk sage | reviewed |
+| `item.potion_of_expedience` | [Зелье неудержимого натиска](pages/item.potion_of_expedience.md) | potion of expedience | reviewed |
+| `item.scroll_of_frog` | [Свиток лягушки](pages/item.scroll_of_frog.md) | scroll of frog | reviewed |
+| `item.scroll_of_plinking` | [Свиток обстрела камешками](pages/item.scroll_of_plinking.md) | scroll of plinking | reviewed |
+| `item.bone_dragon_armour` | [Доспех костяного дракона](pages/item.bone_dragon_armour.md) | bone dragon armour | reviewed |
+| `item.boreal_bulwark` | [Северный оплот](pages/item.boreal_bulwark.md) | Boreal Bulwark | reviewed |

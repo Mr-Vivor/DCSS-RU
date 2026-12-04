@@ -1261,13 +1261,42 @@ static int _calc_mutation_amusement_value(mutation_type which_mutation)
     return amusement;
 }
 
-static bool _accept_mutation(mutation_type mutat, bool temp, bool catalyst)
+static bool _conflict_unresolvable(const mutation_conflict &conflict,
+                                   mutation_type mutation,
+                                   bool temp,
+                                   bool override)
+{
+    const mutation_type confl_mut = conflict.get_conflict(mutation);
+    if (confl_mut == MUT_NON_MUTATION || you.get_base_mutation_level(confl_mut) == 0)
+        return false;
+
+    const bool innate_only = you.get_base_mutation_level(confl_mut, true, false, false)
+                                    == you.get_base_mutation_level(confl_mut);
+
+    // Can only reduce innate mutations with temporary mutations.
+    if (conflict.is_inverse)
+        return innate_only && !temp;
+
+    // Can only resolve a non-inverse conflict when overriding, which is allowed
+    // for non-innate muts.
+    return innate_only || !override;
+}
+
+static bool _accept_mutation(mutation_type mutat, bool temp, bool catalyst,
+                             bool delete_noninv_conflicts)
 {
     if (!_is_valid_mutation(mutat))
         return false;
 
     if (!mut_is_compatible(mutat, true))
         return false;
+
+    // Don't accept a mutation that will be blocked by a conflict.
+    for (const mutation_conflict& conflict : mut_conflicts)
+    {
+        if (_conflict_unresolvable(conflict, mutat, temp, delete_noninv_conflicts))
+            return false;
+    }
 
     // Devolution gives out permanent badmuts, so we don't want to give it as
     // a temporary mut. Stat mutations are too boring to have a relevant effect
@@ -1340,7 +1369,8 @@ bool is_makhleb_mark(mutation_type mut)
 }
 
 static mutation_type _get_random_mutation(mutation_type mutclass,
-                                          mutation_permanence_class perm)
+                                          mutation_permanence_class perm,
+                                          bool delete_noninv_conflicts)
 {
     mutflag mt;
     switch (mutclass)
@@ -1371,7 +1401,8 @@ static mutation_type _get_random_mutation(mutation_type mutclass,
     {
         mutation_type mut = _get_mut_with_flag(mt);
         if (_accept_mutation(mut, perm == MUTCLASS_TEMPORARY,
-                             mutclass == RANDOM_CATALYST_MUTATION))
+                             mutclass == RANDOM_CATALYST_MUTATION,
+                             delete_noninv_conflicts))
         {
             return mut;
         }
@@ -1471,15 +1502,9 @@ static int _handle_conflicting_mutations(mutation_type mutation,
         if (confl_mut == MUT_NON_MUTATION || you.get_base_mutation_level(confl_mut) == 0)
             continue;
 
-        const bool innate_only = you.get_base_mutation_level(confl_mut, true, false, false)
-                                        == you.get_base_mutation_level(confl_mut);
-
-        // We can never delete innate mutations this way, so if there are no
-        // non-innate mutations (and we're not trying to apply to temporary
-        // invertable mutation, which is allowed), immediately fail.
-        if (innate_only && !(conflict.is_inverse && temp))
+        if (_conflict_unresolvable(conflict, mutation, temp, override))
         {
-            dprf("Delete mutation failed: %s conflicting with innate mutation %s.",
+            dprf("Delete mutation failed: %s conflicting with %s.",
                     mutation_name(mutation), mutation_name(confl_mut));
             return -1;
         }
@@ -1487,18 +1512,14 @@ static int _handle_conflicting_mutations(mutation_type mutation,
         // Check if at least one level of the conflicting mutation is temporary.
         const bool temp_b = you.has_temporary_mutation(confl_mut);
 
-        // If these are fundamentally incompatible mutations, fail unless
-        // this is a forced mutation. But if it is, delete all levels of
-        // the conflicting mutation instead, and continue on.
+        // _conflict_unresolvable guarantees that we only reach this when
+        // override is true and there is at least one non-innate level. So it
+        // is safe to delete all levels of the conflicting mutation instead,
+        // and continue on.
         if (!conflict.is_inverse)
         {
-            if (!override)
-                return -1;
-            else
-            {
-                while (delete_single_mutation_level(confl_mut, reason, true));
-                return 0;
-            }
+            while (delete_single_mutation_level(confl_mut, reason, true));
+            return 0;
         }
 
         // For inverse mutations, delete one level of the conflicting
@@ -1902,7 +1923,7 @@ bool mutate(mutation_type which_mutation, const string &reason, bool failMsg,
             // fallthrough to normal mut
         case MUTCLASS_NORMAL:
             mprf(MSGCH_MUTATION, "Your body decomposes!");
-            drain_player(30, false, true, true);
+            drain_player(50, false, true, true);
             return true;
         case MUTCLASS_INNATE:
             // You can't miss out on innate mutations just because you're
@@ -1928,7 +1949,9 @@ bool mutate(mutation_type which_mutation, const string &reason, bool failMsg,
                                    force_mutation, false);
     }
 
-    mutat = concretize_mut(which_mutation, mutclass);
+    // God-given random mutations delete non-inverse conflicts, but other
+    // forced random mutations do not.
+    mutat = concretize_mut(which_mutation, mutclass, god_gift);
     if (!_is_valid_mutation(mutat))
         return false;
 
@@ -2156,9 +2179,14 @@ bool mutate(mutation_type which_mutation, const string &reason, bool failMsg,
  * If the given mutation is a 'random' type (e.g. RANDOM_GOOD_MUTATION),
  * turn it into a specific appropriate mut (e.g. MUT_HORNS). Otherwise, return
  * the given mut as-is.
+ *
+ * If delete_noninv_conflicts is true, mutations which need to delete
+ * non-inverse conflicts can be rolled in the case of random mutations;
+ * otherwise they are banned.
  */
 mutation_type concretize_mut(mutation_type mut,
-                             mutation_permanence_class mutclass)
+                             mutation_permanence_class mutclass,
+                             bool delete_noninv_conflicts)
 {
     switch (mut)
     {
@@ -2168,7 +2196,7 @@ mutation_type concretize_mut(mutation_type mut,
     case RANDOM_CORRUPT_MUTATION:
     case RANDOM_XOM_MUTATION:
     case RANDOM_CATALYST_MUTATION:
-        return _get_random_mutation(mut, mutclass);
+        return _get_random_mutation(mut, mutclass, delete_noninv_conflicts);
     case RANDOM_SLIME_MUTATION:
         return _get_random_slime_mutation();
     default:
@@ -3218,10 +3246,11 @@ int temp_mutation_count()
  * @param all_innate Whether to count all innate mutations (default false). Includes and supercedes \c silver.
  * @param temp Whether to count temporary mutations (default false).
  * @param levels Whether to add up mutation levels, as opposed to just counting number of mutations (default true).
+ * @param only_good Whether to only count positive mutations (default false).
  *
  * @return Either the number of matching mutations, or the sum of their levels, depending on \c levels.
  */
-int player::how_mutated(bool normal, bool silver, bool all_innate, bool temp, bool levels) const
+int player::how_mutated(bool normal, bool silver, bool all_innate, bool temp, bool levels, bool only_good) const
 {
     int result = 0;
 
@@ -3229,14 +3258,17 @@ int player::how_mutated(bool normal, bool silver, bool all_innate, bool temp, bo
     {
         if (you.mutation[i])
         {
+            const mutation_type mut = static_cast<mutation_type>(i);
+            if (only_good && !is_good_mutation(mut))
+                continue;
+
             // Infernal Marks should count for silver vulnerability despite
             // being permanent mutations.
             const bool innate = all_innate
                                  || silver
-                                     && (is_makhleb_mark(static_cast<mutation_type>(i))
+                                     && (is_makhleb_mark(mut)
                                          || you.species == SP_DEMONSPAWN);
-            int mut_level = get_base_mutation_level(static_cast<mutation_type>(i),
-                                                    innate, temp, normal);
+            int mut_level = get_base_mutation_level(mut, innate, temp, normal);
 
             // Ru sacrifices count as innate mutations, but should not make
             // demonspawn extra-vulnerable to silver.
@@ -3311,7 +3343,7 @@ void check_demonic_guardian()
             return;
 
         guardian->flags |= MF_NO_REWARD;
-        guardian->flags |= MF_DEMONIC_GUARDIAN;
+        guardian->flags |= MF_GUARDIAN;
 
         // no more guardians for mutlevel+1 to mutlevel+20 turns
         you.duration[DUR_DEMONIC_GUARDIAN] = 10*(mutlevel + random2(20));
@@ -3613,8 +3645,11 @@ bool add_bane(bane_type bane, string reason, int duration, int mult)
     duration = duration * mult / 100;
 
     if (you.banes[bane] == 0)
-        mprf(MSGCH_WARN, localise("You are stricken with the %s.").c_str(),
-             localise(bane_name(bane)).c_str());
+    {
+        mprf(MSGCH_WARN, localise("You are stricken with the %s%s.").c_str(),
+             localise(bane_name(bane)).c_str(),
+             mult <= 20 ? localise(" (...for a very short time)").c_str() : "");
+    }
     else
         mprf(MSGCH_WARN, localise("Your %s grows stronger.").c_str(),
              localise(bane_name(bane)).c_str());
@@ -3649,7 +3684,7 @@ int xl_to_remove_bane(bane_type bane, int mult)
 {
     int progress = 0;
     int you_skill_cost_level = you.skill_cost_level;
-    int you_xp = you.total_experience;
+    int you_xp = you.skill_exp_spent;
 
     const int cost_factor =
         (you.has_mutation(MUT_ACCURSED) || you.undead_state() != US_ALIVE) ? 2
@@ -3670,17 +3705,15 @@ int xl_to_remove_bane(bane_type bane, int mult)
         // It's max_xp/cost rounded up.
         const int max_skp = max((max_xp + cost - 1) / cost, 1);
 
-        skill_diff delta;
-        delta.skill_points = min<int>(abs((bane_xp - progress)),
-                                 max_skp);
-        delta.experience = delta.skill_points * cost;
+        int skill_points = min<int>(abs((bane_xp - progress)), max_skp);
+        int experience = skill_points * cost;
 
-        progress += delta.skill_points;
-        you_xp += delta.experience;
+        progress += skill_points;
+        you_xp += experience;
         you_skill_cost_level = calc_skill_cost_level(you_xp, you_skill_cost_level);
     }
 
-    const int xp_diff = you_xp - you.total_experience;
+    const int xp_diff = you_xp - you.skill_exp_spent;
     const int level_diff = xp_to_level_diff(xp_diff / 10, 10);
 
     return level_diff;

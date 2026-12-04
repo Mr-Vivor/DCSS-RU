@@ -295,7 +295,10 @@ void melee_attack::handle_phase_blocked()
     maybe_trigger_jinxbite();
 
     bool needs_block_message = needs_message;
-    if (defender->wearing_ego(OBJ_WEAPONS, SPWPN_REBUKE))
+    if (defender->wearing_ego(OBJ_WEAPONS, SPWPN_REBUKE)
+        || defender->is_player()
+           && you.attribute[ATTR_XOM_BLESSING] == XOM_BLESSING_CLEAVE
+           && you.props[XOM_CLEAVE_BRAND_KEY].get_int() == SPWPN_REBUKE)
     {
         actor* best_targ = nullptr;
         for (distance_iterator di(attacker->pos(), true, true, attacker->reach_range()); di; ++di)
@@ -336,11 +339,10 @@ void melee_attack::handle_phase_blocked()
 
     if (needs_block_message)
     {
-        mprf("%s %s %s attack.",
-                 defender_name(false).c_str(),
-                 defender->conj_verb("block").c_str(),
-                 attacker == defender ? "its own"
-                                      : atk_name(DESC_ITS).c_str());
+        string atk_name = make_stringf("%s attack",
+            attacker == defender ? "its own"
+                                 : attacker->name(DESC_ITS).c_str());
+        mpr(block_event_string(defender, atk_name));
     }
 
     if (defender->divinely_shielded()
@@ -353,16 +355,14 @@ void melee_attack::handle_phase_blocked()
                                 random_range(3, 5) * BASELINE_DELAY))
                 && need_msg)
             {
-                mprf("%s is struck blind by the light of %s divine shield.",
-                        attacker->name(DESC_THE).c_str(),
-                        defender->name(DESC_ITS).c_str());
+                mprf("%s is struck blind by the light.",
+                        attacker->name(DESC_THE).c_str());
             }
         }
         else
         {
-            blind_player(random_range(3, 5), WHITE);
-            mprf("You are blinded by the light of %s divine shield.",
-                        defender->name(DESC_ITS).c_str());
+            blind_player(random_range(3, 5), WHITE, true);
+            mpr("You are blinded by the light!");
         }
     }
 
@@ -387,7 +387,7 @@ void melee_attack::handle_phase_dodged()
         else
         {
             mprf("%s%s misses %s.",
-                 atk_name(DESC_THE).c_str(),
+                 attacker->name(DESC_THE).c_str(),
                  evasion_margin_adverb().c_str(),
                  defender_name(true).c_str());
         }
@@ -415,8 +415,8 @@ void melee_attack::handle_phase_dodged()
         // Active retaliations on the player's part require you to be able to act.
         if (you.can_see(*attacker) && !you.cannot_act() && !you.confused())
         {
-            const int aux_dist = you.form == transformation::aqua ? 3 : 1;
-            if (grid_distance(defender->pos(), attack_position) <= aux_dist)
+            if (grid_distance(defender->pos(), attack_position)
+                <= you.reach_range_bonus() + 1)
             {
                 if (you.has_mutation(MUT_REFLEXIVE_HEADBUTT)
                     && !you.did_reprisal(REPRISAL_HEADBUTT, attacker->mid)
@@ -982,17 +982,27 @@ bool melee_attack::handle_phase_hit()
     // Check for weapon brand & inflict that damage too
     apply_damage_brand();
 
-    if (weapon && damage_brand == SPWPN_VALOUR)
+    if (damage_brand == SPWPN_VALOUR || xom_extra_brand() == SPWPN_VALOUR)
         do_valour_beam();
 
-    if (weapon && damage_brand == SPWPN_CONCUSSION)
-        handle_concussion_brand(is_unrandom_artefact(*weapon, UNRAND_CARINA));
+    if (damage_brand == SPWPN_CONCUSSION || xom_extra_brand() == SPWPN_CONCUSSION)
+        handle_concussion_brand(weapon && is_unrandom_artefact(*weapon, UNRAND_CARINA));
 
     if (weapon && weapon->is_type(OBJ_WEAPONS, WPN_CENTIPEDE))
         handle_centipede_poison(weapon->plus);
 
     if (weapon && testbits(weapon->flags, ISFLAG_CHAOTIC)
         && defender->alive())
+    {
+        unwind_var<brand_type> save_brand(damage_brand);
+        damage_brand = SPWPN_CHAOS;
+        apply_damage_brand();
+    }
+
+    if (defender->alive()
+        && attacker->is_player()
+        && attacker->scan_artefacts(ARTP_CHAOS_STRIKE)
+        && one_chance_in(6))
     {
         unwind_var<brand_type> save_brand(damage_brand);
         damage_brand = SPWPN_CHAOS;
@@ -1122,6 +1132,28 @@ bool melee_attack::handle_phase_hit()
         emit_foul_stench();
     }
 
+    if (attacker->alive()
+        && defender->is_player()
+        && x_chance_in_y(defender->scan_artefacts(ARTP_CHAOS_GUARD), 6))
+    {
+        if (x_chance_in_y(1 + damage_done, damage_done + 15))
+        {
+            // Find the armour doing this, for messaging.
+            // (Choose randomly if there's more than one.)
+            vector<item_def*> eq = you.equipment.get_slot_items(SLOT_ALL_ARMOUR);
+            shuffle_array(eq);
+            for (const item_def* item : eq)
+            {
+                if (testbits(item->flags, ISFLAG_CHAOTIC))
+                {
+                    mprf("Your %s shimmers with wild colours.", item->name(DESC_PLAIN, true, true, false).c_str());
+                    break;
+                }
+            }
+            chaos_affects_actor(attacker, defender);
+        }
+    }
+
     return true;
 }
 
@@ -1149,7 +1181,7 @@ bool melee_attack::handle_phase_damaged()
     {
         you.duration[DUR_SHROUD_TIMEOUT] = 100 + random2(damage_done) * 10;
         mprf("your slimy shroud breaks as it bends %s attack away%s",
-                     atk_name(DESC_ITS).c_str(),
+                     attacker->name(DESC_ITS).c_str(),
                      attack_strength_punctuation(damage_done).c_str());
         did_hit = false;
         damage_done = 0;
@@ -1192,9 +1224,9 @@ bool melee_attack::handle_phase_aux()
     {
         // returns whether an aux attack successfully took place
         // additional attacks from cleave don't get aux
-        const int aux_dist = you.form == transformation::aqua ? 3 : 1;
         if (!defender->friendly()
-            && grid_distance(defender->pos(), attack_position) <= aux_dist)
+            && grid_distance(defender->pos(), attack_position)
+               <= you.reach_range_bonus() + 1)
         {
             player_do_aux_attacks();
         }
@@ -1389,7 +1421,7 @@ void melee_attack::handle_phase_killed()
         makhleb_execution_activate();
 
     if (attacker->is_player() && you.form == transformation::werewolf
-        && defender->is_monster())
+        && !defender->is_firewood() && !defender->friendly())
     {
         _handle_werewolf_kill_bonus(*defender->as_monster(), is_bestial_takedown);
     }
@@ -1967,7 +1999,16 @@ bool melee_attack::attack()
 
     if (is_sunder && !cleaving && is_sundering_weapon() && you.can_see(*attacker))
     {
-        mprf("%s %s flashes viciously!", attacker->name(DESC_ITS).c_str(),
+        // XXX: For now, this is only Xom's cleaving blessing while unarmed.
+        //      Change this code if that ever changes.
+        if (!weapon)
+        {
+            bool is_plural = false;
+            string hands = you.hand_name(true, &is_plural);
+            mprf("Your %s flash%s viciously!", hands.c_str(), !is_plural ? "es" : "");
+        }
+        else
+            mprf("%s %s flashes viciously!", attacker->name(DESC_ITS).c_str(),
                                          weapon->name(DESC_PLAIN).c_str());
         draw_ring_animation(attacker->pos(), 2, WHITE, WHITE, true, 25, TILE_BOLT_SUNDERING);
     }
@@ -2964,7 +3005,7 @@ void melee_attack::set_attack_verb(int damage)
         else
             attack_verb = "clumsily bash";
 
-        if (you.weapon() && you.weapon()->sub_type == WPN_ATHAME
+        if (weapon && weapon->is_type(OBJ_WEAPONS, WPN_ATHAME)
             && target_debuff_count() > 0)
         {
             verb_degree = "balefully";
@@ -3012,7 +3053,7 @@ void melee_attack::set_attack_verb(int damage)
                 verb_degree = pierce_desc[choice][1];
             }
         }
-        if (you.weapon() && you.weapon()->sub_type == WPN_ATHAME
+        if (weapon && weapon->is_type(OBJ_WEAPONS, WPN_ATHAME)
             && target_debuff_count() > 0)
         {
             verb_degree = "balefully";
@@ -3224,7 +3265,7 @@ void melee_attack::sear_defender()
     if (needs_message && visible_effect)
     {
         mprf("%s fire resistance is stripped away!",
-             def_name(DESC_ITS).c_str());
+             defender->name(DESC_ITS).c_str());
     }
 }
 
@@ -3400,7 +3441,7 @@ void melee_attack::decapitate()
         if (defender_visible)
         {
             mprf("%s %s %s last head off!",
-                 atk_name(DESC_THE).c_str(),
+                 attacker->name(DESC_THE).c_str(),
                  attacker->conj_verb(verb).c_str(),
                  apostrophise(defender_name(true)).c_str());
         }
@@ -3420,7 +3461,7 @@ void melee_attack::decapitate()
     if (defender_visible)
     {
         mprf("%s %s one of %s heads off!",
-             atk_name(DESC_THE).c_str(),
+             attacker->name(DESC_THE).c_str(),
              attacker->conj_verb(verb).c_str(),
              apostrophise(defender_name(true)).c_str());
     }
@@ -3538,6 +3579,18 @@ string melee_attack::staff_message(stave_type staff, int dam) const
     }
 }
 
+void melee_attack::trigger_attunement_mp_gain()
+{
+    if (attacker->is_player()
+        && you.wearing_ego(OBJ_ARMOUR, SPARM_ATTUNEMENT)
+        && !you.get_mutation_level(MUT_NO_ARTIFICE)
+        && you.magic_points < you.max_magic_points)
+    {
+        mpr("You draw in some of the released energy.");
+        inc_mp(1 + one_chance_in(3) + one_chance_in(3));
+    }
+}
+
 bool melee_attack::apply_staff_damage()
 {
     if (!weapon)
@@ -3578,14 +3631,7 @@ bool melee_attack::apply_staff_damage()
         if (defender->alive() && flavour == BEAM_POISON)
             defender->poison(attacker, 2);
     }
-
-    if (attacker->is_player()
-        && you.wearing_ego(OBJ_ARMOUR, SPARM_ATTUNEMENT)
-        && you.magic_points < you.max_magic_points)
-    {
-        mpr("You draw in some of the released energy.");
-        inc_mp(1 + one_chance_in(3) + one_chance_in(3));
-    }
+    trigger_attunement_mp_gain();
 
     return true;
 }
@@ -3745,7 +3791,7 @@ void melee_attack::announce_hit()
                           ? localise_in_context("monster-melee-verb", raw_verb)
                           : attacker->conj_verb(raw_verb);
         mprf("%s %s%s %s%s%s%s%s",
-             localise_in_context("nom", atk_name(DESC_THE)).c_str(),
+             localise_in_context("nom", attacker->name(DESC_THE)).c_str(),
              is_special_mon_stab
                 && attacker->as_monster()->has_ench(ENCH_VAMPIRE_THRALL)
                     ? localise_in_context("melee-message", "stealthily ").c_str() : "",
@@ -3801,7 +3847,7 @@ bool melee_attack::mons_do_poison()
     if (needs_message)
     {
         mprf("%s poisons %s!",
-                atk_name(DESC_THE).c_str(),
+                attacker->name(DESC_THE).c_str(),
                 defender_name(true).c_str());
     }
 
@@ -4000,7 +4046,7 @@ void melee_attack::mons_apply_attack_flavour(attack_flavour flavour)
         if (needs_message && base_damage)
         {
             mprf("%s %s %s%s",
-                 atk_name(DESC_THE).c_str(),
+                 attacker->name(DESC_THE).c_str(),
                  attacker->conj_verb("freeze").c_str(),
                  defender_name(true).c_str(),
                  attack_strength_punctuation(special_damage).c_str());
@@ -4021,7 +4067,7 @@ void melee_attack::mons_apply_attack_flavour(attack_flavour flavour)
         if (needs_message && base_damage)
         {
             mprf("%s %s %s%s",
-                 atk_name(DESC_THE).c_str(),
+                 attacker->name(DESC_THE).c_str(),
                  attacker->conj_verb("shock").c_str(),
                  defender_name(true).c_str(),
                  attack_strength_punctuation(special_damage).c_str());
@@ -4053,9 +4099,9 @@ void melee_attack::mons_apply_attack_flavour(attack_flavour flavour)
                 if (needs_message)
                 {
                     mprf("%s %s vitality from %s injuries!",
-                         atk_name(DESC_THE).c_str(),
+                         attacker->name(DESC_THE).c_str(),
                          attacker->conj_verb("draw").c_str(),
-                         def_name(DESC_ITS).c_str());
+                         defender->name(DESC_ITS).c_str());
                 }
             }
         }
@@ -4181,7 +4227,7 @@ void melee_attack::mons_apply_attack_flavour(attack_flavour flavour)
         break;
 
     case AF_CORRODE:
-        defender->corrode(attacker, atk_name(DESC_THE).c_str());
+        defender->corrode(attacker, attacker->name(DESC_THE).c_str());
         break;
 
     case AF_DISTORT:
@@ -4195,7 +4241,7 @@ void melee_attack::mons_apply_attack_flavour(attack_flavour flavour)
         if (needs_message)
         {
             mprf("%s %s %s!",
-                 atk_name(DESC_THE).c_str(),
+                 attacker->name(DESC_THE).c_str(),
                  attacker->conj_verb("infuriate").c_str(),
                  defender_name(true).c_str());
         }
@@ -4222,7 +4268,7 @@ void melee_attack::mons_apply_attack_flavour(attack_flavour flavour)
         if (needs_message && special_damage)
         {
             mprf("%s %s %s%s",
-                 atk_name(DESC_THE).c_str(),
+                 attacker->name(DESC_THE).c_str(),
                  attacker->conj_verb("sear").c_str(),
                  defender_name(true).c_str(),
                  attack_strength_punctuation(special_damage).c_str());
@@ -4240,7 +4286,7 @@ void melee_attack::mons_apply_attack_flavour(attack_flavour flavour)
         if (needs_message && special_damage)
         {
             mprf("%s %s %s%s",
-                 atk_name(DESC_THE).c_str(),
+                 attacker->name(DESC_THE).c_str(),
                  attacker->conj_verb("sear").c_str(),
                  defender_name(true).c_str(),
                  attack_strength_punctuation(special_damage).c_str());
@@ -4303,7 +4349,7 @@ void melee_attack::mons_apply_attack_flavour(attack_flavour flavour)
         if (needs_message)
         {
             mprf("%s %s %s.",
-                 atk_name(DESC_THE).c_str(),
+                 attacker->name(DESC_THE).c_str(),
                  attacker->conj_verb("grab").c_str(),
                  defender_name(true).c_str());
         }
@@ -4372,7 +4418,7 @@ void melee_attack::mons_apply_attack_flavour(attack_flavour flavour)
         if (needs_message && special_damage)
         {
             mprf("%s %s %s!",
-                    atk_name(DESC_THE).c_str(),
+                    attacker->name(DESC_THE).c_str(),
                     attacker->conj_verb("burn").c_str(),
                     defender_name(true).c_str());
 
@@ -4409,7 +4455,7 @@ void melee_attack::mons_apply_attack_flavour(attack_flavour flavour)
             if (needs_message)
             {
                 mprf("%s %s %s%s",
-                    atk_name(DESC_THE).c_str(),
+                    attacker->name(DESC_THE).c_str(),
                     attacker->conj_verb("drown").c_str(),
                     defender_name(true).c_str(),
                     attack_strength_punctuation(special_damage).c_str());
@@ -4980,7 +5026,8 @@ void melee_attack::do_valour_beam()
     if (!found_targ)
         return;
 
-    bolt beam(*attacker, ZAP_VALOUR_BEAM, weapon_damage());
+    bolt beam(*attacker, ZAP_VALOUR_BEAM, weapon ? weapon_damage()
+                                                 : 3 + attacker->skill_rdiv(SK_UNARMED_COMBAT, 2, 3));
     beam.source = attacker->pos();
     beam.range = 4;
     beam.stop_at_allies = true;
@@ -5034,7 +5081,7 @@ bool melee_attack::do_knockback(bool slippery)
         // Prevent trample/drown combo when flight is expiring
         || defender->is_player() && need_expiration_warning(new_pos)
         || defender->is_constricted()
-        || defender->resists_dislodge(needs_message ? "being knocked back" : ""))
+        || defender->resists_dislodge(""))
     {
         if (needs_message)
         {
@@ -5155,7 +5202,8 @@ void melee_attack::cleave_setup()
     }
 
     // If sunder will trigger, we need to apply it before finding cleave targets.
-    if (is_sundering_weapon() && attacker->sunder_is_ready())
+    // Ripostes neither trigger nor charge sunder.
+    if (is_sundering_weapon() && attacker->sunder_is_ready() && !is_riposte)
     {
         is_sunder = true;
         attk_cleaves = true;
@@ -5331,13 +5379,42 @@ int melee_attack::calc_damage()
 bool melee_attack::apply_damage_brand(const char *what)
 {
     // Staff damage overrides any brands
-    return apply_staff_damage() || attack::apply_damage_brand(what);
+    bool ret = apply_staff_damage() || attack::apply_damage_brand(what);
+
+    // Apply the bonus brand from Xom's cleaving blessing
+    const brand_type extra_brand = xom_extra_brand();
+    if (extra_brand != SPWPN_NORMAL)
+    {
+        unwind_var<brand_type> unwind(damage_brand, extra_brand);
+        ret |= attack::apply_damage_brand(what);
+    }
+
+    return ret;
+}
+
+// Is Xom's cleaving blessing applying an additional brand to this attack?
+brand_type melee_attack::xom_extra_brand() const
+{
+    if (attacker->is_player()
+        && you.attribute[ATTR_XOM_BLESSING] == XOM_BLESSING_CLEAVE)
+    {
+        brand_type xom_brand = static_cast<brand_type>(you.props[XOM_CLEAVE_BRAND_KEY].get_int());
+
+        // Don't apply the special brand twice if the weapon already has that brand.
+        if (damage_brand == xom_brand)
+            return SPWPN_NORMAL;
+        else
+            return xom_brand;
+    }
+
+    return SPWPN_NORMAL;
 }
 
 bool melee_attack::is_sundering_weapon() const
 {
     return damage_brand == SPWPN_SUNDERING
-        || attacker->unrand_equipped(UNRAND_TROG);
+        || attacker->unrand_equipped(UNRAND_TROG)
+        || xom_extra_brand() == SPWPN_SUNDERING;
 }
 
 string mut_aux_attack_desc(mutation_type mut)

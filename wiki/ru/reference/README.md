@@ -320,6 +320,10 @@
 - [Пособие юного отравителя](items/young-poisoner's-handbook.md)
 - [Обнаруженный предмет](items/detected-item.md)
 - [Талисман угря](items/eel-talisman.md)
+- [Зелье мудреца-берсерка](items/potion-of-berserk-sage.md)
+- [Зелье неудержимого натиска](items/potion-of-expedience.md)
+- [Свиток лягушки](items/scroll-of-frog.md)
+- [Свиток обстрела камешками](items/scroll-of-plinking.md)
 
 ## Навыки
 
@@ -856,7 +860,6 @@
 - [Ускользнуть в тень](ability/shadowslip-ability.md)
 - [Марионетка тьмы](ability/aphotic-marionette-ability.md)
 - [Первозданная ночь](ability/primordial-nightfall-ability.md)
-- [Заказать зелья](ability/potion-petition-ability.md)
 - [Призвать торговца](ability/call-merchant-ability.md)
 - [Подкупить ветвь](ability/bribe-branch-ability.md)
 - [Катаклизм](ability/upheaval-ability.md)
@@ -912,6 +915,8 @@
 - [Прыжок](ability/jump-ability.md)
 - [Водяная могила](ability/watery-grave-ability.md)
 - [Звериный бросок](ability/bestial-takedown-ability.md)
+- [Хаотическое толкование](ability/chaos-eisegesis-ability.md)
+- [Покупка благословения](ability/purchase-blessing-ability.md)
 
 ## Монстры
 
@@ -1655,6 +1660,9 @@
 - [Сернокислотный сгусток](monsters/sulphuric-acid-blob.md)
 - [Капитан стражи Хранилищ](monsters/vault-guard-captain.md)
 - [Великий мастер стихий](monsters/grandmaster-elementalist.md)
+- [Борей](monsters/boreas.md)
+- [Боевой многогранник хаоса](monsters/chaos-battleshape.md)
+- [Манекен](monsters/mannequin.md)
 
 ## Состояния
 
@@ -1767,7 +1775,6 @@
 - [СХол+](status/rc+-status.md)
 - [СЭл+](status/relec+-status.md)
 - [-Свитки](status/no-scroll-status.md)
-- [Размах](status/cleave-status.md)
 - [Амброз](status/ambros-status.md)
 - [Усиление](status/surge-status.md)
 - [Вой](status/howl-status.md)
@@ -1891,6 +1898,24 @@
 - [Клинки](status/blade-status.md)
 - [Споры](status/spore-status.md)
 - [Натиск](status/stampede-status.md)
+- [-ВторДых](status/no-2ndwind-status.md)
+- [-Маскир.](status/no-disguise-status.md)
+- [-Плоть](status/no-flesh-status.md)
+- [Многогранник](status/battleshape-status.md)
+- [Рассеч+](status/cleave+-status.md)
+- [Маскировка](status/disguised-status.md)
+- [Толкование](status/eisegesis-status.md)
+- [Хранитель](status/guardian-status.md)
+- [Раздражение](status/irate-status.md)
+- [Запеч.](status/lock-status.md)
+- [Камешки](status/plink-status.md)
+- [Многоликий](status/protean-status.md)
+- [Натиск+++](status/rampage+++-status.md)
+- [Дальность+](status/reach+-status.md)
+- [Маскировка](status/sneaky-status.md)
+- [Натиск чар](status/spellstride-status.md)
+- [Труппа](status/troupe-status.md)
+- [Труппа+](status/troupe+-status.md)
 
 ## Карты
 
@@ -2072,8 +2097,9 @@
 - [Меч рабочего сцены](unrand/stagehand's-sword.md)
 - [Скимитар Ханы](unrand/hana's-scimitar.md)
 - [Магический пластинчатый доспех](unrand/arcane-splint-mail.md)
-- [Костяная чешуя](unrand/bone-scales.md)
 - [Кираса Хранителя кузни](unrand/forgewarden's-cuirass.md)
+- [Доспех костяного дракона](unrand/bone-dragon-armour.md)
+- [Северный оплот](unrand/boreal-bulwark.md)
 
 ## Местность, переходы и ловушки
 

@@ -94,7 +94,8 @@
     "Shoals": "Мелководья",
     "the Shoals": "Мелководья",
     "the Realm of Zot": "Царство Зота",
-    "Realm of Zot": "Царство Зота"
+    "Realm of Zot": "Царство Зота",
+    "Arena?": "Арена Ксома"
   },
   "gods": {
     "Ashenzari": "Ашензари",
@@ -524,7 +525,8 @@
     "Spectral Cloud": "Призрачное облако",
     "Sting": "Жало",
     "Symbol of Torment": "Символ мучений",
-    "Berserker Rage": "Ярость берсерка"
+    "Berserker Rage": "Ярость берсерка",
+    "Plinking": "Обстрел камешками"
   },
   "items": {
     "amulet of chemistry": "амулет химии",
@@ -894,7 +896,11 @@
     "ring of ice": "кольцо льда",
     "amulet": "амулет",
     "amulet of reflection": "амулет отражения",
-    "amulet of regeneration": "амулет регенерации"
+    "amulet of regeneration": "амулет регенерации",
+    "potion of berserk sage": "зелье мудреца-берсерка",
+    "potion of expedience": "зелье неудержимого натиска",
+    "scroll of frog": "свиток лягушки",
+    "scroll of plinking": "свиток обстрела камешками"
   },
   "ability": {
     "Serpent's Lash": "Змеиная плеть",
@@ -1051,7 +1057,9 @@
     "Evoke the Staff of Olgreb": "Пробудить посох Олгреба",
     "Jump": "Прыжок",
     "Watery Grave": "Водяная могила",
-    "Bestial Takedown": "Звериный бросок"
+    "Bestial Takedown": "Звериный бросок",
+    "Chaos Eisegesis": "Хаотическое толкование",
+    "Purchase Blessing": "Покупка благословения"
   },
   "cards": {
     "Velocity card": "карта «Скорость»",
@@ -1233,7 +1241,10 @@
     "arcane splint mail": "магический пластинчатый доспех",
     "bone scales": "костяная чешуя",
     "Forgewarden's cuirass": "кираса Хранителя кузни",
-    "Hermit's Pendant": "подвеска Отшельника"
+    "Hermit's Pendant": "подвеска Отшельника",
+    "bone dragon armour": "доспех костяного дракона",
+    "Boreal Bulwark": "Северный оплот",
+    "boreal bulwark": "Северный оплот"
   },
   "banes": {
     "Bane of Lethargy": "Проклятие «Вялость»",
@@ -2025,7 +2036,10 @@
     "naga warlord": "нага-военачальник",
     "sulphuric acid blob": "сернокислотный сгусток",
     "vault guard captain": "капитан стражи Хранилищ",
-    "grandmaster elementalist": "великий мастер стихий"
+    "grandmaster elementalist": "великий мастер стихий",
+    "Boreas": "Борей",
+    "chaos battleshape": "боевой многогранник хаоса",
+    "mannequin": "манекен"
   },
   "genus": {
     "god": "бог",

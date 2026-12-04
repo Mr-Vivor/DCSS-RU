@@ -108,7 +108,10 @@ class StaticTranslationTests(unittest.TestCase):
             for key, entry in entries.items():
                 self.assertEqual(generated[key], entry["text"], key)
                 for variant in entry["text"].split("\n\n"):
-                    self.assertRegex(variant, r"[А-Яа-яЁё]", key)
+                    # A pure recursive alias is engine syntax, not English
+                    # prose; adding Russian to it would change the message.
+                    if re.sub(r"^w:\d+\n|@[^@]+@", "", variant).strip():
+                        self.assertRegex(variant, r"[А-Яа-яЁё]", key)
 
     def test_context_review_marks_only_the_current_translations(self):
         review = json.loads((ROOT / "localization/ru/context-review.json").read_text(encoding="utf8"))
@@ -246,6 +249,8 @@ class StaticTranslationTests(unittest.TestCase):
         self.assertEqual(tokens("{adj-e}Human"), ["{adj-e}"])
         self.assertEqual(tokens("20% chance, 30% faster"), [])
         self.assertEqual(tokens("chance: %4.1f; %+d; %c"), ["%+d", "%4.1f", "%c"])
+        # The second % in %% is literal, even before a word beginning with c.
+        self.assertTrue(message_syntax_matches("A %d%% chance", "Шанс: %d%%"))
 
     def test_fragment_whitespace_survives_the_generated_database(self):
         data = json.loads((ROOT / "localization/ru/static.json").read_text(encoding="utf8"))

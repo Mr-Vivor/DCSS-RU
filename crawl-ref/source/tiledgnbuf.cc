@@ -120,12 +120,9 @@ void DungeonCellBuffer::add_monster(const monster_info &mon, int x, int y)
     }
 
     // Copied from _tile_place_monster()
-    if (!mons_class_is_stationary(mon.type) || mon.type == MONS_TRAINING_DUMMY)
-    {
-        tileidx_t mcache_idx = mcache.register_monster(mon);
-        t0 = mcache_idx ? mcache_idx : t0;
-        t.set_tile(t0);
-    }
+    tileidx_t mcache_idx = mcache.register_monster(mon);
+    t0 = mcache_idx ? mcache_idx : t0;
+    t.set_tile(t0);
 
     // Copied from ::add()
     if (t0 >= TILEP_MCACHE_START)
@@ -640,12 +637,9 @@ void DungeonCellBuffer::pack_foreground(int x, int y, const packed_cell &cell)
     }
 
     if (bg.has_flag(TILE_FLAG_RAMPAGE))
-    {
-        if (you.duration[DUR_TAILWIND])
-            m_buf_icons.add(TILEI_RAMPAGE_INSTANT, x, y);
-        else
-            m_buf_icons.add(TILEI_RAMPAGE, x, y);
-    }
+        m_buf_icons.add(TILEI_RAMPAGE, x, y);
+    else if (bg.has_flag(TILE_FLAG_RAMPAGE_INSTANT))
+        m_buf_icons.add(TILEI_RAMPAGE_INSTANT, x, y);
 
     // Don't let the "new stair" icon cover up any existing icons, but
     // draw it otherwise.

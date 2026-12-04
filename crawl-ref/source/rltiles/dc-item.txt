@@ -564,6 +564,8 @@ animal_skin2 ARM_ANIMAL_SKIN_MAGIC
 animal_skin3 ARM_ANIMAL_SKIN_RANDART
 
 troll_leather_armour ARM_TROLL_LEATHER_ARMOUR
+%enchant_variation ARM_TROLL_LEATHER_ARMOUR shiny runed glowing
+troll_leather_armour2 ARM_TROLL_LEATHER_ARMOUR_MAGIC
 %enchant_variation ARM_TROLL_LEATHER_ARMOUR randart
 troll_leather_armour_art ARM_TROLL_LEATHER_ARMOUR_RANDART
 fire_dragon_armour ARM_FIRE_DRAGON_ARMOUR
@@ -598,7 +600,9 @@ pearl_dragon_armour ARM_PEARL_DRAGON_ARMOUR
 pearl_dragon_armour_art ARM_PEARL_DRAGON_ARMOUR_RANDART
 
 deep_troll_leather DEEP_TROLL_LEATHER
+deep_troll_leather2 DEEP_TROLL_LEATHER_ENCH
 iron_troll_leather IRON_TROLL_LEATHER
+iron_troll_leather2 IRON_TROLL_LEATHER_ENCH
 
 %rim 1
 cloak1_leather ARM_CLOAK
@@ -636,6 +640,7 @@ orb_randart3
 orb_randart4
 
 buckler1 ARM_BUCKLER
+buckler1_ench ARM_BUCKLER_ENCH
 %enchant_variation ARM_BUCKLER shiny runed glowing
 buckler2 ARM_BUCKLER_MAGIC
 %enchant_variation ARM_BUCKLER randart
@@ -645,12 +650,14 @@ buckler3 ARM_BUCKLER_RANDART
 buckler_spriggan ARM_BUCKLER_SPRIGGAN
 
 kite_shield1 ARM_KITE_SHIELD
+kite_shield1_ench ARM_KITE_SHIELD_ENCH
 %enchant_variation ARM_KITE_SHIELD shiny runed glowing
 kite_shield2 ARM_KITE_SHIELD_MAGIC
 %enchant_variation ARM_KITE_SHIELD randart
 kite_shield3 ARM_KITE_SHIELD_RANDART
 
 tower_shield1 ARM_TOWER_SHIELD
+tower_shield1_ench ARM_TOWER_SHIELD_ENCH
 %enchant_variation ARM_TOWER_SHIELD shiny runed glowing
 tower_shield2 ARM_TOWER_SHIELD_MAGIC
 %enchant_variation ARM_TOWER_SHIELD randart
@@ -693,6 +700,11 @@ helmet2
 helmet3
 helmet4
 helmet5
+helmet1_ench THELM_HELM_ENCH
+helmet2_ench THELM_HELM_1_ENCH
+helmet3_ench THELM_HELM_2_ENCH
+helmet4_ench THELM_HELM_3_ENCH
+helmet5_ench THELM_HELM_4_ENCH
 %enchant_variation THELM_HELM shiny runed glowing
 helmet_ego1 THELM_HELM_MAGIC
 helmet_ego2
@@ -708,6 +720,7 @@ helmet_art3
 glove1 ARM_GLOVES
 %enchant_variation ARM_GLOVES shiny
 glove2 ARM_GLOVES_SHINY
+%syn ARM_GLOVES_ENCH
 %enchant_variation ARM_GLOVES runed
 glove3 ARM_GLOVES_RUNED
 %enchant_variation ARM_GLOVES glowing
@@ -717,11 +730,17 @@ glove5 ARM_GLOVES_RANDART
 
 ###### BOOTS
 %rim 1
+%weight 10
 boots1 ARM_BOOTS
 boots2
+%weight 4
+boots3
+%weight 10
 %enchant_variation ARM_BOOTS shiny runed glowing
 boots_ego1 ARM_BOOTS_MAGIC
 boots_ego2
+%weight 4
+boots_ego3
 %enchant_variation ARM_BOOTS randart
 boots_art1 ARM_BOOTS_RANDART
 boots_art2
@@ -963,7 +982,9 @@ i-curse-jewellery SCR_CURSE_JEWELLERY
 %back scroll-brown
 i-poison SCR_POISON
 %back scroll-grey
-i-butterflies SCR_BUTTERFLIES SCR_ID_LAST
+i-butterflies SCR_BUTTERFLIES
+i-frog SCR_FROG
+i-plinking SCR_PLINKING SCR_ID_LAST
 %back none
 
 ##################OBJ_JEWELLERY
@@ -1208,7 +1229,9 @@ i-good-mutation POT_REMOVEME9
 # (corresponds to POT_DUMMY_AGILITY)
 i-attraction POT_REMOVEME10
 # end TAG_MAJOR_VERSION
-i-mist POT_MIST POT_ID_LAST
+i-mist POT_MIST
+i-berserk-sage POT_BERSERK_SAGE
+i-expedience POT_EXPEDIENCE POT_ID_LAST
 %back none
 %rim 1
 

@@ -274,6 +274,7 @@ static void _OLGREB_melee_effects(item_def* /*weapon*/, actor* attacker,
         if (defender->alive())
             defender->poison(attacker, 2, true);
     }
+    atk->trigger_attunement_mp_gain();
 }
 
 ////////////////////////////////////////////////////
@@ -842,13 +843,9 @@ static int _calc_elemental_staff_damage(beam_type flavour,
     return resist_adjust_damage(defender, flavour, postac);
 }
 
-static void _ELEMENTAL_STAFF_melee_effects(item_def*, actor* attacker,
-                                           actor* defender, int, melee_attack* atk)
+static void _do_elemental_staff_damage(actor* attacker, actor* defender,
+                                       melee_attack* atk)
 {
-    const int evoc = attacker->skill(SK_EVOCATIONS, 27);
-    if (!defender->alive() || !(x_chance_in_y(evoc, 27*27) || x_chance_in_y(evoc, 27*27)))
-        return;
-
     const char *verb = nullptr;
     beam_type flavour = BEAM_NONE;
 
@@ -892,6 +889,15 @@ static void _ELEMENTAL_STAFF_melee_effects(item_def*, actor* attacker,
 
     if (defender->alive() && flavour != BEAM_NONE)
         defender->expose_to_element(flavour, 2, attacker);
+}
+
+static void _ELEMENTAL_STAFF_melee_effects(item_def*, actor* attacker,
+                                           actor* defender, int, melee_attack* atk)
+{
+    const int evoc = attacker->skill(SK_EVOCATIONS, 27);
+    if (defender->alive() && (x_chance_in_y(evoc, 27*27) || x_chance_in_y(evoc, 27*27)))
+        _do_elemental_staff_damage(attacker, defender, atk);
+    atk->trigger_attunement_mp_gain();
 }
 
 ///////////////////////////////////////////////////
@@ -1654,6 +1660,8 @@ static void _VICTORY_world_reacts(item_def *item)
 
 static void _VICTORY_equip(item_def *item, bool */*show_msgs*/, bool /*unmeld*/)
 {
+    if (!item->props.exists(VICTORY_STAT_KEY))
+        item->props[VICTORY_STAT_KEY].get_int() = 0;
     _VICTORY_world_reacts(item);
 }
 
@@ -1904,4 +1912,22 @@ static void _FORGEWARDEN_equip(item_def */*item*/, bool *show_msgs, bool unmeld)
 
         lose_piety(piety_loss);
     }
+}
+
+static void _BOREAL_BULWARK_equip(item_def */*item*/, bool *show_msgs, bool unmeld)
+{
+    if (!unmeld && you.has_mutation(MUT_NORTH_WIND))
+    {
+        const string msg = make_stringf("You feel a strange kinship with the steel in your %s.",
+                                        you.hand_name(true).c_str());
+        _equip_mpr(show_msgs, msg.c_str());
+    }
+
+    you.duration[DUR_BOREAL_BULWARK_COOLDOWN] = random_range(550, 750);
+    mprf(MSGCH_DURATION, "You feel a cold wind start to gather around you.");
+}
+
+static void _BOREAL_BULWARK_unequip(item_def */*item*/, bool */*show_msgs*/)
+{
+    you.duration[DUR_BOREAL_BULWARK_COOLDOWN] = 0;
 }

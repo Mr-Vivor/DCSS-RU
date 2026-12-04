@@ -6,13 +6,13 @@ import re
 
 PORTALS = ('SEWER','OSSUARY','BAILEY','GULCH','GAUNTLET','ICE_CAVE','VOLCANO',
            'BAZAAR','TROVE','WIZLAB','DESOLATION','NECROPOLIS')
-SPECIAL_WORLDS = ('CRUCIBLE','ARENA')
+SPECIAL_WORLDS = ('CRUCIBLE','ARENA','XOM_ARENA')
 TREE_ORDER = ('DUNGEON','TEMPLE','LAIR','SWAMP','SHOALS','SNAKE','SPIDER','SLIME',
               'ORC','ELF','VAULTS','CRYPT','TOMB','ABYSS','DEPTHS','ZOT',
               'VESTIBULE','DIS','GEHENNA','COCYTUS','TARTARUS','PANDEMONIUM','ZIGGURAT')
 ENTRY_TILES = {'DUNGEON':'EXIT_DUNGEON','ZOT':'ENTER_ZOT_OPEN',
                'VESTIBULE':'ENTER_HELL','WIZLAB':'PORTAL_WIZARD_LAB',
-               'CRUCIBLE':'EXIT_CRUCIBLE','ARENA':'ALTAR_OKAWARU'}
+               'CRUCIBLE':'EXIT_CRUCIBLE','ARENA':'ALTAR_OKAWARU','XOM_ARENA':'ALTAR_XOM'}
 RUNE_TYPES = {key:key.lower() for key in ('SWAMP','SHOALS','SNAKE','SPIDER','SLIME',
               'VAULTS','TOMB','DIS','GEHENNA','COCYTUS','TARTARUS')}
 RUNE_TYPES['ABYSS'] = 'abyss'
@@ -237,7 +237,7 @@ class WikiNavigation:
 
     def branch_header(self, key):
         title=self.branch_names[key];row=self.branch_records[key]
-        title_block='<div class="dc-article-top">'+ '<div class="dc-article-sprite">'+self.picture(self.branch_sprites[key],title,32)+'</div><div><div class="dc-kicker">Ветви и порталы · 0.35-a0</div><div class="dc-native">'+title+'</div><div class="dc-meta">'+row['summary']+'</div></div></div>'
+        title_block='<div class="dc-article-top">'+ '<div class="dc-article-sprite">'+self.picture(self.branch_sprites[key],title,32)+'</div><div><div class="dc-kicker">Ветви и порталы · '+self.game_version+'</div><div class="dc-native">'+title+'</div><div class="dc-meta">'+row['summary']+'</div></div></div>'
         facts='<div class="dc-branch-summary"><div><b>Вход</b><span>'+self.branch_entrance(key)+'</span></div><div><b>Глубина</b><span>'+self.branch_depth(key)+'</span></div><div><b>Обозначение</b><span>'+row['abbrev']+'</span></div>'
         reward=self.branch_reward(key)
         if reward:facts+='<div><b>Цель</b><span class="dc-branch-reward">'+reward+'</span></div>'

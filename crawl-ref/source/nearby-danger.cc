@@ -150,7 +150,7 @@ static void _announce_monsters(string announcement, vector<coord_def> &visible,
     // Translate the warning and its platform-specific hint independently;
     // the original announcement is also used as an internal safety reason.
     const string warning = localise(announcement);
-    const string hint = none_visible && !you.gave_invis_clear_prompt
+    const string hint = none_visible
 #ifdef USE_TILE_WEB
             ? localise(" (Press *t to temporarily disregard this.)")
 #else
@@ -158,8 +158,6 @@ static void _announce_monsters(string announcement, vector<coord_def> &visible,
 #endif
             : "";
     mprf(MSGCH_WARN, "%s!%s", warning.c_str(), hint.c_str());
-    if (none_visible)
-        you.gave_invis_clear_prompt = true;
 
     if (Options.use_animations & UA_MONSTER_IN_SIGHT)
     {
@@ -363,7 +361,7 @@ static void _monster_threat_values(double *general, double *highest,
             continue;
 
         const int xp = exp_value(**mi);
-        const double log_xp = log((double)xp);
+        const double log_xp = log((double)xp + 1);
         sum += log_xp;
         if (xp > highest_xp)
         {

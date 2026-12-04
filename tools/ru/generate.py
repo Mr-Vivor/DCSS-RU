@@ -126,6 +126,8 @@ def outputs(entities):
             term_entries["a " + english] = article_name
     result[ROOT / "crawl-ref/source/dat/translate/ru/terms.txt"] = serialize_db(term_entries)
     system_messages = json.loads((ROOT / "localization/ru/system-messages.json").read_text(encoding="utf8"))
+    if any("\n" in key or "\r" in key for key in system_messages):
+        raise ValueError("Translation database keys must fit one line; localise() translates each line separately")
     result[ROOT / "crawl-ref/source/dat/translate/ru/system.txt"] = write_db(
         {quoted(k): quoted(v) for k, v in system_messages.items()},
         "Generated from localization/ru/system-messages.json.")

@@ -673,12 +673,12 @@ struct save_signal_mask
 {
     save_signal_mask()
     {
-        sigprocmask(SIG_SETMASK, nullptr, &old);
+        pthread_sigmask(SIG_SETMASK, nullptr, &old);
     }
 
     ~save_signal_mask()
     {
-        sigprocmask(SIG_SETMASK, &old, nullptr);
+        pthread_sigmask(SIG_SETMASK, &old, nullptr);
     }
 
     sigset_t old;
@@ -697,11 +697,12 @@ wint_t TilesFramework::await_input(bool(*has_console_input)())
     fd_set fds;
     int maxfd = m_sock;
 
-    save_signal_mask saved_sig_mask;
     sigset_t signals_to_wait_for;
     sigemptyset(&signals_to_wait_for);
     sigaddset(&signals_to_wait_for, SIGWINCH);
-    sigprocmask(SIG_BLOCK, &signals_to_wait_for, nullptr);
+    sigaddset(&signals_to_wait_for, SIGHUP);
+    sigaddset(&signals_to_wait_for, SIGQUIT);
+    sigaddset(&signals_to_wait_for, SIGINT);
 
     while (true)
     {
@@ -711,10 +712,15 @@ wint_t TilesFramework::await_input(bool(*has_console_input)())
 
         tiles.flush_messages();
 
-        if (has_console_input())
-            return 0;
-        result = pselect(maxfd + 1, &fds, nullptr, nullptr, nullptr,
-                         &saved_sig_mask.old);
+        {
+            save_signal_mask saved_sig_mask;
+            pthread_sigmask(SIG_BLOCK, &signals_to_wait_for, nullptr);
+            if (has_console_input())
+                return 0;
+            result = pselect(maxfd + 1, &fds, nullptr, nullptr, nullptr,
+                             &saved_sig_mask.old);
+        }
+
         if (has_console_input())
             return 0;
         if (result == -1 && errno == EINTR || result == 0)
@@ -1202,7 +1208,7 @@ void TilesFramework::_send_player(bool force_full)
     _update_int(force_full, c.under_penance, (bool) player_under_penance(), "penance");
     int prank = 0;
     if (you_worship(GOD_XOM))
-        prank = xom_favour_rank() - 1;
+        prank = xom_tension_pips();
     else if (!you_worship(GOD_NO_GOD))
         prank = max(0, piety_rank());
     else if (you.char_class == JOB_MONK && !you.has_mutation(MUT_FORLORN)
@@ -1309,7 +1315,7 @@ void TilesFramework::_send_player(bool force_full)
         c.position = pos;
     }
 
-    if (force_full || _update_statuses(c))
+    if (_update_statuses(c) || force_full)
     {
         json_open_array("status");
         for (const status_info &status : c.status)

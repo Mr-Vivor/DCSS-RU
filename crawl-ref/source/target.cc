@@ -1031,7 +1031,7 @@ targeter_cleave::targeter_cleave(coord_def target)
 {
     agent = &you;
     origin = you.pos();
-    bonus_reach = you.form == transformation::aqua ? 2 : 0;
+    bonus_reach = you.reach_range_bonus();
     cleave_range = you.reach_range() - bonus_reach;
     set_aim(target);
 }
@@ -2027,6 +2027,37 @@ bool targeter_poisonous_vapours::valid_aim(coord_def a)
     return true;
 }
 
+targeter_infestation::targeter_infestation(int r)
+    : targeter_smite(&you, r, 2, 2, true, false, true)
+{
+}
+
+aff_type targeter_infestation::is_affected(coord_def loc)
+{
+    if (loc == agent->pos())
+        return AFF_NO;
+    return targeter_smite::is_affected(loc);
+}
+
+bool targeter_infestation::affects_monster(const monster_info& mon)
+{
+    return mon.attitude != ATT_FRIENDLY && !mon.is(MB_INFESTATION);
+}
+
+targeter_mephitic::targeter_mephitic(const actor* caster, int r, int pow)
+    : targeter_beam(caster, r, ZAP_MEPHITIC, SPELL_MEPHITIC_CLOUD, pow,
+                    pow >= 100 ? 1 : 0, 1)
+{
+}
+
+bool targeter_mephitic::affects_monster(const monster_info& mon)
+{
+    if (!targeter_beam::affects_monster(mon))
+        return false;
+
+    return env.map_knowledge(mon.pos).cloud() != CLOUD_MEPHITIC;
+}
+
 targeter_boulder::targeter_boulder(const actor* caster, int boulder_hp)
     : targeter_beam(caster, LOS_MAX_RANGE, ZAP_IOOD, SPELL_BOULDER, 0, 0, 0),
       hp(boulder_hp)
@@ -2333,13 +2364,16 @@ bool targeter_gavotte::set_aim(coord_def a)
     if (!valid_aim(a))
         return false;
 
-    bolt tempbeam = beam;
-    tempbeam.target = a;
-    tempbeam.aimed_at_spot = false;
-    tempbeam.range = you.is_stationary() || you.stasis() ? 0 : GAVOTTE_DISTANCE;
-    tempbeam.path_taken.clear();
-    tempbeam.fire();
-    path_taken = tempbeam.path_taken;
+    if (!you.is_stationary() && !you.stasis())
+    {
+        bolt tempbeam = beam;
+        tempbeam.target = a;
+        tempbeam.aimed_at_spot = false;
+        tempbeam.range = GAVOTTE_DISTANCE;
+        tempbeam.path_taken.clear();
+        tempbeam.fire();
+        path_taken = tempbeam.path_taken;
+    }
 
     vector<monster*> affected = gavotte_affected_monsters(a - you.pos());
     for (monster* mon : affected)
@@ -2757,6 +2791,11 @@ aff_type targeter_piledriver::is_affected(coord_def loc)
             return AFF_YES;
 
     return AFF_NO;
+}
+
+bool targeter_dispersal::affects_monster(const monster_info& mon)
+{
+    return !mon.is(MB_NO_TELE);
 }
 
 targeter_teleport_other::targeter_teleport_other(const actor* act, int r) :

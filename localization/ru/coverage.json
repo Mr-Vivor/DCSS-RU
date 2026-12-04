@@ -1,13 +1,13 @@
 {
-  "entities": 584,
+  "entities": 593,
   "kinds": {
-    "monster": 283,
-    "item": 294,
+    "monster": 286,
+    "item": 300,
     "genus": 7
   },
-  "generated_game_keys": 46615,
+  "generated_game_keys": 47341,
   "review": {
-    "reviewed": 582,
+    "reviewed": 591,
     "draft": 2
   },
   "wiki_articles": 3,
@@ -15,17 +15,17 @@
     "species": 27,
     "background": 28,
     "skill": 29,
-    "branches": 5,
+    "branches": 6,
     "gods": 26,
-    "spell": 400,
-    "items": 368,
-    "ability": 155,
+    "spell": 401,
+    "items": 372,
+    "ability": 157,
     "cards": 24,
-    "unrand": 154,
+    "unrand": 157,
     "banes": 13,
     "gizmo_effects": 4,
     "item_classes": 1,
-    "monsters": 766,
+    "monsters": 769,
     "genus": 7
   },
   "static_catalogs": {
@@ -56,23 +56,35 @@
     "body-parts": 106
   },
   "static_unique_keys": 5847,
-  "additional_system_messages": 16493,
+  "additional_system_messages": 16947,
   "reviewed_artifact_powers": {
-    "fields": 103,
-    "description_lines": 129
+    "fields": 104,
+    "description_lines": 130
   },
   "reviewed_random_messages": {
     "miscname": {
-      "entries": 10,
-      "variants": 167
+      "entries": 12,
+      "variants": 180
     },
     "colourname": {
       "entries": 7,
-      "variants": 432
+      "variants": 436
     },
     "godspeak": {
-      "entries": 55,
-      "variants": 84
+      "entries": 78,
+      "variants": 224
+    },
+    "shout": {
+      "entries": 56,
+      "variants": 56
+    },
+    "montitle": {
+      "entries": 1,
+      "variants": 1
+    },
+    "monspeak": {
+      "entries": 3,
+      "variants": 13
     }
   },
   "imported_message_templates": {
@@ -81,17 +93,20 @@
     "missing": 0
   },
   "reviewed_descriptions": {
-    "items": 317,
+    "items": 321,
     "skills": 29,
     "egos": 80,
     "spells": 398,
-    "ability": 155,
-    "monsters": 740,
-    "status": 233,
+    "ability": 156,
+    "monsters": 743,
+    "status": 250,
     "cards": 24,
-    "unrand": 153,
+    "unrand": 154,
     "features": 300,
-    "mutations": 265
+    "mutations": 265,
+    "monstatus": 4,
+    "branches": 1,
+    "quotes": 5
   },
   "descriptions": {
     "species": 27,

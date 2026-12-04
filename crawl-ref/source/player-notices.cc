@@ -116,6 +116,7 @@ static monster_type _mons_merge_genus(monster_type mc)
         case MONS_ZOMBIE:
         case MONS_SIMULACRUM:
         case MONS_DRAUGR:
+        case MONS_MANNEQUIN:
             return mons_genus(mc);
 
         default:
@@ -322,8 +323,8 @@ static string _describe_monsters_from_species(const vector<details> &species,
         {
             string name = det.name;
             const monster_type base_type =
-                mons_is_zombified(*(det.mon)) ? det.mon->base_monster
-                                              : det.mon->type;
+                det.mon->is_derived() ? det.mon->base_monster
+                                      : det.mon->type;
             // Treat all monsters with unique base types as named, since zombified
             // uniques keep their names.
             if ((det.mon->is_named() || mons_is_unique(base_type)) && det.count == 1)
@@ -691,8 +692,10 @@ void seen_monster(monster* mons, bool do_encounter_message)
         && coinflip()
         && mons->get_experience_level() >= random2(you.experience_level))
     {
-        mprf(MSGCH_GOD, GOD_GOZAG, "Gozag incites %s against you.",
-                mons->name(DESC_THE).c_str());
+        mprf(MSGCH_GOD, GOD_GOZAG, "Gozag grants %s a complimentary blessing in "
+                                   "exchange for %s services.",
+                mons->name(DESC_THE).c_str(),
+                mons->pronoun(PRONOUN_POSSESSIVE).c_str());
         gozag_incite(mons);
     }
 
@@ -713,4 +716,13 @@ void seen_monster(monster* mons, bool do_encounter_message)
 
     if (you.form == transformation::maw)
         maw_hunger_check(mons);
+}
+
+// Have the player remember the locations of all previously-visible invisible
+// monsters after they lose the ability to see them.
+void mark_unseen_monsters()
+{
+    for (monster_iterator mi; mi; ++mi)
+        if (testbits((*mi)->flags, MF_WAS_IN_VIEW) && !you.can_see(**mi))
+            mi->sense_if_invisible();
 }

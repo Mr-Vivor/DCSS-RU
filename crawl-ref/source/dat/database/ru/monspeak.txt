@@ -1,0 +1,73 @@
+# Generated from localization/ru/random-messages.json; reviewed random-message variants.
+%%%%
+Boreas
+
+@The_monster@ говорит: "Поклянись мне в верности, и я, возможно, проявлю снисхождение. А может, и нет."
+
+@The_monster@ говорит: "Если меня не страшит даже Зот, чего надеешься добиться ты?"
+
+@The_monster@ говорит: "Пока дует ветер, я стою!"
+
+@The_monster@ говорит: "Я заберу всё, что принадлежит мне."
+
+@The_monster@ говорит: "Северный ветер не сдаётся."
+
+@The_monster@ говорит: "И короли, и простолюдины ищут от меня укрытия!"
+
+w:30
+@The_monster@ говорит: "{{
+  if you.race() ~= "Gale Centaur" then
+    return "Знай своё место!"
+  elseif you.mutation("North Wind's embodiment") > 0 then
+    return "Родич? По сравнению со мной ты едва ли лучше дворняги."
+  elseif you.mutation("South Wind's embodiment") > 0 then
+    return "И это лучшее, что Южный ветер смог выставить против меня? Ты ничтожество."
+  elseif you.mutation("East Wind's embodiment") > 0 then
+    return "И это лучшее, что Восточный ветер смог выставить против меня? Ты ничтожество."
+  elseif you.mutation("West Wind's embodiment") > 0 then
+    return "И это лучшее, что Западный ветер смог выставить против меня? Ты ничтожество."
+  end
+}}" @player_only@
+
+w:30
+@The_monster@ говорит: "{{
+  if you.race() ~= "Gale Centaur" then
+    return "Зима гонит прочь все прочие времена года."
+  elseif you.mutation("North Wind's embodiment") > 0 then
+    return "Моя Зима поглотит твою."
+  elseif you.mutation("South Wind's embodiment") > 0 then
+    return "Даже летнее тепло не может вечно сдерживать Зиму."
+  elseif you.mutation("East Wind's embodiment") > 0 then
+    return "Осени суждено уступить Зиме."
+  elseif you.mutation("West Wind's embodiment") > 0 then
+    return "Моя Зима переживёт твою Весну."
+  end
+}}" @player_only@
+
+@The_monster@ говорит: {{
+  if you.zot_orb_monster() == "orbs of winter" then
+    return '"Зима живёт в Царстве Зота, а Зима склоняется передо мной!"'
+  else
+    return '"Сфера по праву принадлежит мне."'
+  end
+}}
+%%%%
+Boreas killed
+
+@The_monster@ хрипит, и с @possessive@ последним вздохом звучат слова: "{{
+  if you.mutation("North Wind's embodiment") > 0 then
+    return "Отец... почему ты выбрал... их?"
+  elseif you.race() == "Gale Centaur" then
+    return "Я плюю... на твою кровь...."
+  else
+    return "Пусть ты никогда больше не узнаешь тепла...."
+  end
+}}" @player_only@
+%%%%
+disguise success
+
+@The_monster@ говорит: "Наверное, просто ветер...."
+
+@The_monster@ бормочет: "Скорее всего, крыса."
+
+@The_monster@ спрашивает: "Здесь кто-нибудь есть?"

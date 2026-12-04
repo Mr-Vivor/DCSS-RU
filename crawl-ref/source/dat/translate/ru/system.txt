@@ -56814,7 +56814,7 @@ a silver statue
 %%%%
 a scintillating statue
 
-переливающаяся статуя
+мерцающая статуя
 %%%%
 A scintillating statue
 
@@ -56822,7 +56822,7 @@ A scintillating statue
 %%%%
 the scintillating statue
 
-переливающаяся статуя
+мерцающая статуя
 %%%%
 the mystic cage
 
@@ -57074,11 +57074,11 @@ the skull pike
 %%%%
 the assortment of trash
 
-куча мусора
+куча разного мусора
 %%%%
 an assortment of trash
 
-куча мусора
+куча разного мусора
 %%%%
 An assortment of trash
 
@@ -65971,3 +65971,1819 @@ But who can get another life again?”
 trans. William H. Goodwin, 1878.
 
 Русский пересказ по английскому переводу У. Х. Гудвина, 1878.
+%%%%
+, Contam (up to %d%%)
+
+, загрязнение (до %d%%)
+%%%%
+Chaos Eisegesis
+
+Хаотическое толкование
+%%%%
+Eisegesis: %s
+
+Толкование: %s
+%%%%
+Eisegesis: @spell@
+
+Толкование: @spell@
+%%%%
+Purchase Blessing
+
+Покупка благословения
+%%%%
+Purchase which blessing?
+
+Какое благословение купить?
+%%%%
+purchase blessings with gold
+
+покупать благословения за золото
+%%%%
+@Ally@ is already by your side!
+
+@Ally@ уже рядом с вами!
+%%%%
+Your apostles are already by your side.
+
+Ваши апостолы уже рядом с вами.
+%%%%
+Your apostle is already by your side.
+
+Ваш апостол уже рядом с вами.
+%%%%
+You feel a strange kinship with the steel in your @bodypart@.
+
+Вы чувствуете странное родство со сталью в своих {prep}@bodypart@.
+%%%%
+You feel a cold wind start to gather around you.
+
+Вокруг вас начинает собираться холодный ветер.
+%%%%
+Your divine shield
+
+Ваш божественный щит
+%%%%
+The divine shield protecting %s
+
+Божественный щит, защищающий %s
+%%%%
+You block the attack: %s.
+
+Вы блокируете атаку: %s.
+%%%%
+You block and reflect the attack: %s!
+
+Вы блокируете и отражаете атаку: %s!
+%%%%
+%s blocks the attack: %s.
+
+%s блокирует атаку: %s.
+%%%%
+%s blocks and reflects the attack: %s!
+
+%s блокирует и отражает атаку: %s!
+%%%%
+Your evasion is greatly reduced while moving.
+
+Ваше уклонение сильно снижено при перемещении.
+%%%%
+tiny gold coin
+
+крошечная золотая монета
+%%%%
+orange crystal pebble
+
+оранжевый кристаллический камешек
+%%%%
+fossilised glass eye
+
+окаменевший стеклянный глаз
+%%%%
+glittering crystal
+
+сверкающий кристалл
+%%%%
+blast of chaos
+
+взрыв хаоса
+%%%%
+chaotic barrage
+
+хаотический шквал
+%%%%
+explosive blast of chaos
+
+взрывной выброс хаоса
+%%%%
+@Creature@ is distracted by the glint of gold.
+
+Блеск золота отвлекает {acc}@creature@.
+%%%%
+It may inflict chaotic effects on those who attack you.
+
+Может подвергать действию хаоса тех, кто атакует вас.
+%%%%
+It may inflict chaos on those you attack in melee.
+
+Может подвергать действию хаоса тех, кого вы атакуете в ближнем бою.
+%%%%
+" (max power: "
+
+" (при максимальной силе: "
+%%%%
+"Chaos blast: "
+
+"Взрыв хаоса: "
+%%%%
+"Shooting stars: "
+
+"Падающие звёзды: "
+%%%%
+Cooldown
+
+Перезарядка
+%%%%
+Max HP loss
+
+Потеря макс. ОЗ
+%%%%
+Charge time
+
+Подготовка
+%%%%
+Bonus AC
+
+Прибавка к Бр
+%%%%
+Self drain
+
+Истощение себя
+%%%%
+Your swarm has recently come to your defence.
+
+Ваш рой недавно встал на вашу защиту.
+%%%%
+Your limbs are incredibly long.
+
+Ваши конечности невероятно длинны.
+%%%%
+Your limbs return to their normal size.
+
+Ваши конечности возвращаются к обычному размеру.
+%%%%
+You are quickly growing irritated.
+
+Вы быстро теряете терпение.
+%%%%
+You rampage instantly towards enemies.
+
+Вы мгновенно сближаетесь с врагами натиском.
+%%%%
+Your burst of speed ends.
+
+Ваш стремительный рывок окончен.
+%%%%
+You are rapidly tossing pebbles at your foes.
+
+Вы стремительно осыпаете врагов камешками.
+%%%%
+perfectly disguised
+
+полностью замаскированы
+%%%%
+disguised
+
+замаскированы
+%%%%
+You are stumbling and have reduced evasion.
+
+Вы спотыкаетесь, и ваше уклонение снижено.
+%%%%
+stumbling
+
+спотыкаетесь
+%%%%
+on second wind cooldown
+
+ждёте восстановления второго дыхания
+%%%%
+second wind cooldown
+
+восстановление второго дыхания
+%%%%
+You have recently used your second wind
+
+Вы недавно использовали второе дыхание
+%%%%
+You feel your endurance being bolstered by the wind.
+
+Вы чувствуете, как ветер вновь укрепляет вашу выносливость.
+%%%%
+Your body feels full of potential once again.
+
+В вашем теле вновь таится множество возможностей.
+%%%%
+gate leading to Xom's Arena
+
+врата на Арену Ксома
+%%%%
+@Creature@ breaks apart into shimmering stars!
+
+@Creature@ распадается на мерцающие звёзды!
+%%%%
+Xom returns @creature@ to life.
+
+Ксом возвращает к жизни {acc}@creature@.
+%%%%
+You have finished assembling a new disguise.
+
+Вы закончили готовить новую маскировку.
+%%%%
+@Creature@ spells are empowered.
+
+Заклинания {gen}@creature@ усилены.
+%%%%
+berserk sage
+
+мудреца-берсерка
+%%%%
+expedience
+
+неудержимого натиска
+%%%%
+A flurry of pebbles and grit begins flying from you!
+
+От вас во все стороны летят камешки и песок!
+%%%%
+A final flurry of detritus flies from you.
+
+От вас разлетается последняя горсть обломков.
+%%%%
+@Creature@ is struck blind by the light.
+
+Свет ослепляет {acc}@creature@.
+%%%%
+You are blinded by the light!
+
+Свет ослепляет вас!
+%%%%
+Your @weapon@ shimmers with wild colours.
+
+На {prep}@weapon@ переливаются неистовые краски.
+%%%%
+Your @weapon@ flashes viciously!
+
+Свирепая вспышка озаряет {acc}@weapon@!
+%%%%
+Your @weapon@ flash viciously!
+
+Свирепая вспышка озаряет {acc}@weapon@!
+%%%%
+@Creature@ is distracted by @source@.
+
+Внимание {gen}@creature@ привлекает @source@.
+%%%%
+your tail
+
+ваш хвост
+%%%%
+@Creature@ loses form entirely.
+
+@Creature@ полностью утрачивает форму.
+%%%%
+your guardian
+
+ваш хранитель
+%%%%
+guardian
+
+хранитель
+%%%%
+maybe fake
+
+возможно, иллюзия
+%%%%
+Your guardian avoids your attack.
+
+Ваш хранитель избегает вашей атаки.
+%%%%
+A bracing wind gives @creature@ the strength to keep fighting!
+
+Бодрящий ветер даёт {dat}@creature@ силы продолжать бой!
+%%%%
+You trail magic in your wake.
+
+Вы оставляете за собой магический след.
+%%%%
+Foes you shock or burn may be outlined in light.
+
+Враги, которым вы наносите урон электричеством или огнём, могут быть окружены светом.
+%%%%
+Foes you shock or burn are regularly outlined in light.
+
+Враги, которым вы наносите урон электричеством или огнём, часто оказываются окружены светом.
+%%%%
+You are stricken with the %s%s.
+
+На вас обрушивается %s%s.
+%%%%
+" (...for a very short time)"
+
+" (совсем ненадолго)"
+%%%%
+Protean flesh bursts from your body and begins taking on the form of @creature@!
+
+Из вашего тела вырывается изменчивая плоть и начинает принимать облик {gen}@creature@!
+%%%%
+You feel a bracing wind giving you strength to keep fighting!
+
+Бодрящий ветер даёт вам силы продолжать бой!
+%%%%
+Gozag grants @creature@ a complimentary blessing in exchange for his services.
+
+Гозаг бесплатно благословляет {acc}@creature@ в обмен на службу.
+%%%%
+Gozag grants @creature@ a complimentary blessing in exchange for her services.
+
+Гозаг бесплатно благословляет {acc}@creature@ в обмен на службу.
+%%%%
+Gozag grants @creature@ a complimentary blessing in exchange for its services.
+
+Гозаг бесплатно благословляет {acc}@creature@ в обмен на службу.
+%%%%
+Gozag grants @creature@ a complimentary blessing in exchange for their services.
+
+Гозаг бесплатно благословляет {acc}@creature@ в обмен на службу.
+%%%%
+Some mannequins begin to dance....
+
+Несколько манекенов начинают танцевать....
+%%%%
+A mannequin begins to dance....
+
+Манекен начинает танцевать....
+%%%%
+A chaotic battlecube coalesces beside you.
+
+Рядом с вами возникает боевой многогранник хаоса.
+%%%%
+You feel your defences recover.
+
+Вы чувствуете, как ваша защита восстанавливается.
+%%%%
+Your magic anchors you in place.
+
+Ваша магия закрепляет вас на месте.
+%%%%
+You gain both the wisdom and the impatience of a great sage.
+
+Вы обретаете мудрость великого мудреца — и его нетерпение.
+%%%%
+Now is no time to get drunk.
+
+Сейчас не время напиваться.
+%%%%
+You feel in a tremendous hurry.
+
+Вы чувствуете, что нужно немедленно спешить.
+%%%%
+Gozag exacts a cancellation fee of @num@ gold.
+
+Гозаг удерживает плату за расторжение договора: @num@ золота.
+%%%%
+immune to blinking
+
+невосприимчивость к скачкам
+%%%%
+immune to dispersal
+
+невосприимчивость к рассеиванию
+%%%%
+immune to teleportation
+
+невосприимчивость к телепортации
+%%%%
+AC (50% for electric explosions, 100% otherwise)
+
+Бр (50% для электрических взрывов, 100% в остальных случаях)
+%%%%
+AC (x3 for rubble, x1 otherwise)
+
+Бр (×3 для обломков, ×1 в остальных случаях)
+%%%%
+rNeg (5% per level), rTorment
+
+Сопр. отрицательной энергии (5% за уровень), сопр. мучению
+%%%%
+AC (initial damage only), EV (initial damage only)
+
+Бр и Укл (только для начального урона)
+%%%%
+rC (50% for explosion, 100% otherwise)
+
+Сопр. холоду (50% для взрыва, 100% в остальных случаях)
+%%%%
+AC (explosion only)
+
+Бр (только для взрыва)
+%%%%
+You anchor yourself in place and focus your resilience into a mighty blast.
+
+Вы закрепляете себя на месте и сосредотачиваете свою стойкость в могучей ударной волне.
+%%%%
+You hear a cheerful croaking...
+
+Вы слышите весёлое кваканье...
+%%%%
+You hear a very distant croak, but nothing seems to happen.
+
+Издалека доносится кваканье, но, похоже, больше ничего не происходит.
+%%%%
+@Creature@ violently unleashes its stored power!
+
+@Creature@ бурно высвобождает накопленную силу!
+%%%%
+You exit @branch@.
+
+Вы покидаете: @branch@.
+%%%%
+You are bolstered by spread misfortune (+%.1f AC)
+
+Чужие несчастья укрепляют вашу защиту (+%.1f Бр)
+%%%%
+trickster (+%.1f AC)
+
+трюкач (+%.1f Бр)
+%%%%
+on disguise cooldown
+
+ждёте восстановления маскировки
+%%%%
+blessing of cleaving (@brand@)
+
+благословение рассечения (@brand@)
+%%%%
+blessing of eisegesis (@spell@)
+
+благословение хаотического толкования (@spell@)
+%%%%
+blessing of guardians (@creature@)
+
+благословение хранителей (@creature@)
+%%%%
+blessing of spellstride (@spell@)
+
+благословение натиска чар (@spell@)
+%%%%
+blessing of mannequins
+
+благословение манекенов
+%%%%
+blessing of battleshape
+
+благословение боевого многогранника
+%%%%
+blessing of protean form
+
+благословение изменчивой плоти
+%%%%
+blessing of disguise
+
+благословение маскировки
+%%%%
+invokes a devourer's trap upon you
+
+обрушивает на вас ловушку пожирателя
+%%%%
+sets off a devourer's trap
+
+приводит в действие ловушку пожирателя
+%%%%
+Your @limbs@ grow incredibly long!
+
+Ваши @limbs@ невероятно удлиняются!
+%%%%
+Your @limbs1@ and @limbs2@ grow incredibly long!
+
+Ваши @limbs1@ и @limbs2@ невероятно удлиняются!
+%%%%
+@Creature@ shimmers and splits into @copies@!
+
+@Creature@ мерцает и разделяется на копии: @copies@!
+%%%%
+@Actor@ dispatches reinforcements to the rest of the floor.
+
+@Actor@ отправляет подкрепления в другие части этажа.
+%%%%
+most pitiful
+
+самый жалкий
+%%%%
+Xom even heals you! (How generous.)
+
+Ксом даже исцеляет вас! (Какая щедрость.)
+%%%%
+Xom locks all of the stairs on the floor! (Kill monsters to unlock them again.)
+
+Ксом запечатывает все лестницы на этаже! (Убивайте врагов, чтобы снова открыть их.)
+%%%%
+Xom's whimsy
+
+прихоть Ксома
+%%%%
+your bare @hands@
+
+ваши голые @hands@
+%%%%
+Xom grants you chaotic knowledge of @spell@.
+
+Ксом дарует вам хаотическое знание заклинания «@spell@».
+%%%%
+Xom grants you @num@ devoted guardians.
+
+Ксом дарует вам верных хранителей: @num@.
+%%%%
+Xom grants you a devoted guardian.
+
+Ксом дарует вам верного хранителя.
+%%%%
+You manifest living @kind@ spells as you rampage.
+
+Двигаясь натиском, вы создаёте живые заклинания: @kind@.
+%%%%
+Xom raises dopplegangers of enemies you slay.
+
+Ксом создаёт двойников убитых вами врагов.
+%%%%
+A polyhedron of chaotic magic now fights alongside you.
+
+Теперь на вашей стороне сражается многогранник хаотической магии.
+%%%%
+Your body ripples with infinite possibility.
+
+По вашему телу пробегает рябь бесконечных возможностей.
+%%%%
+You feel like a master of disguise.
+
+Вы чувствуете себя мастером маскировки.
+%%%%
+You disguise yourself as a nondescript pile of rubble
+
+Вы маскируетесь под неприметную груду обломков
+%%%%
+You disguise yourself as a common bush
+
+Вы маскируетесь под обычный куст
+%%%%
+You disguise yourself as a convenient statue
+
+Вы маскируетесь под удачно расположенную статую
+%%%%
+You disguise yourself as an ordinary barrel
+
+Вы маскируетесь под обычную бочку
+%%%%
+With no witnesses left, you stow your disguise for future use.
+
+Свидетелей не осталось; вы сохраняете маскировку для следующего раза.
+%%%%
+Your disguise falls apart.
+
+Ваша маскировка распадается.
+%%%%
+Your cleaving frenzy subsides.
+
+Ваша ярость рассечения утихает.
+%%%%
+Your divinely inspired misunderstanding of @spell@ fades.
+
+Вдохновлённое богом превратное толкование заклинания «@spell@» покидает вас.
+%%%%
+Xom sends your guardian elsewhere.
+
+Ксом отправляет вашего хранителя куда-то ещё.
+%%%%
+Xom sends your guardians elsewhere.
+
+Ксом отправляет ваших хранителей куда-то ещё.
+%%%%
+Xom cuts the strings.
+
+Ксом обрезает нити.
+%%%%
+You no longer feel a connection to @companion@.
+
+Вы больше не чувствуете связи с {ins}@companion@.
+%%%%
+your battlecube
+
+ваш боевой многогранник
+%%%%
+Your body no longer feels quite so unstable.
+
+Ваше тело больше не кажется таким изменчивым.
+%%%%
+You feel abruptly conspicuous.
+
+Вы вдруг чувствуете, что слишком бросаетесь в глаза.
+%%%%
+It can block and reflect piercing ranged attacks, explosive projectiles, and magical attacks against the wielder's willpower.
+
+Позволяет блокировать и отражать пробивающие дальние атаки, взрывающиеся снаряды и магические атаки против Воли владельца.
+%%%%
+You are bathed in light that prevents you from turning invisible. Whenever you enter another floor, you announce yourself to nearby enemies and refuse to leave the floor again for some time.
+
+Вы окружены светом и не можете стать невидимыми. На каждом новом этаже вы объявляете врагам поблизости о своём прибытии и некоторое время отказываетесь покидать этот этаж.
+%%%%
+When you are badly injured, it rapidly regenerates a percentage of your health.
+
+Когда вы тяжело ранены, быстро восстанавливает часть вашего здоровья.
+%%%%
+{unrand-prop}SecondWind
+
+{unrand-prop}Второе дыхание
+%%%%
+{item-inscription}SecondWind
+
+{item-inscription}ВторДых
+%%%%
+SecondWind
+
+ВторДых
+%%%%
+Boreas
+
+Борей
+%%%%
+chaos battleshape
+
+боевой многогранник хаоса
+%%%%
+mannequin
+
+манекен
+%%%%
+mannequins
+
+манекены
+%%%%
+bone dragon armour
+
+доспех костяного дракона
+%%%%
+Boreal Bulwark
+
+Северный оплот
+%%%%
+boreal bulwark
+
+Северный оплот
+%%%%
+potion of berserk sage
+
+зелье мудреца-берсерка
+%%%%
+potion of expedience
+
+зелье неудержимого натиска
+%%%%
+scroll of frog
+
+свиток лягушки
+%%%%
+scroll of plinking
+
+свиток обстрела камешками
+%%%%
+Plinking
+
+Обстрел камешками
+%%%%
+Guardian
+
+Хранитель
+%%%%
+Protean
+
+Многоликий
+%%%%
+Sneaky
+
+Маскировка
+%%%%
+Troupe
+
+Труппа
+%%%%
+Troupe+
+
+Труппа+
+%%%%
+Battleshape
+
+Многогранник
+%%%%
+Eisegesis
+
+Толкование
+%%%%
+Spellstride
+
+Натиск чар
+%%%%
+Irate
+
+Раздражение
+%%%%
+Reach+
+
+Дальность+
+%%%%
+Cleave+
+
+Рассеч+
+%%%%
+Lock
+
+Запеч.
+%%%%
+Plink
+
+Камешки
+%%%%
+Disguised
+
+Маскировка
+%%%%
+-Disguise
+
+-Маскир.
+%%%%
+-Flesh
+
+-Плоть
+%%%%
+-2ndWind
+
+-ВторДых
+%%%%
+Rampage+++
+
+Натиск+++
+%%%%
+extra reach
+
+увеличенная дальность
+%%%%
+reach+
+
+дальность+
+%%%%
+irate
+
+теряете терпение
+%%%%
+plinking
+
+обстрел камешками
+%%%%
+plink
+
+камешки
+%%%%
+rampage+
+
+натиск+
+%%%%
+rampage 7
+
+натиск на любое расстояние
+%%%%
+indomitable
+
+непоколебимы
+%%%%
+Arena?
+
+Арена Ксома
+%%%%
+Xom's Arena
+
+Арена Ксома
+%%%%
+Lock (@num@)
+
+Запеч. (@num@)
+%%%%
+{xom-hud}Protean
+
+{xom-hud}Изменчивость
+%%%%
+Xom's Canvas
+
+Полотно Ксома
+%%%%
+the Xom's Canvas
+
+Полотно Ксома
+%%%%
+, Xom's Canvas
+
+, Полотно Ксома
+%%%%
+Aleatoric Ace
+
+Ас случайностей
+%%%%
+the Aleatoric Ace
+
+Ас случайностей
+%%%%
+Hand of Misfortune
+
+Длань несчастья
+%%%%
+the Hand of Misfortune
+
+Длань несчастья
+%%%%
+Avatar of the Absurd
+
+Аватар абсурда
+%%%%
+the Avatar of the Absurd
+
+Аватар абсурда
+%%%%
+Heavens' Harlequin
+
+Небесный арлекин
+%%%%
+the Heavens' Harlequin
+
+Небесный арлекин
+%%%%
+Bringer of Disorder
+
+Вестник беспорядка
+%%%%
+the Bringer of Disorder
+
+Вестник беспорядка
+%%%%
+Hopelessly Reckless
+
+Безнадёжно безрассудный
+%%%%
+the Hopelessly Reckless
+
+Безнадёжно безрассудный
+%%%%
+Calamity-Blessed
+
+Благословлённый бедствиями
+%%%%
+the Calamity-Blessed
+
+Благословлённый бедствиями
+%%%%
+Living Farce
+
+Живой фарс
+%%%%
+the Living Farce
+
+Живой фарс
+%%%%
+Champion of Folly
+
+Поборник безумств
+%%%%
+the Champion of Folly
+
+Поборник безумств
+%%%%
+Lord of Playthings
+
+Повелитель игрушек
+%%%%
+the Lord of Playthings
+
+Повелитель игрушек
+%%%%
+Circus Champion
+
+Чемпион цирка
+%%%%
+the Circus Champion
+
+Чемпион цирка
+%%%%
+Prime Anarchist
+
+Первый анархист
+%%%%
+the Prime Anarchist
+
+Первый анархист
+%%%%
+Unburdened By Reality
+
+Не обременённый реальностью
+%%%%
+the Unburdened By Reality
+
+Не обременённый реальностью
+%%%%
+, Unburdened By Reality
+
+, Не обременённый реальностью
+%%%%
+Connoisseur of Chaos
+
+Ценитель хаоса
+%%%%
+the Connoisseur of Chaos
+
+Ценитель хаоса
+%%%%
+Procedurally Generated
+
+Процедурно созданный
+%%%%
+the Procedurally Generated
+
+Процедурно созданный
+%%%%
+Crown Chesspiece
+
+Коронная фигура
+%%%%
+the Crown Chesspiece
+
+Коронная фигура
+%%%%
+Profoundly Silly
+
+Глубоко нелепый
+%%%%
+the Profoundly Silly
+
+Глубоко нелепый
+%%%%
+Dismantled Masterpiece
+
+Разобранный шедевр
+%%%%
+the Dismantled Masterpiece
+
+Разобранный шедевр
+%%%%
+Ringmaster's Favourite
+
+Любимец шпрехшталмейстера
+%%%%
+the Ringmaster's Favourite
+
+Любимец шпрехшталмейстера
+%%%%
+Divine Plaything
+
+Божественная игрушка
+%%%%
+the Divine Plaything
+
+Божественная игрушка
+%%%%
+Riotous Rainbow
+
+Буйная радуга
+%%%%
+the Riotous Rainbow
+
+Буйная радуга
+%%%%
+Extremely Free Spirit
+
+Чрезвычайно вольный дух
+%%%%
+the Extremely Free Spirit
+
+Чрезвычайно вольный дух
+%%%%
+Godsjester
+
+Шут богов
+%%%%
+the Godsjester
+
+Шут богов
+%%%%
+Whimsical Wunderkind
+
+Капризный вундеркинд
+%%%%
+the Whimsical Wunderkind
+
+Капризный вундеркинд
+%%%%
+Survivor of Endless Pranks
+
+Переживший бесконечные розыгрыши
+%%%%
+the Survivor of Endless Pranks
+
+Переживший бесконечные розыгрыши
+%%%%
+, Survivor of Endless Pranks
+
+, Переживший бесконечные розыгрыши
+%%%%
+Apex Predator
+
+Высший хищник
+%%%%
+the Apex Predator
+
+Высший хищник
+%%%%
+Arachnophile
+
+Арахнофил
+%%%%
+the Arachnophile
+
+Арахнофил
+%%%%
+Beeserker
+
+Пчелоберсерк
+%%%%
+the Beeserker
+
+Пчелоберсерк
+%%%%
+Black Horse
+
+Чёрный конь
+%%%%
+the Black Horse
+
+Чёрный конь
+%%%%
+Bloodprince
+
+Князь крови
+%%%%
+the Bloodprince
+
+Князь крови
+%%%%
+Brewmaster
+
+Мастер выпивки
+%%%%
+the Brewmaster
+
+Мастер выпивки
+%%%%
+Copycat
+
+Подражатель
+%%%%
+the Copycat
+
+Подражатель
+%%%%
+Cordyceps Champion
+
+Поборник кордицепса
+%%%%
+the Cordyceps Champion
+
+Поборник кордицепса
+%%%%
+Dragonlord
+
+Драконий владыка
+%%%%
+the Dragonlord
+
+Драконий владыка
+%%%%
+Endless Swarm
+
+Бесконечный рой
+%%%%
+the Endless Swarm
+
+Бесконечный рой
+%%%%
+Farsighted
+
+Дальнозоркий
+%%%%
+the Farsighted
+
+Дальнозоркий
+%%%%
+Godsmith
+
+Кузнец богов
+%%%%
+the Godsmith
+
+Кузнец богов
+%%%%
+Golden Calf
+
+Золотой телец
+%%%%
+the Golden Calf
+
+Золотой телец
+%%%%
+Hedgehog
+
+Ёж
+%%%%
+the Hedgehog
+
+Ёж
+%%%%
+Hippocampus
+
+Гиппокамп
+%%%%
+the Hippocampus
+
+Гиппокамп
+%%%%
+Hundred Blades
+
+Сотня клинков
+%%%%
+the Hundred Blades
+
+Сотня клинков
+%%%%
+Insatiable
+
+Ненасытный
+%%%%
+the Insatiable
+
+Ненасытный
+%%%%
+Jellied Eel
+
+Угорь в желе
+%%%%
+the Jellied Eel
+
+Угорь в желе
+%%%%
+Leopard Gecko
+
+Леопардовый геккон
+%%%%
+the Leopard Gecko
+
+Леопардовый геккон
+%%%%
+Little Ice Age
+
+Малый ледниковый период
+%%%%
+the Little Ice Age
+
+Малый ледниковый период
+%%%%
+Lone Wolf
+
+Одинокий волк
+%%%%
+the Lone Wolf
+
+Одинокий волк
+%%%%
+Nuckelavee
+
+Нукелави
+%%%%
+the Nuckelavee
+
+Нукелави
+%%%%
+Pale Horse
+
+Бледный конь
+%%%%
+the Pale Horse
+
+Бледный конь
+%%%%
+Papyrus Preeminent
+
+Владыка папирусов
+%%%%
+the Papyrus Preeminent
+
+Владыка папирусов
+%%%%
+Piranha
+
+Пиранья
+%%%%
+the Piranha
+
+Пиранья
+%%%%
+Red Horse
+
+Рыжий конь
+%%%%
+the Red Horse
+
+Рыжий конь
+%%%%
+Riddle's Answer
+
+Разгадка
+%%%%
+the Riddle's Answer
+
+Разгадка
+%%%%
+Storm of the Century
+
+Буря столетия
+%%%%
+the Storm of the Century
+
+Буря столетия
+%%%%
+Tideshaper
+
+Повелитель приливов
+%%%%
+the Tideshaper
+
+Повелитель приливов
+%%%%
+Veil Piercer
+
+Пронзающий завесу
+%%%%
+the Veil Piercer
+
+Пронзающий завесу
+%%%%
+White Horse
+
+Белый конь
+%%%%
+the White Horse
+
+Белый конь
+%%%%
+Who Moves the Sun
+
+Движущий Солнце
+%%%%
+the Who Moves the Sun
+
+Движущий Солнце
+%%%%
+, Who Moves the Sun
+
+, Движущий Солнце
+%%%%
+Whose Coils Crush All
+
+Сокрушающий всё кольцами
+%%%%
+the Whose Coils Crush All
+
+Сокрушающий всё кольцами
+%%%%
+, Whose Coils Crush All
+
+, Сокрушающий всё кольцами
+%%%%
+of a Hundred Blades
+
+Сотня клинков
+%%%%
+Stunt@genus@
+
+Каскадёр (@genus@)
+%%%%
+@Genus@ O' War
+
+Воин (@genus@)
+%%%%
+You disguise yourself as a nondescript pile of rubble to avoid @observer@ notice.
+
+Вы маскируетесь под неприметную груду обломков, чтобы не привлечь внимания {gen}@observer@.
+%%%%
+You disguise yourself as a common bush to avoid @observer@ notice.
+
+Вы маскируетесь под обычный куст, чтобы не привлечь внимания {gen}@observer@.
+%%%%
+You disguise yourself as a convenient statue to avoid @observer@ notice.
+
+Вы маскируетесь под удачно расположенную статую, чтобы не привлечь внимания {gen}@observer@.
+%%%%
+You disguise yourself as an ordinary barrel to avoid @observer@ notice.
+
+Вы маскируетесь под обычную бочку, чтобы не привлечь внимания {gen}@observer@.
+%%%%
+@weapon@ grow dense and you feel ready to concuss everything with it.
+
+Дар отбрасывания усиливает ваше оружие или конечности (@weapon@)!
+%%%%
+@weapon@ grow dense and you feel ready to concuss everything with them.
+
+Дар отбрасывания усиливает ваше оружие или конечности (@weapon@)!
+%%%%
+@weapon@ grows dense and you feel ready to concuss everything with it.
+
+Дар отбрасывания усиливает ваше оружие или конечности (@weapon@)!
+%%%%
+@weapon@ grows dense and you feel ready to concuss everything with them.
+
+Дар отбрасывания усиливает ваше оружие или конечности (@weapon@)!
+%%%%
+@weapon@ glint sharply and you feel ready to sunder everything with it.
+
+Дар сокрушения усиливает ваше оружие или конечности (@weapon@)!
+%%%%
+@weapon@ glint sharply and you feel ready to sunder everything with them.
+
+Дар сокрушения усиливает ваше оружие или конечности (@weapon@)!
+%%%%
+@weapon@ glints sharply and you feel ready to sunder everything with it.
+
+Дар сокрушения усиливает ваше оружие или конечности (@weapon@)!
+%%%%
+@weapon@ glints sharply and you feel ready to sunder everything with them.
+
+Дар сокрушения усиливает ваше оружие или конечности (@weapon@)!
+%%%%
+@weapon@ quiver with scorn and you feel ready to rebuke everything with it.
+
+Дар кары усиливает ваше оружие или конечности (@weapon@)!
+%%%%
+@weapon@ quiver with scorn and you feel ready to rebuke everything with them.
+
+Дар кары усиливает ваше оружие или конечности (@weapon@)!
+%%%%
+@weapon@ quivers with scorn and you feel ready to rebuke everything with it.
+
+Дар кары усиливает ваше оружие или конечности (@weapon@)!
+%%%%
+@weapon@ quivers with scorn and you feel ready to rebuke everything with them.
+
+Дар кары усиливает ваше оружие или конечности (@weapon@)!
+%%%%
+@weapon@ gleam with valour and you feel ready to face down everything with it.
+
+Дар доблести усиливает ваше оружие или конечности (@weapon@)!
+%%%%
+@weapon@ gleam with valour and you feel ready to face down everything with them.
+
+Дар доблести усиливает ваше оружие или конечности (@weapon@)!
+%%%%
+@weapon@ gleams with valour and you feel ready to face down everything with it.
+
+Дар доблести усиливает ваше оружие или конечности (@weapon@)!
+%%%%
+@weapon@ gleams with valour and you feel ready to face down everything with them.
+
+Дар доблести усиливает ваше оружие или конечности (@weapon@)!
+%%%%
+Vines sprout from @weapon@ and you feel ready to entangle everything with it.
+
+Из вашего оружия или конечностей (@weapon@) прорастают лозы: вы готовы опутывать ими врагов.
+%%%%
+Vines sprout from @weapon@ and you feel ready to entangle everything with them.
+
+Из вашего оружия или конечностей (@weapon@) прорастают лозы: вы готовы опутывать ими врагов.
+%%%%
+Abby
+
+Эбби
+%%%%
+Anne
+
+Энн
+%%%%
+Babs
+
+Бэбс
+%%%%
+Bea
+
+Би
+%%%%
+Becky
+
+Бекки
+%%%%
+Betsy
+
+Бетси
+%%%%
+Brenda
+
+Бренда
+%%%%
+Carrie
+
+Кэрри
+%%%%
+Deb
+
+Деб
+%%%%
+Edith
+
+Эдит
+%%%%
+Emma
+
+Эмма
+%%%%
+Ethel
+
+Этель
+%%%%
+Gertrude
+
+Гертруда
+%%%%
+Izzy
+
+Иззи
+%%%%
+Janice
+
+Дженис
+%%%%
+Jen
+
+Джен
+%%%%
+Jill
+
+Джилл
+%%%%
+Joan
+
+Джоан
+%%%%
+Kim
+
+Ким
+%%%%
+Lynn
+
+Линн
+%%%%
+Mia
+
+Мия
+%%%%
+Nell
+
+Нелл
+%%%%
+Peg
+
+Пег
+%%%%
+Sue
+
+Сью
+%%%%
+Tiffany
+
+Тиффани
+%%%%
+Vera
+
+Вера
+%%%%
+Al
+
+Эл
+%%%%
+Bill
+
+Билл
+%%%%
+Bob
+
+Боб
+%%%%
+Bud
+
+Бад
+%%%%
+Cal
+
+Кэл
+%%%%
+Dave
+
+Дейв
+%%%%
+Dennis
+
+Деннис
+%%%%
+Doug
+
+Даг
+%%%%
+George
+
+Джордж
+%%%%
+Ike
+
+Айк
+%%%%
+Jack
+
+Джек
+%%%%
+Jeff
+
+Джефф
+%%%%
+Jim
+
+Джим
+%%%%
+John
+
+Джон
+%%%%
+Larry
+
+Ларри
+%%%%
+Mack
+
+Мак
+%%%%
+Max
+
+Макс
+%%%%
+Mike
+
+Майк
+%%%%
+Ned
+
+Нед
+%%%%
+Norm
+
+Норм
+%%%%
+Paul
+
+Пол
+%%%%
+Pete
+
+Пит
+%%%%
+Phil
+
+Фил
+%%%%
+Steve
+
+Стив
+%%%%
+Tim
+
+Тим
+%%%%
+Tom
+
+Том
+%%%%
+Ashraqat
+
+Ашракат
+%%%%
+Tsukiko
+
+Цукико
+%%%%
+Hikaru
+
+Хикару
+%%%%
+Jadwiga
+
+Ядвига
+%%%%
+zexonyte
+
+зексонитовый
+%%%%
+Ebullition
+
+Кипение
+%%%%
+Integumentary
+
+Покровный
+%%%%
+You sense the potent destructive power at rest within this fountain.
+
+Вы чувствуете могучую разрушительную силу, дремлющую в этом фонтане.
+%%%%
+@The_monster@ says, "Why do you need to cast such a big shadow? Is it a competition?"
+
+@The_monster@ говорит: "Зачем отбрасывать такую огромную тень? Это соревнование?"
+%%%%
+{ins}your battlecube
+
+{ins}вашим боевым многогранником
+%%%%
+balge yellow
+
+жёлтый балдж
+%%%%
+incarnadine
+
+багряный
+%%%%
+sunflower yellow
+
+подсолнечно-жёлтый
+%%%%
+rutilant
+
+багрово-сияющий
+%%%%
+Magic contamination
+
+Магическое загрязнение
+%%%%
+Using this now could inflict up to %d%% magic contamination.
+
+Применение этой способности сейчас может вызвать до %d%% магического загрязнения.
+%%%%
+It seems like it would really prefer not to be here right now.
+
+Кажется, ему сейчас очень не хочется здесь находиться.
+%%%%
+With your current SH, it has a %d%% chance to reflect explosive projectiles and a %d%% chance to reflect attacks against your willpower and other normally unblockable effects.
+
+При вашей текущей защите щитом вероятность отражения взрывающихся снарядов составляет %d%%, а атак против Воли и других обычно неблокируемых воздействий — %d%%.
+%%%%
+{monster-speech-possessive}his
+
+{monster-speech-possessive}его
+%%%%
+{monster-speech-possessive}her
+
+{monster-speech-possessive}её
+%%%%
+{monster-speech-possessive}its
+
+{monster-speech-possessive}его
+%%%%
+{monster-speech-possessive}their
+
+{monster-speech-possessive}их
+%%%%
+One of the most pitiful lords of Pandemonium, @name@ has @body@.
+
+Один из самых жалких владык Пандемониума, @name@, имеет @body@.
+%%%%
+blessing of guardians: @num@ @creature@
+
+благословение хранителей: @creature@, количество — @num@
+%%%%
+chaos reinforcements
+
+хаотические подкрепления
+%%%%
+hall of mirrors
+
+зал зеркал
+%%%%
+You are whisked away to a strange place.
+
+Вас уносит в странное место.
+%%%%
+bedevilled crystal wall
+
+бесовская хрустальная стена
+%%%%
+bloodied mop and bucket
+
+окровавленные швабра и ведро
+%%%%
+assortment of trash
+
+куча разного мусора
+%%%%
+misfortune conduit
+
+проводник несчастий
+%%%%
+scintillating statue
+
+мерцающая статуя
+%%%%
+Its current health and status is unknown to you and your accuracy and defence against its attacks is reduced.
+
+Текущее здоровье и состояние цели вам неизвестны; ваша точность и защита от её атак снижены.
+%%%%
+His current health and status is unknown to you and your accuracy and defence against his attacks is reduced.
+
+Текущее здоровье и состояние цели вам неизвестны; ваша точность и защита от её атак снижены.
+%%%%
+Her current health and status is unknown to you and your accuracy and defence against her attacks is reduced.
+
+Текущее здоровье и состояние цели вам неизвестны; ваша точность и защита от её атак снижены.
+%%%%
+Their current health and status is unknown to you and your accuracy and defence against their attacks is reduced.
+
+Текущее здоровье и состояние цели вам неизвестны; ваша точность и защита от её атак снижены.
+%%%%
+a bedevilled crystal wall
+
+бесовская хрустальная стена
+%%%%
+an bedevilled crystal wall
+
+бесовская хрустальная стена
+%%%%
+the bedevilled crystal wall
+
+бесовская хрустальная стена
+%%%%
+some bedevilled crystal wall
+
+бесовская хрустальная стена
+%%%%
+an bloodied mop and bucket
+
+окровавленные швабра и ведро
+%%%%
+some bloodied mop and bucket
+
+окровавленные швабра и ведро
+%%%%
+a assortment of trash
+
+куча разного мусора
+%%%%
+some assortment of trash
+
+куча разного мусора
+%%%%
+an misfortune conduit
+
+проводник несчастий
+%%%%
+some misfortune conduit
+
+проводник несчастий
+%%%%
+an scintillating statue
+
+мерцающая статуя
+%%%%
+some scintillating statue
+
+мерцающая статуя
+%%%%
+a gate leading to Xom's Arena
+
+врата на Арену Ксома
+%%%%
+an gate leading to Xom's Arena
+
+врата на Арену Ксома
+%%%%
+the gate leading to Xom's Arena
+
+врата на Арену Ксома
+%%%%
+some gate leading to Xom's Arena
+
+врата на Арену Ксома

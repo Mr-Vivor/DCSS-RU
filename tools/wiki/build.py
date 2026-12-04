@@ -157,6 +157,8 @@ def branch_data():
 
 class Builder(WikiNavigation, WikiPresentation):
     def __init__(self, output, community=None, revision=None):
+        self.release = load(ROOT / "localization/ru/release.json")
+        self.game_version = self.release["version"]
         self.output = output
         self.output.mkdir(parents=True, exist_ok=True)
         self.revision=revision
@@ -341,6 +343,10 @@ class Builder(WikiNavigation, WikiPresentation):
                     enum=self.ability_enums.get(plain.casefold(),'')
                     tile=self.ability_tiles.get(enum,enum.replace('ABIL_','ABILITY_',1))
                     path=self.gui_tiles.get(tile)
+                    # In-game this action uses the currently granted spell's
+                    # icon. The reference has no current character or spell.
+                    if plain=='Chaos Eisegesis':
+                        path=self.feature_tiles.get('DNGN_ALTAR_XOM')
                 elif group=='features':
                     name=re.sub(r'^(?:The|An?|Some) ', '', plain)
                     path=self.feature_tiles.get('DNGN_'+name.upper().replace(' ','_'))
@@ -374,7 +380,7 @@ class Builder(WikiNavigation, WikiPresentation):
             links.append("["+community["url"]+" CrawlWiki, редакция от "+community["timestamp"][:10]+"]")
         source={"species":"species.txt","background":"backgrounds.txt","gods":"gods.txt"}.get(group,group+".txt")
         links.append("[https://github.com/Mr-Vivor/DCSS-RU/blob/ru-bootstrap/crawl-ref/source/dat/descript/"+source+" Описание русского форка]")
-        return '<div class="dc-source">Источники: '+" · ".join(links)+". Описание и характеристики сверены с веткой 0.35-a0. Советы — рекомендации, а не гарантия победы.</div>"
+        return '<div class="dc-source">Источники: '+" · ".join(links)+". Описание и характеристики сверены с версией "+self.game_version+". Советы — рекомендации, а не гарантия победы.</div>"
 
     def table(self, rows):
         if not rows:return ""
@@ -539,7 +545,7 @@ class Builder(WikiNavigation, WikiPresentation):
             sprite=row.get("sprite")
             if sprite:self.sprite_map[title]=sprite
             image='<div class="dc-article-sprite">[[Файл:'+sprite+'|32px|link=|'+row["name"]+']]</div>' if sprite else ""
-            prefix=self.breadcrumbs(GROUPS[group][0],row['name'])+'<div class="dc-article-top">'+image+'<div><div class="dc-kicker">'+GROUPS[group][0]+' · 0.35-a0</div><div class="dc-native">'+row["name"]+'</div><div class="dc-meta">Английское название: '+html.escape(re.sub(r" (spell|ability|card|mutation|status)$","",key))+'</div></div></div>\n'
+            prefix=self.breadcrumbs(GROUPS[group][0],row['name'])+'<div class="dc-article-top">'+image+'<div><div class="dc-kicker">'+GROUPS[group][0]+' · '+self.game_version+'</div><div class="dc-native">'+row["name"]+'</div><div class="dc-meta">Английское название: '+html.escape(re.sub(r" (spell|ability|card|mutation|status)$","",key))+'</div></div></div>\n'
             body=''
             seen=set()
             for entry in row["entries"]:
@@ -563,6 +569,13 @@ class Builder(WikiNavigation, WikiPresentation):
             pages[category]=dict(text=content,key="index:"+group,kind="index")
             pages["Категория:"+category]=dict(text="См. полный справочник: [["+category+"]].",key="category:"+group,kind="category")
         self.add_site(pages,counts)
+        renamed={'Заказать зелья':'Покупка благословения',
+                 'Potion Petition':'Покупка благословения',
+                 'Костяная чешуя':'Доспех костяного дракона',
+                 'Bone scales':'Доспех костяного дракона'}
+        for old,new in renamed.items():
+            if new in pages and old not in pages:
+                pages[old]=dict(text='#REDIRECT [['+new+']]',key='redirect:'+old,kind='redirect')
         for title,targets in DISAMBIGUATIONS.items():
             pages[title]=dict(text="Так может называться несколько разных эффектов. Выберите нужный контекст:\n\n"+"\n".join('* [['+v+']]' for v in targets),key='disambiguation:'+title,kind='guide')
         for row in self.rows.values():
@@ -582,7 +595,7 @@ class Builder(WikiNavigation, WikiPresentation):
             body="Игровой спрайт Dungeon Crawl Stone Soup.\n\nИсточник: [https://github.com/Mr-Vivor/DCSS-RU/blob/ru-bootstrap/"+source["path"]+" исходный файл].\n\nАвторы — участники проекта DCSS. Условия использования: [https://github.com/crawl/crawl/blob/master/LICENSE лицензия проекта]; большинство тайлов опубликованы как CC0, отдельные старые ресурсы могут иметь другие совместимые условия.\n[[Категория:Спрайты игры]]"
             pages["Файл:"+name]=dict(text=body,key="file:"+name,kind="file")
         revision=self.revision or subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip()
-        payload=dict(schema=1,version="0.35-a0",source_revision=revision,pages=pages,assets=self.assets,counts=counts)
+        payload=dict(schema=1,version=self.game_version,source_revision=revision,upstream_release=self.release,pages=pages,assets=self.assets,counts=counts)
         extracts={}
         for title,row in self.rows.items():
             plain=self.prose(row['entries'][0]['text']).split('\n\n',1)[0]
@@ -623,7 +636,7 @@ class Builder(WikiNavigation, WikiPresentation):
             if not source:raise ValueError(('Missing community attribution',key))
             sources.append("["+source["url"]+" "+source["title"]+"]")
         if not sources:return ''
-        return '\n<div class="dc-source">Перевод и адаптация материалов CrawlWiki: '+" · ".join(sources)+". Авторы исходных страниц перечислены в их истории. Материал адаптирован для 0.35-a0; выбор тактики зависит от персонажа.</div>"
+        return '\n<div class="dc-source">Перевод и адаптация материалов CrawlWiki: '+" · ".join(sources)+". Авторы исходных страниц перечислены в их истории. Материал адаптирован для "+self.game_version+"; выбор тактики зависит от персонажа.</div>"
 
     def add_branches(self,pages):
         records=load(ROOT/'wiki/site/branches.json')
@@ -648,7 +661,7 @@ class Builder(WikiNavigation, WikiPresentation):
             for alias in row.get('aliases',[]):
                 if alias!=title and alias not in pages:pages[alias]=dict(text='#REDIRECT [['+title+']]',key='redirect:'+alias,kind='redirect')
         world=load(ROOT/'wiki/site/world-guide.json')
-        overview='__NOTOC__\n'+self.breadcrumbs('Ветви подземелья')+'<div class="dc-guide-lead">Куда ведёт каждая лестница: входы, глубина ветвей и руны нашей версии 0.35-a0.</div>\n== Схема подземелья ==\nВложенная ветвь открывается из родительской. Это схема связей, а не обязательный порядок прохождения. В каждой партии встречаются только две из четырёх рунических ветвей Логова.\n'+self.branch_tree()
+        overview='__NOTOC__\n'+self.breadcrumbs('Ветви подземелья')+'<div class="dc-guide-lead">Куда ведёт каждая лестница: входы, глубина ветвей и руны нашей версии '+self.game_version+'.</div>\n== Схема подземелья ==\nВложенная ветвь открывается из родительской. Это схема связей, а не обязательный порядок прохождения. В каждой партии встречаются только две из четырёх рунических ветвей Логова.\n'+self.branch_tree()
         overview+='\n== Необязательные порталы ==\n'+self.portal_cards(PORTALS)
         overview+='\n== Испытания богов ==\n'+self.portal_cards(SPECIAL_WORLDS)
         overview+='\n'+world['text']+self.branch_navigation()+self.community_sources(world.get('sources',[]))+'\n[[Категория:Руководства]]'
@@ -726,8 +739,8 @@ class Builder(WikiNavigation, WikiPresentation):
             if not row.get('sprite'):raise ValueError(('Missing altar sprite',row['name']))
             god_links.append('<div class="dc-god-card">[[Файл:'+row['sprite']+'|20px|link='+row['title']+'|Алтарь: '+row['name']+']] [['+row['title']+'|'+row['name']+']]</div>')
         gods=panel("Боги",'<div class="dc-links dc-gods">'+"\n".join(god_links)+'</div>',"dc-gold")
-        intro='<div class="dc-intro dc-wiki-hero"><div class="dc-wiki-hero-copy"><div class="dc-kicker">Dungeon Crawl Stone Soup</div><div class="dc-title" role="heading" aria-level="1">Знания для<br>следующего спуска.</div><p>Русская вики <span class="dc-version">0.35-a0</span></p><div class="dc-muted">От первого героя до Сферы Зота. Механики, тактика и названия — как в русской игре.</div></div><div class="dc-wiki-hero-art">[[Файл:'+art_name+'|320px|link=|Воин у входа в Подземелье. Иллюстрация White Noise.]]</div></div>'
-        notice='<div class="dc-main-note">Наш сервер использует ветку разработки <b>0.35-a0</b>. Статьи сообщества адаптируются под неё; подробности — [[Версия игры|на странице версии]]. [https://dungeoncrawl.ru/ Играть в браузере]</div>'
+        intro='<div class="dc-intro dc-wiki-hero"><div class="dc-wiki-hero-copy"><div class="dc-kicker">Dungeon Crawl Stone Soup</div><div class="dc-title" role="heading" aria-level="1">Знания для<br>следующего спуска.</div><p>Русская вики <span class="dc-version">'+self.game_version+'</span></p><div class="dc-muted">От первого героя до Сферы Зота. Механики, тактика и названия — как в русской игре.</div></div><div class="dc-wiki-hero-art">[[Файл:'+art_name+'|320px|link=|Воин у входа в Подземелье. Иллюстрация White Noise.]]</div></div>'
+        notice='<div class="dc-main-note">Наш сервер использует стабильную версию <b>'+self.game_version+'</b>. Статьи сообщества адаптированы под неё; подробности — [[Версия игры|на странице версии]]. [https://dungeoncrawl.ru/ Играть в браузере]</div>'
         footer=panel("Сообщество и редактура","Материалы основаны на [[Dungeon Crawl:О вики|CrawlWiki и исходниках игры]]. Правки доступны приглашённым редакторам. Нашли неточность? Проверьте название и версию, затем оставьте замечание на странице обсуждения или в [https://github.com/Mr-Vivor/DCSS-RU/issues задачах проекта].\n\n[[Справка:Редактирование|Как устроены страницы и как помочь]] · [[Служебная:Статистика|Статистика вики]]")
         summary='<div class="dc-quickstats"><span>27 видов</span><span>28 предысторий</span><span>26 богов</span><span>'+str(counts["spells"])+" описаний заклинаний</span></div>"
         toolbar='<div class="dc-main-toolbar">'+summary+'<div class="dc-directory-shortcut">[[Справочник|Все разделы вики →]]</div></div>'

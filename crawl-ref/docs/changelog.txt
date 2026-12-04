@@ -1,12 +1,12 @@
-Stone Soup 0.35 (through 0.35-a0-1245-e467b9c7cb )
---------------------------------------------------
+Stone Soup 0.35.0 (20261203)
+----------------------------
 
 Highlights
 ----------
 * A new species: Gale Centaurs, customisable descendants of the Four Winds.
 * Two new shapeshifting backgrounds: Mystics and Stalkers.
 * A new portal: Gulch.
-* Many gods have received balance adjustments.
+* Xom has gotten a major overhaul and many other gods have received adjustments.
 * Many new unrands can be found throughout the Dungeon.
 
 Artefacts
@@ -40,18 +40,24 @@ Artefacts
    chance to produce spectral mist clouds when striking foes or casting spells.
  - the swamp witch's dragon scales, a +5 set of swamp dragon scales that
    inflicts poison upon enemies the wearer afflicts with debuffs.
+* New shield unrand: the Boreal Bulwark, a tower shield that makes the wearer
+  Indomitable when badly wounded.
 * The Amulet of the Four Winds has been renamed the Amulet of Tranquillity.
 * The Glaive of Prune is now the Partisan of Prune, and is otherwise unchanged
   aside from the new base weapon type.
+* The Warlock's Mirror can now also reflect explosive projectiles (like
+  fireballs).
 * The Wrath of Trog now has the sundering brand in addition to its antimagic
   brand, can sunder faster while its wielder is berserk, and preserves some of
   the wielder's sundering charge when not attacking while berserk.
-* Zephyr has been reworked completely: it is now a +12 longbow of {Dex+5 Fly}
+* Zephyr has been reworked completely: it is now a +0 longbow of {Dex+5 Fly}
   with the new Salvo property, which makes firing it also fire additional
   shots at up to four other unobstructed foes in range.
 
 Branches, Environment
 ---------------------
+* The Shoals now contains more decorative vaults, as well as increased
+  chances to see decorative vaults each game on the last two floors.
 * A new timed portal: the Gulch, appearing in the Vaults.
   - Entering the Gulch inflicts three transient bad mutations.
   - It contains seven new enemies, many of them chaotic mutant beasts and
@@ -65,6 +71,9 @@ Branches, Environment
     (which doesn't restrict equipment slots).
 * New terrain type: patches of mould, which automatically sprout fungus on top
   of themselves and slowly regrow it whenever it dies.
+* Mutagenic fog clouds now apply magic contamination to monsters, which will
+  explode violently after standing in them for several turns.
+* Zot traps can no longer paralyse the player.
 * The Abyss has received multiple changes:
   * The guaranteed entrance has been moved from Depths to D:13-15, where it
     appears as part of a serial vault, with many new entry vaults added.
@@ -72,7 +81,7 @@ Branches, Environment
     Abyss before it can spawn. Scrolls of teleportation always move the player
     further away from the rune.
   * Abyss:1 is mildly easier than before, while Abyss:5-7 are somewhat harder.
-* Troves now contain better weapons, a small additional chances for manuals,
+* Troves now contain better weapons, a small additional chance for manuals,
   and more reliably offer bardings to the species which can wear them.
 * Ziggurats now provide fewer potions of experience and more potions of mutation
   after fully completing each Ziggurat.
@@ -114,21 +123,29 @@ Character
   their foes before dispatching them with lethal precision.
 * Djinni and Gargoyles are no longer immune to the draining weapon brand,
   Vampiric Draining, Drain Life, Fear, Soul Splinter, or Umbral Torchlight.
+* Felids may now start as Hexslingers.
 * Gnolls have received multiple changes.
   - Spellcasting and all magic aptitudes are decreased by 1. Shapeshifting, all
     weapon aptitudes, and Invocations are increased by 1.
   - Gnoll skills at XL 1 are heavily reduced, but train rapidly over the first
     few experience levels (approximately catching up to their old levels by
     XL 7-10)
+* Mountain dwarves may now use scrolls of brand weapon on randarts.
 * Oni now get their cleaving attack on drinking any potion, rather than just
   healing potions.
 * Oni now have -1 Polearms aptitude (down from +0).
+* Poltergeist Trickster AC decays faster and has greater diminishing returns
+  when the bonus is high.
 * Revenant's spellclaw attacks while Enkindled now properly heal from enhancer
   staff damage.
 * Revenants now have -2 Staves and Evocations aptitude (down from -1).
 * Vine Stalkers are now fully plants, which grants them immunity to blinding and
   sleep and allows allied plants to fire through them while worshipping Fedhas.
+* Chaos Knights now start with a scroll of summoning in addition to their
+  scroll of butterflies.
 * Monks now also start with a potion of enlightenment.
+* Hexslingers now start with a scroll of fear instead of a scroll of poison.
+* Hunters now also start with two scrolls of poison.
 * New mutation: spark swarm, which makes fire and electric damage you deal
   have a high chance to outline foes in light.
 * Removed species: Armataurs.
@@ -141,12 +158,15 @@ Gods
   increase.
 * Worshippers are completely forbidden from using or equipping items and spells
   directly hated by their god, rather than enforcing penance.
+* Divine Recall abilities (provided by Beogh, Hepliaklqana, and Yredelemnul)
+  now try to reliably place allies next to the player rather than failing
+  to move them at all when two or three tiles away.
 * Ashenzari's Curse Item ability has been renamed and rethemed to Ritual of
   Binding. Rather than offering boosts to two random groups of related skills,
   Ashenzari offers boosts to three different individual skills (aside from melee
   weapons and ranged weapons, which remain grouped).
 * Elyvilon has received several changes:
-  * 2* worshippers can now use Divine Alms, which costs MP but no piety. This
+  * 3* worshippers can now use Divine Alms, which costs MP but no piety. This
     ability heals a single ally, cleanses them of the same debuffs as
     Purification, and briefly extends the summon duration of anything it heals.
   * Heal Other has been renamed to Pacify and now only works on hostile
@@ -154,6 +174,10 @@ Gods
   * Divine Vigour has now been replaced with Aura of Vigour, which now doubles
     the health of all allies in sight of the player, in addition to its previous
     effect.
+  * Elyvilon's worshippers are now prevented from directly harming neutral
+    monsters (such as those they have pacified).
+* Gozag's Potion Petition ability has been renamed to Purchase Blessing (with
+  no mechanical changes).
 * Hepliaklqana's knight ancestor has received multiple changes.
   * At XL 15, they can bind enemies they hit with their melee attack in place.
   * At XL 19, they learn Bolster (giving them Might + Resistance) instead of
@@ -184,18 +208,54 @@ Gods
   also summon elephants, death yaks, skysharks, dire elephants, and ettins.
 * Trog now fully forbids all but gnolls training magic skills, and permits
   worshippers to read scrolls of amnesia.
-* Xom has been altered yet further:
-  - Xom gets bored somewhat faster on mostly-cleared floors, will no longer
-    provide certain beneficial strategic effects on mostly-cleared floors, and
-    inflicts more draining and Doom when bored on mostly-cleared floors.
-  - New Xom effects: mass blinkitis and blinding, mass chaos lace and vexing.
-  - Xom's hyper-buffing an ally effect is even stronger than previously.
+* Xom has been wildly reworked:
+  - Xom mood and boredom have both been removed. Nearly all Xom actions that
+    have long-term effects (eg: mutations and item gifts) will happen only
+    as the player explores the dungeon and not randomly over time otherwise.
+   - Xom's piety stars now track tension to give an extremely loose display
+     of how likely it is for Xom to intervene in the current situation.
+   - Xom's amusement commentary are now entirely flavour messages.
+  - Xom will now periodically gift worshippers one of several chaos blessings,
+    long-term permanent buffs that rotate every few floors as the player gains
+    XP
+    - Battleshape, spawning a strange object that boosts both melee and spells.
+    - Cleaving+?, providing cleaving + previously weapon-type-locked brands.
+    - Eisegesis, letting you cast a randomly-assigned contaminating spell.
+    - Guardian, foisting upon you a reviving ally without friendly fire.
+    - Protean, spawning XL-scaled aspiring flesh when you take heavy damage.
+    - Sneaky, letting you disguise yourself to stab the unaware.
+    - Spellstride, letting you rampage to leave a trail of living spells.
+    - Troupe, letting you raise slain foes as dancing mannequins.
+  - Many new other effects:
+   - Exploration, positive: joke consumables, very long arms,
+                            random skill knowledge.
+   - Exploration, negative: chaotic floor reinforcements, Duel?,
+                            hall of mirrors, minibanes.
+   - Noncombat: Generating traps, stair kill-locks.
+   - Midcombat: Mass blinkitis & blinding, mass chaos lace & vexing.
+  - Other notable Xom effect changes:
+   - Random teleports towards monsters no longer happen randomly out of combat,
+     but only with accumulated exploration interest.
+   - Random midcombat autocast spells now scale more heavily in choice to one's
+     experience level, rather than just tension.
+   - Random temporary summons (hostile or friendly) are now somewhat weaker at
+     XL 1-7 and somewhat stronger at XL 14-21.
+   - Good mutation gifts are now mildly less likely the more good mutations
+     one has, but also more actively remove bad mutations.
+   - Xom's bazaars now contain chaotic talismans (which attach chaos brands to
+     1/6 of all attacks) and chaotic artefact armour (which have a chance
+     scaling to damage taken to randomly buff or debuff the attacker).
+   - Xom's hyper-buffing an ally effect is even stronger than previously.
+  - Xom rewards monks and faded altar petitioners first worshipping Xom with
+    joke consumables.
+  - Removed effects: Stealth doubling on entering new floors, random noise on
+    entering new floors.
 * The Shining One has received a few ally-centered changes:
   - Cleansing Flame is now harmless to all allies (instead of only holy ones).
   - Summoned allies (no matter their type) will never expire while fighting evil
     monsters.
   - Their previous ally blessing effects have been replaced. Now, whenever the
-    player kills a monster themselves, there is a piety-based change for TSO to
+    player kills a monster themselves, there is a piety-based chance for TSO to
     provide one of two blessings to an ally:
     - Fervor: Causes that ally to perform 3 immediate actions.
     - Protection: Gives the Divine Shield effect to an injured ally, granting
@@ -215,13 +275,18 @@ Interface and Options
   inflict.
 * Examining weapons now also mentions when shields would slow down their
   attack delay.
+* Examining castable spells now estimates what skill level would be required to
+  reach a 10% failure rate (in your current equipment) and how many XL it would
+  take to train that much.
+* Examining castable spells that don't do damage now regularly describes the
+  scaling of spellpower on their effects.
 * The mon_glyph option now supports elemental colours.
 * The in-game look-up help now also includes weapon egos, armour egos, and
   missile egos.
 * Stash search (ctrl-f) now sorts by categories (putting items before features)
   and then distance, rather than solely by distance.
 * Screen flashes from casting Olgreb's Toxic Radiance, Ozocubu's Refrigeration,
-  and lost souls triggering have all been toned down.
+  slime creatures merging, and lost souls triggering have all been toned down.
 * New option: alt_shatter_animation, which provides a different visual effect
   for Shatter without any screenshake, set by default as true on Webtiles and
   false otherwise.
@@ -241,9 +306,9 @@ Items
     becomes significantly injured, they will automatically shed their tail as
     a hypnotic distraction - forcing enemies to attack it and enabling
     distraction stabs. This tail regrows with exploration, rather than time.
-  - vision talismans, providing Vision Form. This melds headwear and gloves,
-    and reduces your max HP by 10%, but provides Int+3, SInv, and the ability
-    to see glimmer clouds left behind after anybody casts spells. Stepping onto
+  - vision talismans, providing Vision Form. This melds headwear, gloves, and
+    rings, but provides +1 LOS radius, Int+3, SInv, and the ability to see
+    glimmer clouds left behind after anybody casts spells. Stepping onto
     glimmer clouds consumes them to fire a weak but irresistible and undodgeable
     projectile.
  - Tier 2:
@@ -266,11 +331,13 @@ Items
 * Great maces, giant clubs, and triple swords now have +1 base damage.
 * Bardiches, executioner's axes, and giant spiked clubs now have +2 base damage.
 * Armour of Archery now has 66% less encumbrance reduction for the purposes of
-  ranged weapons (up from 50% less), and boost ranged weapon damage by 1% per
+  ranged weapons (up from 50% less), and boosts ranged weapon damage by 1% per
   point of Armour skill.
 * Armour of Resonance now only provides its damage boost when adjacent to a
   Forgecraft construct, but this boost is increased to 2% per level of
   Forgecraft skill.
+* Potions of experience now provide less skill at low experience levels and much
+  more at higher experience levels.
 * Potions of lignification now transform players into sacred banyan trees, which
   have rN+++ and rTorment.
 
@@ -288,6 +355,7 @@ Monsters
   - Sewage sovereigns, monstrous pigs who stampede rapidly over their foes.
   - Telencephalons, floating brain experiments with psychokinetic retaliation
     effects.
+* New unique: Boreas, a Gale Centaur scion of the North Wind.
 * New unique: Goji, a spear-wielding goblin riding a ghost moth.
 * Other new monsters:
   - abyssal acolytes, which grant their allies Manifold Assault.
@@ -297,7 +365,7 @@ Monsters
     known to be in a specific location (for example, because you walked into
     it), as well as remembering the presence of nearby invisible monsters whose
     specific location is currently unknown to the player.
-    - This allows autofight to work seemlessly in many more cases than before,
+    - This allows autofight to work seamlessly in many more cases than before,
       as well as allowing one to examine the known details of currently
       invisible monsters.
   - Monsters casting the Invisibility spell are now immediately displaced up to
@@ -316,6 +384,7 @@ Monsters
 * Kirke can no longer cast Invisibility at low HP.
 * Merfolk aquamancers and revenant soulmongers can now cast Blink even
   when not at low HP.
+* Orbs of entropy now do slightly less Acid Ball damage.
 * Quicksilver elementals are now amorphous, making them immune to
   constriction-themed effects and resistant to Shatter.
 * Screaming refractions are now nonliving, rather than undead.
@@ -336,6 +405,9 @@ Monsters
 * Player ghosts now can cast Construct Spike Launcher and Splinterfrost Shell.
 * Many monster glyphs have been reorganised and now use Unicode characters
   by default.
+* Player ghosts and player illusions of dual-wielders are still reduced to
+  wielding one weapon, but they now keep either their main weapon or their
+  offhand weapon instead of always keeping their main weapon.
 
 Spells
 ------
@@ -352,32 +424,43 @@ Spells
     different properties depending on the vein's element.
 * Apportation now moves every item in a single space closer, rather than
   just whatever's on top.
+* Fortress Blast now prevents its caster being displaced while it is channelled.
 * The Imbue Servitor and Attune Weapon abilities for Spellspark Servitor and
   Platinum Paragon are now usable by any Sif Muna worshipper with access
   to Divine Exegesis, as long as those spells are in your library.
 * Malign Gateway's portals can now spawn over shallow water and most decorative
   features, and more than one can exist on a level at the same time (so long
   as each was opened by a different caster).
+* Yara's Violent Unravelling now has a contamination cost on use.
 
 Tiles
 -----
 * New tiles for existing game elements:
-  - Monsters: bear simulacra.
+  - Monsters: bear / manticore and sphinx / iron dragon simulacra.
   - Features: altars to Elyvilon, Okawaru, and Kikubaaqudgha.
-  - Items: the partisan of Prune.
-  - Player paper dolls: nearly all melee randart weapons, tree form.
+  - Items: riddle talismans, +0 helmets enchanted via scrolls, the partisan of Prune.
+  - Player paper dolls: nearly all melee randart weapons, naga, tree form.
   - Spell icons: Cold Breath, Fire Breath, Quicksilver Bolt, Steam Ball,
                  Spit Poison, Steam Ball, Summon Drakes, Summon Eyeballs,
                  Summon Scorpions.
-  - Mutation icons: Reflexive headbutt, hooves.
-  - VFX: Leda's Liquefaction, Eringya's Noxious Bog, Permafrost Eruption, the
-         Singing Sword singing, the shillelagh "Devastator"'s blasts, slime
-         creatures merging, Drain Life, Mlioglotl's Corruption, nearly all
-         electric spell effects.
+  - Mutation icons: +LOS, artefact enchanting, distributed training, four strong
+                    arms, hooves, nimble swimmer, no jewellery, offhand
+                    wielding, slow wielding, treasure sense, warm-up strikes,
+                    reflexive headbutt, runic magic, tentacles.
+  - VFX: Leda's Liquefaction, Lee's Rapid Deconstruction, Eringya's Noxious Bog,
+         Permafrost Eruption, the Singing Sword singing, the shillelagh
+         "Devastator"'s blasts, slime creatures merging, Drain Life, Mlioglotl's
+         Corruption, nearly all electric spell effects.
 * New floor tiles for vaults: necromantic floor tiling, rainbow etchings, Lom
   Lobon's realm.
 * Spectral monster tiles have been changed and updated, now covering even more
   monsters than any previous derived undead type.
+
+Lua
+---
+* A view.beam_path() function replaces spells.path(). The new function relies
+  only on player map knowledge and can return a beam path for three types of
+  beams: non-piercing, piercing, and digging.
 
 Stone Soup 0.34.1 (20260314)
 ----------------------------
@@ -2925,7 +3008,7 @@ Spells
 * New spell: Scorch (L2 Fire). Hits a random enemy within 3 tiles, dealing fire
   damage and (if damage is dealt) applying short term rF- to the foe.
 * New spell: Flame Wave (L4 Conjuration/Fire). Burns adjacent creatures, then
-  when channeled by hitting '.' (like Searing Ray), repeatedly hits enemies in
+  when channelled by hitting '.' (like Searing Ray), repeatedly hits enemies in
   an increasing radius.
 * New spell: Enfeeble (L7 Hexes). Enfeeble irresistibly applies weakness and
   antimagic to a single foe. Targets that fail a Willpower check are also dazed

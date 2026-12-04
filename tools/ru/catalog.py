@@ -18,7 +18,7 @@ DESCRIPTION_FILES = ("species", "backgrounds", "gods", "tutorial", "hints", "com
 DATABASE_FILES = ("help", "FAQ")
 
 
-def read_db(path, translation=False):
+def read_db(path, translation=False, keys=None):
     entries = {}
     for block in Path(path).read_text(encoding="utf8").split("%%%%")[1:]:
         lines = [line for line in block.splitlines() if not line.startswith("#")]
@@ -29,6 +29,8 @@ def read_db(path, translation=False):
         key = lines.pop(0).strip()
         if translation and key.startswith('"') and key.endswith('"'):
             key = key[1:-1]
+        if keys is not None and key not in keys:
+            continue
         value = "\n".join(lines).strip("\n")
         if translation:
             # Match the game loader: quotes preserve spaces in fragments.
@@ -63,7 +65,7 @@ def write_db(entries, comment):
 # used as identifiers; preserve the whole expression rather than guessing.
 TOKEN = re.compile(r"\{\{.*?\}\}|\$\w+\[[^\]]*\]|@[^@\n]+@|"
                    r"</?[A-Za-z][^<>\n]*>|\{[a-z_-]+\}|"
-                   r"\$\d+|(?<![\w@])%(?:\d+\$)?[-+#0 ]*\d*(?:\.\d+)?[sdifuc]|"
+                   r"\$\d+|(?<![\w@%])%(?:\d+\$)?[-+#0 ]*\d*(?:\.\d+)?[sdifuc]|"
                    r"https?://[^\s<>]+|\b[\w/-]+\.(?:txt|lua|rc)\b", re.S)
 
 
@@ -158,7 +160,7 @@ def reviewed_random_messages():
     """Keep random-message choices, weights, recursive references and Lua intact."""
     data = json.loads((ROOT / "localization/ru/random-messages.json").read_text(encoding="utf8"))
     for filename, entries in data.items():
-        source = read_db(ROOT / f"crawl-ref/source/dat/database/{filename}.txt")
+        source = read_db(ROOT / f"crawl-ref/source/dat/database/{filename}.txt", keys=entries)
         for key, entry in entries.items():
             original = source[key]
             if hashlib.sha256(original.encode()).hexdigest() != entry["source_sha256"]:

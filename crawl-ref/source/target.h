@@ -270,6 +270,16 @@ public:
     }
 };
 
+class targeter_dispersal : public targeter_maybe_radius
+{
+public:
+    targeter_dispersal(const actor *act, int ran)
+        : targeter_maybe_radius(act, LOS_NO_TRANS, ran, 0, 1)
+    { }
+
+    bool affects_monster(const monster_info& mon) override;
+};
+
 class targeter_refrig : public targeter_radius
 {
 public:
@@ -572,6 +582,21 @@ public:
     targeter_poisonous_vapours(const actor *act, int range);
     bool affects_monster(const monster_info& mon) override;
     bool valid_aim(coord_def a) override;
+};
+
+class targeter_infestation : public targeter_smite
+{
+public:
+    targeter_infestation(int r);
+    aff_type is_affected(coord_def loc) override;
+    bool affects_monster(const monster_info& mon) override;
+};
+
+class targeter_mephitic : public targeter_beam
+{
+public:
+    targeter_mephitic(const actor *act, int r, int pow);
+    bool affects_monster(const monster_info& mon) override;
 };
 
 class targeter_boulder : public targeter_beam

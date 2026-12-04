@@ -70,7 +70,7 @@ class WikiPresentation:
         samples=[r for r in rows if r.get('sprite')]
         # Real game illustrations, never decorative substitutes for absent art.
         art=''.join(self.picture(r['sprite'],r['title'],40,r['name']) for r in samples[:3])
-        return '<div class="dc-directory-cover"><div class="dc-cover-art">'+art+'</div><div><div class="dc-kicker">'+category+' · 0.35-a0</div><div class="dc-cover-title">'+title+'</div><p>'+lead+'</p><span class="dc-cover-count">Записей в справочнике: '+str(count)+'</span></div></div>\n'
+        return '<div class="dc-directory-cover"><div class="dc-cover-art">'+art+'</div><div><div class="dc-kicker">'+category+' · '+self.game_version+'</div><div class="dc-cover-title">'+title+'</div><p>'+lead+'</p><span class="dc-cover-count">Записей в справочнике: '+str(count)+'</span></div></div>\n'
 
     def profile_entry(self, row):
         group=row['group'];key=row['entries'][0]['key'];title=row['title']

@@ -520,6 +520,12 @@ static const vector<property_descriptor> & _get_all_artp_desc_data()
         { ARTP_BANE,
             "It inflicts you with a random bane when you equip it.",
             prop_note::plain },
+        { ARTP_CHAOS_GUARD,
+            "It may inflict chaotic effects on those who attack you.",
+            prop_note::plain },
+        { ARTP_CHAOS_STRIKE,
+            "It may inflict chaos on those you attack in melee.",
+            prop_note::plain },
     };
     return data;
 }
@@ -612,6 +618,11 @@ static const vector<artefact_prop_type> artprop_annotation_order =
     ARTP_ENHANCE_AIR,
     ARTP_ENHANCE_EARTH,
     ARTP_ENHANCE_ALCHEMY,
+
+    // List after other artprops (since it's harder to list it before all
+    // unrand-specific props).
+    ARTP_CHAOS_GUARD,
+    ARTP_CHAOS_STRIKE,
 };
 
 static vector<string> _randart_propnames(const item_def& item,
@@ -629,7 +640,10 @@ static vector<string> _randart_propnames(const item_def& item,
     if (is_unrandom_artefact(item))
     {
         entry = get_unrand_entry(item.unrand_idx);
-        if (testbits(item.flags, ISFLAG_CHAOTIC))
+
+        // Chaotic weapons get a second 'fake' brand that must be noted this
+        // way, but chaotic armour get an actual artprop that is listed normally.
+        if (testbits(item.flags, ISFLAG_CHAOTIC) && item.base_type == OBJ_WEAPONS)
             propnames.push_back("chaos,");
     }
     const bool skip_ego = is_unrandom_artefact(item)
@@ -953,7 +967,8 @@ static string _artefact_descrip(const item_def &item)
  * @returns a string including a description of its head, its body, its flight
  *          mode (if any), and how it smells or looks.
  */
-static string _describe_demon(const string& name, bool flying, colour_t colour)
+static string _describe_demon(const string& name, bool flying, colour_t colour,
+                              const string& descriptor)
 {
     const uint32_t seed = hash32(&name[0], name.size());
     #define HRANDOM_ELEMENT(arr, id) arr[hash_with_seed(ARRAYSZ(arr), seed, id)]
@@ -1083,7 +1098,11 @@ static string _describe_demon(const string& name, bool flying, colour_t colour)
     };
 
     ostringstream description;
-    description << "One of the many lords of Pandemonium, " << name << " has ";
+
+    if (!descriptor.empty())
+        description << "One of the " << descriptor << " lords of Pandemonium, " << name << " has ";
+    else
+        description << "One of the many lords of Pandemonium, " << name << " has ";
 
     description << article_a(HRANDOM_ELEMENT(body_types, 2));
     // ETC_RANDOM is also possible, handled later
@@ -1108,6 +1127,9 @@ static string _describe_demon(const string& name, bool flying, colour_t colour)
 
     if (colour == ETC_RANDOM)
         description << " It changes colour whenever you look at it.";
+
+    if (!descriptor.empty())
+        description << "\n\nIt seems like it would really prefer not to be here right now.";
 
     return description.str();
 }
@@ -1343,11 +1365,11 @@ static string _skill_target_desc(skill_type skill, int scaled_target,
         localise(hypothetical ? "you would reach %d.%d in %s."
                               : "you reach %d.%d in %s.").c_str(),
             scaled_target / 10, scaled_target % 10,
-            _xl_cost_desc(diffs.experience).c_str());
+            _xl_cost_desc(diffs.skill_experience).c_str());
     if (you.wizard)
     {
         description += localise(make_stringf("\n    (%d xp, %d skp)",
-                                    diffs.experience, diffs.skill_points));
+                                    diffs.skill_experience, diffs.skill_points));
     }
     return description;
 }
@@ -1392,7 +1414,7 @@ static string _desc_attack_delay(const item_def &item)
             artefact_set_property(dummy, ARTP_BRAND, SPWPN_NORMAL);
     }
 
-    const float cur_delay = you.attack_delay_with(&dummy).expected();
+    const float cur_delay = round(you.attack_delay_with(&dummy).expected());
 
     return make_stringf("\n    Current attack delay: %.1f.", cur_delay / 10);
 }
@@ -2480,9 +2502,10 @@ static string _warlock_mirror_reflect_desc()
     const int reflect_chance_numer = (100 - (scaled_SH % 100)) * SH * omnireflect_chance_denom(SH+1) + (scaled_SH % 100) * (SH+1) * omnireflect_chance_denom(SH);
     const int reflect_chance_denom = omnireflect_chance_denom(SH) * omnireflect_chance_denom(SH+1);
     const int reflect_chance = reflect_chance_numer / reflect_chance_denom;
-    return make_stringf(localise("\n\nWith your current SH, its chance to reflect attacks against "
-           "your willpower and other normally unblockable effects is %d%%.").c_str(),
-           reflect_chance);
+    return make_stringf(localise("\n\nWith your current SH, it has a %d%% chance "
+           "to reflect explosive projectiles and a %d%% chance to reflect attacks "
+           "against your willpower and other normally unblockable effects.").c_str(),
+           reflect_chance * 2 / 5, reflect_chance);
 }
 
 static string _armour_ego_key(special_armour_type ego)
@@ -2557,8 +2580,8 @@ static string _orb_ego_details(special_armour_type ego)
 
         case SPARM_GLASS:
             return make_stringf(localise("\n\nVitrify chance: %d%% (max %d%%)").c_str(),
-                        (20 + you.skill(SK_EVOCATIONS, 5)) * 100 / 500,
-                        (20 + 135) * 100 / 500);
+                        (20 + you.skill(SK_EVOCATIONS, 13)) * 100 / 1000,
+                        (20 + 351) * 100 / 1000);
 
         case SPARM_PYROMANIA:
             return make_stringf(localise("\n\nExplosion chance: %d%% (max %d%%)\nExplosion damage: %dd%d (max %dd%d)\n").c_str(),
@@ -2598,7 +2621,7 @@ static string _describe_armour(const item_def &item, bool verbose, bool monster)
             const char* cumber_desc = evp < 100 ? "slightly " :
                                       evp > 100 ? "greatly " : "";
             description += make_stringf(localise(
-                "It is cumbersome to wear, and %simpedes the evasion, "
+                "\n\nIt is cumbersome to wear, and %simpedes the evasion, "
                 "spellcasting ability, and attack speed of the wearer. "
                 "These penalties are reduced by the wearer's Shields skill "
                 "and Strength; mastering Shields eliminates penalties.").c_str(),
@@ -4609,6 +4632,11 @@ void inscribe_item(item_def &item)
     quiver::set_needs_redraw();
 }
 
+static bool _divine_casting()
+{
+    return you.divine_exegesis || you.chaos_eisegesis;
+}
+
 /**
  * List the simple calculated stats of a given spell, when cast by the player
  * in their current condition.
@@ -4633,7 +4661,7 @@ static string _player_spell_stats(const spell_type spell)
 
 
     string failure;
-    if (you.divine_exegesis)
+    if (_divine_casting())
         failure = "0%";
     else if (spell_can_be_enkindled(spell) && you.has_mutation(MUT_MNEMOPHAGE)
              && !you.duration[DUR_ENKINDLED])
@@ -4646,14 +4674,15 @@ static string _player_spell_stats(const spell_type spell)
         failure = failure_rate_to_string(raw_spell_fail(spell));
     description += "        " + localise("Fail:") + " " + failure;
 
+    const pair<string, string> effect = effect_description(spell);
     const string damage_string = spell_damage_string(spell);
-    const string max_dam_string = spell_max_damage_string(spell);
     const int acc = spell_acc(spell);
     const string defence_string = spell_defence_string(spell);
     const string resist_string = spell_resist_string(spell);
     // TODO: generalize this pattern? It's very common in descriptions
     int padding = (acc != -1 || !defence_string.empty()) ? 8
                         : damage_string.size() ? 6 : 5;
+    padding = max(padding, strwidth(localise(effect.first)));
     if (localisation_active())
         for (const char *label : { "Power", "Damage", "Accuracy", "Range", "Noise", "Defences", "Resists" })
             padding = max(padding, strwidth(localise(label)));
@@ -4666,6 +4695,14 @@ static string _player_spell_stats(const spell_type spell)
     description += "\n";
     field("Power", spell_power_string(spell));
 
+    if (!effect.first.empty())
+    {
+        field(effect.first, effect.second);
+
+        const string max_effect = spell_max_effect_string(spell);
+        if (!max_effect.empty())
+            description += localise(" (max power: ") + localise(max_effect) + ")";
+    }
     if (damage_string != "")
     {
         string damage = damage_string;
@@ -4681,7 +4718,9 @@ static string _player_spell_stats(const spell_type spell)
         field("Accuracy", acc_str.str());
     }
 
-    field("Range", spell_range_string(spell));
+    const string range_str = spell_range_string(spell);
+    if (!range_str.empty())
+        field("Range", range_str);
     field("Noise", spell_noise_string(spell));
     if (!defence_string.empty())
     {
@@ -4700,20 +4739,19 @@ static string _get_skill_training_change(skill_type skill,
 {
     unwind_var<uint8_t> unwind_skill(you.skills[skill]);
     unwind_var<unsigned int> unwind_sp(you.skill_points[skill]);
-    unwind_var<unsigned int> unwind_xp(you.total_experience);
-    unwind_var<int> unwind_costlevel(you.skill_cost_level);
 
     const int cur_ac = you.armour_class_scaled(100);
     const int cur_ev = you.evasion_scaled(100, false);
     const int cur_sh = player_displayed_shield_class(100, false);
     const FixedVector<int, MAX_KNOWN_SPELLS> cur_fail = _spell_fail_rates();
 
-    const double cur_skill = you.skill(skill, 10, true) * 0.1;
-    const bool mastering = cur_skill >= 26;
+    const int scaled_cur_skill = you.skill(skill, 10, true);
+    const bool mastering = scaled_cur_skill >= 26 * 10;
     const string msg = localise_in_context("skill-training-action",
                             mastering ? "mastering" : "training 1 level of");
 
-    set_skill_level(skill, cur_skill + 1, true);
+    preview_skill_level(skill, scaled_cur_skill + 10);
+
     const int new_ac = you.armour_class_scaled(100);
     const int new_ev = you.evasion_scaled(100, false);
     const int new_sh = player_displayed_shield_class(100, false);
@@ -4929,25 +4967,21 @@ static string _miscast_damage_string(spell_type spell)
 }
 
 static int _spell_fail_at_level(spell_type spell, const skill_set &skills,
-                                int level, int *xp = nullptr)
+                                int level, int *skill_xp = nullptr)
 {
     unwind_var<FixedVector<uint8_t, NUM_SKILLS>> unwind_skills(you.skills);
     unwind_var<FixedVector<unsigned int, NUM_SKILLS>>
         unwind_sp(you.skill_points);
-    unwind_var<unsigned int> unwind_xp(you.total_experience);
-    unwind_var<int> unwind_costlevel(you.skill_cost_level);
 
     // Model training the skills.
-    // For normal-skilling species, we train these one at a time, adding up the
-    // cost (and raising it by increasing total_experience).
-    // For djinni and gnolls, we instead find the max cost to raise any of them
-    // to the desired level, assuming in the case of djinni that they train
-    // only magic skills. Neither takes into account the effect of raising
+    // For normal-skilling species, we add up the skill point cost of training
+    // all skills. For djinni and gnolls, we instead find the max skill points
+    // to raise any of them to the desired level, assuming in the case of
+    // djinni that they train only magic skills and multiply by the number of
+    // skills trained. Neither takes into account the effect of raising
     // skills not asked for, like spellcasting or armour.
-    const bool restricted = you.has_mutation(MUT_DISTRIBUTED_TRAINING)
-                            || you.has_mutation(MUT_INNATE_CASTER);
-    int total_cost = 0;
-    int max_cost = 0;
+    int total_skill_points = 0;
+    int max_skill_points = 0;
     for (skill_type sk : skills)
     {
         // Some skills might not be able to reach the level because of
@@ -4956,28 +4990,28 @@ static int _spell_fail_at_level(spell_type spell, const skill_set &skills,
         if (you.skill(sk, 10, false, false) >= target)
             continue;
 
-        int training_amount = you.has_mutation(MUT_DISTRIBUTED_TRAINING)
-            ? you.training[sk] : you.has_mutation(MUT_INNATE_CASTER)
-            ? 100 / num_magic_skills() : 100;
-        const skill_diff diffs = skill_level_to_diffs(sk, target / 10.0,
-                                                      training_amount,
-                                                      false);
-        total_cost += diffs.experience;
-        max_cost = max(max_cost, diffs.experience);
+        int sp_for_skill = skill_points_for_level(sk, target);
+        int sp_needed = sp_for_skill - you.skill_points[sk];
 
-        you.skill_points[sk] = skill_points_for_level(sk, target);
+        total_skill_points += sp_needed;
+        max_skill_points = max(max_skill_points, sp_needed);
+
+        you.skill_points[sk] = sp_for_skill;
         you.skills[sk] = calc_skill_level_change(sk, you.skills[sk],
                                                  you.skill_points[sk]);
-        // Raise cost for the next skill.
-        if (!restricted)
-        {
-            you.total_experience += diffs.experience;
-            check_skill_cost_change(true);
-        }
     }
 
-    if (xp)
-        *xp = restricted ? max_cost : total_cost;
+    if (skill_xp)
+    {
+        // XXX: this will be a bit high if some skills reach max part way
+        // through training all skills by max_skill_points
+        if (you.has_mutation(MUT_DISTRIBUTED_TRAINING))
+            total_skill_points = max_skill_points * gnoll_total_skill_cost();
+        else if (you.has_mutation(MUT_INNATE_CASTER))
+            total_skill_points = max_skill_points * djinni_magic_skill_cost();
+
+        *skill_xp = skill_experience_for_skill_points(total_skill_points);
+    }
 
     return failure_rate_to_int(raw_spell_fail(spell, false, false));
 }
@@ -5054,13 +5088,16 @@ static string _player_spell_desc(spell_type spell)
 
     ostringstream description;
 
-    if (fail_severity(spell))
-        description << make_stringf(localise("Miscasting this spell causes magic contamination and also %s.\n").c_str(),
-                                     _miscast_damage_string(spell).c_str());
-    else
-        description << localise("Miscasting this spell causes magic contamination.\n");
+    if (!_divine_casting())
+    {
+        if (fail_severity(spell))
+            description << make_stringf(localise("Miscasting this spell causes magic contamination and also %s.\n").c_str(),
+                                         _miscast_damage_string(spell).c_str());
+        else
+            description << localise("Miscasting this spell causes magic contamination.\n");
 
-    description << _spell_fail_training_desc(spell);
+        description << _spell_fail_training_desc(spell);
+    }
 
     if (spell == SPELL_BATTLESPHERE)
     {
@@ -5128,8 +5165,11 @@ static string _player_spell_desc(spell_type spell)
                                     localise(uppercase_first(god_name(you.religion))).c_str());
     }
 
-    if (you.has_mutation(MUT_MNEMOPHAGE) && spell_can_be_enkindled(spell))
+    if (you.has_mutation(MUT_MNEMOPHAGE) && spell_can_be_enkindled(spell)
+        && !_divine_casting())
+    {
         description << localise("This spell is empowered while you are enkindled.\n");
+    }
 
     if (!you_can_memorise(spell))
     {
@@ -5238,8 +5278,12 @@ static void _get_spell_description(const spell_type spell,
                                 || spell == SPELL_FLASHING_BALESTRA
                                 || spell == SPELL_BECKONING_GALE ? 3 : 0);
 
-        description += localise("\nRange : ");
-        description += localise(range_string(range, -1, minrange));
+        const string rangestr = range_string(range, -1, minrange);
+        if (!rangestr.empty())
+        {
+            description += localise("\nRange : ");
+            description += localise(rangestr);
+        }
 
         const string defence_string = spell_defence_string(spell, true, mon_pow);
         const string resist_string = spell_resist_string(spell, true, mon_pow);
@@ -7029,7 +7073,7 @@ static string _monster_stat_description(const monster_info& mi, bool mark_spells
     pr.AddCell("Int", localise_in_context("monster-stat-value", intelligence_description(mi.intel())));
     if (mi.is(MB_SICK) || mi.is(MB_NO_REGEN))
         pr.AddCell("Regen", localise_in_context("monster-stat-value", "None"));
-    else if (mons_class_fast_regen(mi.type) || mi.is(MB_REGENERATION))
+    else if (mons_class_fast_regen(mi.type) || mi.is(MB_REGENERATION) || mi.is(MB_GUARDIAN))
         pr.AddCell("Regen", make_stringf(localise("%d/turn").c_str(), mi.regen_rate(1)));
                                         // (Wait, what's a 'turn'?)
 
@@ -7296,10 +7340,18 @@ static string _monster_stat_description(const monster_info& mi, bool mark_spells
     if (mon_explodes_on_death(mi.type))
         _desc_mon_death_explosion(result, mi);
 
-    if (mi.type == MONS_BATTLESPHERE)
+    if (mi.type == MONS_BATTLESPHERE || mi.type == MONS_CHAOS_BATTLESHAPE)
     {
-        const dice_def dam = battlesphere_damage_from_hd(mi.hd);
+        dice_def dam = battlesphere_damage_from_hd(mi.hd);
         result << localise("Projectile damage: ") << dam.num << "d" << dam.size << "\n";
+        if (mi.type == MONS_CHAOS_BATTLESHAPE)
+        {
+            dam = zap_damage(ZAP_CHAOS_BATTLESHAPE_FINALE, you.experience_level, false, false);
+            result << localise("Chaos blast: ") << dam.num << "d" << dam.size << "\n";
+
+            dam = zap_damage(ZAP_SHOOTING_STAR, 30 + you.experience_level * 3, false, false);
+            result << localise("Shooting stars: ") << dam.num << "d" << dam.size << "\n";
+        }
     }
     else if (mi.type == MONS_BURSTSHROOM)
     {
@@ -7467,7 +7519,11 @@ void get_monster_db_desc(const monster_info& mi, describe_info &inf,
         break;
 
     case MONS_PANDEMONIUM_LORD:
-        inf.body << _describe_demon(mi.mname, mi.airborne(), mi.ghost_colour) << "\n";
+    {
+        string descriptor = mi.props.exists(XOM_PAN_LORD_DESC) ? mi.props[XOM_PAN_LORD_DESC].get_string()
+                                                               : "";
+        inf.body << _describe_demon(mi.mname, mi.airborne(), mi.ghost_colour, descriptor) << "\n";
+    }
         break;
 
     case MONS_MUTANT_BEAST:
@@ -7572,7 +7628,7 @@ void get_monster_db_desc(const monster_info& mi, describe_info &inf,
                  << "you have merely inferred " << mi.pronoun(PRONOUN_POSSESSIVE)
                  << " position. " << uppercase_first(mi.pronoun(PRONOUN_POSSESSIVE))
                  << " current health and status is unknown to you and your"
-                    " accuracy and defense against " << mi.pronoun(PRONOUN_POSSESSIVE)
+                    " accuracy and defence against " << mi.pronoun(PRONOUN_POSSESSIVE)
                  << " attacks is reduced. </magenta>";
     }
     else if (mi.is(MB_REMEMBERED_INVIS))

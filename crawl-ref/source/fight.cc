@@ -58,6 +58,7 @@
 #include "transform.h"
 #include "traps.h"
 #include "travel.h"
+#include "xom.h"
 
 /**
  * What are the odds of an HD-checking confusion effect (e.g. Confusing Touch,
@@ -383,6 +384,22 @@ static bool _can_shoot_with(const item_def *weapon)
         && !you.berserk();
 }
 
+static bool _fight_is_ranged()
+{
+    return you.weapon() && !you.confused()
+           && _can_shoot_with(you.weapon())
+           && !you.duration[DUR_CONFUSING_TOUCH];
+}
+
+bool confirm_player_fight(const monster &defender)
+{
+    if (!you.aware_of(defender))
+        return true;
+    if (_fight_is_ranged())
+        return check_warning_inscriptions(*you.weapon(), OPER_FIRE);
+    return wielded_weapon_check();
+}
+
 static void _do_medusa_stinger()
 {
     vector<monster*> targs;
@@ -444,6 +461,17 @@ static void _knight_pinning_attack(monster* mon)
     }
 }
 
+// Rampage attacks happen at movement speed, so proportionally lower the
+// damage of an attack which would otherwise have been slower than this.
+int move_speed_dmg_mult_offset()
+{
+    const int attack_delay = you.attack_delay().roll() * BASELINE_DELAY;
+    const int move_delay = player_overall_move_delay(BASELINE_DELAY);
+    if (attack_delay > move_delay)
+        return (move_delay * 100 / attack_delay) - 100;
+    return 0;
+}
+
 /**
  * Handle combat between the player and some monster. This is usually a standard
  * melee attack, but can also be a ranged attack performed at melee range.
@@ -461,34 +489,47 @@ static void _knight_pinning_attack(monster* mon)
  * @return Whether the attack took time (i.e. wasn't cancelled).
  */
 bool player_fight(monster* defender, bool is_rampage,
-                  bool *did_hit, bool simu)
+                  bool *did_hit, bool simu, bool confirmed)
 {
     if (!simu && you.weapon() && !you.confused())
     {
-        if (Options.auto_switch && _autoswitch_to_melee())
-            return true; // Is this right? We did take time, but we didn't melee
-
-        // If wielding a ranged weapon, perform a ranged attack instead.
-        if (_can_shoot_with(you.weapon()) && !you.duration[DUR_CONFUSING_TOUCH])
+        if (Options.auto_switch
+            // No weapon switching as part of a rampage/stampede
+            && you.pos() == you.pos_at_turn_start
+            && _autoswitch_to_melee())
         {
-            if (you.can_see(*defender)
-                && !check_warning_inscriptions(*you.weapon(), OPER_FIRE))
-            {
-                return false;
-            }
-
-            defender->sense_if_invisible();
-            if (do_west_wind_shot())
-                return true;
-            else if (do_player_ranged_attack(defender->pos()))
-            {
-                you.time_taken = you.attack_delay().roll();
-                you.turn_is_over = true;
-                return true;
-            }
-            else
-                return false;
+            // XXX returning true here is not great; it gives a path to
+            // switching weapons while counting as an attack for the purposes
+            // of berserking.
+            return true;
         }
+    }
+
+    // If wielding a ranged weapon, perform a ranged attack instead.
+    if (!simu && _fight_is_ranged())
+    {
+        if (!confirmed && !confirm_player_fight(*defender))
+            return false;
+
+        defender->sense_if_invisible();
+        if (do_west_wind_shot())
+            return true;
+
+        function<void(ranged_attack_beam&)> setup;
+        if (is_rampage)
+        {
+            const int dmg_mult = move_speed_dmg_mult_offset();
+            setup = [dmg_mult](ranged_attack_beam& atk)
+            {
+                atk.atk.dmg_mult += dmg_mult;
+            };
+        }
+        if (!do_player_ranged_attack(defender->pos(), nullptr, setup))
+            return false;
+
+        you.time_taken = you.attack_delay().roll();
+        you.turn_is_over = true;
+        return true;
     }
 
     melee_attack attk(&you, defender);
@@ -501,21 +542,14 @@ bool player_fight(monster* defender, bool is_rampage,
 
     // Check if the player is fighting with something unsuitable,
     // or someone unsuitable.
-    if (you.can_see(*defender) && !simu && !wielded_weapon_check())
+    if (!simu && !confirmed && !confirm_player_fight(*defender))
     {
         you.turn_is_over = false;
         return false;
     }
 
-    // Rampage attacks happen at movement speed, so proportionally lower the
-    // damage of an attack which would otherwise have been slower than this.
     if (is_rampage)
-    {
-        const int attack_delay = you.attack_delay().roll() * BASELINE_DELAY;
-        const int move_delay = player_overall_move_delay(BASELINE_DELAY);
-        if (attack_delay > move_delay)
-            attk.dmg_mult = (move_delay * 100 / attack_delay) - 100;
-    }
+        attk.dmg_mult += move_speed_dmg_mult_offset();
 
     const bool success = attk.launch_attack_set();
     if (attk.cancel_attack)
@@ -555,6 +589,8 @@ bool mons_fight(monster *attacker, actor *defender, bool *did_hit, bool simu)
 {
     ASSERT(attacker); // XXX: change to actor &attacker
     ASSERT(defender); // XXX: change to actor &defender
+
+    const bool was_firewood = defender->is_firewood();
 
     // A dead defender would result in us returning true without actually
     // taking an action. But allow just passing our turn if we try to attack a
@@ -629,6 +665,9 @@ bool mons_fight(monster *attacker, actor *defender, bool *did_hit, bool simu)
     if (attacker->type == MONS_ANCESTOR_KNIGHT && attacker->get_experience_level() >= 10)
         _knight_pinning_attack(attacker);
 
+    if (attacker->type == MONS_MANNEQUIN && !was_firewood)
+        attacker->hurt(attacker, div_rand_round(attacker->max_hit_points, 15));
+
     return true;
 }
 
@@ -666,6 +705,8 @@ void player_attempted_attack(bool trigger_effects, bool maintain_statuses,
 
     you.attribute[ATTR_SUNDERING_CHARGE]++;
 
+    xom_end_disguise();
+
     if (will_have_passive(passive_t::shadow_attacks))
         dithmenos_shadow_melee(primary_target);
 
@@ -677,6 +718,12 @@ void player_attempted_attack(bool trigger_effects, bool maintain_statuses,
 
     if (you.form == transformation::medusa && !you.triggers_done[DID_MEDUSA_STINGER])
         _do_medusa_stinger();
+
+    if (you.attribute[ATTR_XOM_BLESSING] == XOM_BLESSING_BATTLESHAPE
+        && !you.triggers_done[DID_BATTLESHAPE_SHOT])
+    {
+        trigger_chaos_battleshape_melee();
+    }
 
     if (you.has_mutation(MUT_WARMUP_STRIKES) && !you.triggers_done[DID_REV_UP])
         you.rev_up(you.melee_attack_delay().roll());
@@ -1192,7 +1239,8 @@ bool force_player_cleave(coord_def target)
 bool attack_cleaves(const actor &attacker, const item_def *weap, int attack_num)
 {
     if (attacker.is_player()
-        && (you.form == transformation::storm || you.duration[DUR_CLEAVE]))
+        && (you.form == transformation::storm
+            || you.attribute[ATTR_XOM_BLESSING] == XOM_BLESSING_CLEAVE))
     {
         return true;
     }
@@ -1356,9 +1404,9 @@ int weapon_adjust_delay(const item_def &weapon, int base, bool random)
 {
     const brand_type brand = get_weapon_brand(weapon);
     if (brand == SPWPN_SPEED)
-        return random ? div_rand_round(base * 2, 3) : (base * 2) / 3;
+        return random ? div_rand_round(base * 2, 3) : div_round_near(base * 2, 3);
     if (brand == SPWPN_HEAVY)
-        return random ? div_rand_round(base * 3, 2) : (base * 3) / 2;
+        return random ? div_rand_round(base * 3, 2) : div_round_near(base * 3, 2);
     return base;
 }
 

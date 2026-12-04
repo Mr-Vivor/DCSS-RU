@@ -22,6 +22,12 @@
 @num@ Blorkula the Orculas
 @num@ Блоркул Оркул
 %%%%
+@num@ Boreal Bulwarks
+@num@ Северных оплотов
+%%%%
+@num@ Boreases
+@num@ Бореев
+%%%%
 @num@ Brimstone Fiends
 @num@ серных исчадий
 %%%%
@@ -304,6 +310,9 @@
 @num@ blizzard demons
 @num@ демонов метели
 %%%%
+@num@ bone dragon armours
+@num@ доспехов костяного дракона
+%%%%
 @num@ bone dragons
 @num@ костяных драконов
 %%%%
@@ -531,6 +540,9 @@
 %%%%
 @num@ chain mails
 @num@ кольчуг
+%%%%
+@num@ chaos battleshapes
+@num@ боевых многогранников хаоса
 %%%%
 @num@ cloaks
 @num@ плащей
@@ -982,6 +994,9 @@
 @num@ mana vipers
 @num@ мановых гадюк
 %%%%
+@num@ mannequins
+@num@ манекенов
+%%%%
 @num@ martyred shades
 @num@ теней мучеников
 %%%%
@@ -1144,6 +1159,9 @@
 @num@ potions of berserk rage
 @num@ зелий ярости
 %%%%
+@num@ potions of berserk sage
+@num@ зелий мудреца-берсерка
+%%%%
 @num@ potions of blood
 @num@ зелий крови
 %%%%
@@ -1158,6 +1176,9 @@
 %%%%
 @num@ potions of enlightenment
 @num@ зелий просветления
+%%%%
+@num@ potions of expedience
+@num@ зелий неудержимого натиска
 %%%%
 @num@ potions of experience
 @num@ зелий опыта
@@ -1390,6 +1411,9 @@
 @num@ scrolls of fog
 @num@ свитков тумана
 %%%%
+@num@ scrolls of frog
+@num@ свитков лягушки
+%%%%
 @num@ scrolls of identify
 @num@ свитков опознания
 %%%%
@@ -1398,6 +1422,9 @@
 %%%%
 @num@ scrolls of noise
 @num@ свитков шума
+%%%%
+@num@ scrolls of plinking
+@num@ свитков обстрела камешками
 %%%%
 @num@ scrolls of poison
 @num@ свитков яда
@@ -1812,6 +1839,24 @@ Blorkula the Orcula's
 %%%%
 Blorkula the Orculas
 {pl}Блоркулы Оркулы
+%%%%
+Boreal Bulwark
+{m}Северный оплот
+%%%%
+Boreal Bulwark's
+{m}Северного оплота
+%%%%
+Boreal Bulwarks
+{pl}Северные оплоты
+%%%%
+Boreas
+{m}Борей
+%%%%
+Boreas's
+{m}Борея
+%%%%
+Boreases
+{pl}Бореи
 %%%%
 Brimstone Fiend
 {n}серное исчадие
@@ -2346,6 +2391,18 @@ a Blorkula the Orcula
 %%%%
 a Blorkula the Orcula's
 {m}Блоркулы Оркулы
+%%%%
+a Boreal Bulwark
+{m}Северный оплот
+%%%%
+a Boreal Bulwark's
+{m}Северного оплота
+%%%%
+a Boreas
+{m}Борей
+%%%%
+a Boreas's
+{m}Борея
 %%%%
 a Brimstone Fiend
 {n}серное исчадие
@@ -2914,6 +2971,12 @@ a blizzard demon's
 a bone dragon
 {m}костяной дракон
 %%%%
+a bone dragon armour
+{m}доспех костяного дракона
+%%%%
+a bone dragon armour's
+{m}доспеха костяного дракона
+%%%%
 a bone dragon's
 {m}костяного дракона
 %%%%
@@ -3366,6 +3429,12 @@ a chain mail
 %%%%
 a chain mail's
 {f}кольчуги
+%%%%
+a chaos battleshape
+{m}боевой многогранник хаоса
+%%%%
+a chaos battleshape's
+{m}боевого многогранника хаоса
 %%%%
 a cloak
 {m}плащ
@@ -4267,6 +4336,12 @@ a mana viper
 a mana viper's
 {f}мановой гадюки
 %%%%
+a mannequin
+{m}манекен
+%%%%
+a mannequin's
+{m}манекена
+%%%%
 a martyred shade
 {f}тень мученика
 %%%%
@@ -4588,6 +4663,12 @@ a potion of berserk rage
 a potion of berserk rage's
 {n}зелья ярости
 %%%%
+a potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
+a potion of berserk sage's
+{n}зелья мудреца-берсерка
+%%%%
 a potion of blood
 {n}зелье крови
 %%%%
@@ -4617,6 +4698,12 @@ a potion of enlightenment
 %%%%
 a potion of enlightenment's
 {n}зелья просветления
+%%%%
+a potion of expedience
+{n}зелье неудержимого натиска
+%%%%
+a potion of expedience's
+{n}зелья неудержимого натиска
 %%%%
 a potion of experience
 {n}зелье опыта
@@ -5080,6 +5167,12 @@ a scroll of fog
 a scroll of fog's
 {m}свитка тумана
 %%%%
+a scroll of frog
+{m}свиток лягушки
+%%%%
+a scroll of frog's
+{m}свитка лягушки
+%%%%
 a scroll of identify
 {m}свиток опознания
 %%%%
@@ -5097,6 +5190,12 @@ a scroll of noise
 %%%%
 a scroll of noise's
 {m}свитка шума
+%%%%
+a scroll of plinking
+{m}свиток обстрела камешками
+%%%%
+a scroll of plinking's
+{m}свитка обстрела камешками
 %%%%
 a scroll of poison
 {m}свиток яда
@@ -5983,6 +6082,18 @@ an Blorkula the Orcula
 an Blorkula the Orcula's
 {m}Блоркулы Оркулы
 %%%%
+an Boreal Bulwark
+{m}Северный оплот
+%%%%
+an Boreal Bulwark's
+{m}Северного оплота
+%%%%
+an Boreas
+{m}Борей
+%%%%
+an Boreas's
+{m}Борея
+%%%%
 an Brimstone Fiend
 {n}серное исчадие
 %%%%
@@ -6550,6 +6661,12 @@ an blizzard demon's
 an bone dragon
 {m}костяной дракон
 %%%%
+an bone dragon armour
+{m}доспех костяного дракона
+%%%%
+an bone dragon armour's
+{m}доспеха костяного дракона
+%%%%
 an bone dragon's
 {m}костяного дракона
 %%%%
@@ -7002,6 +7119,12 @@ an chain mail
 %%%%
 an chain mail's
 {f}кольчуги
+%%%%
+an chaos battleshape
+{m}боевой многогранник хаоса
+%%%%
+an chaos battleshape's
+{m}боевого многогранника хаоса
 %%%%
 an cloak
 {m}плащ
@@ -7903,6 +8026,12 @@ an mana viper
 an mana viper's
 {f}мановой гадюки
 %%%%
+an mannequin
+{m}манекен
+%%%%
+an mannequin's
+{m}манекена
+%%%%
 an martyred shade
 {f}тень мученика
 %%%%
@@ -8224,6 +8353,12 @@ an potion of berserk rage
 an potion of berserk rage's
 {n}зелья ярости
 %%%%
+an potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
+an potion of berserk sage's
+{n}зелья мудреца-берсерка
+%%%%
 an potion of blood
 {n}зелье крови
 %%%%
@@ -8253,6 +8388,12 @@ an potion of enlightenment
 %%%%
 an potion of enlightenment's
 {n}зелья просветления
+%%%%
+an potion of expedience
+{n}зелье неудержимого натиска
+%%%%
+an potion of expedience's
+{n}зелья неудержимого натиска
 %%%%
 an potion of experience
 {n}зелье опыта
@@ -8716,6 +8857,12 @@ an scroll of fog
 an scroll of fog's
 {m}свитка тумана
 %%%%
+an scroll of frog
+{m}свиток лягушки
+%%%%
+an scroll of frog's
+{m}свитка лягушки
+%%%%
 an scroll of identify
 {m}свиток опознания
 %%%%
@@ -8733,6 +8880,12 @@ an scroll of noise
 %%%%
 an scroll of noise's
 {m}свитка шума
+%%%%
+an scroll of plinking
+{m}свиток обстрела камешками
+%%%%
+an scroll of plinking's
+{m}свитка обстрела камешками
 %%%%
 an scroll of poison
 {m}свиток яда
@@ -9664,6 +9817,15 @@ blizzard demons
 bone dragon
 {m}костяной дракон
 %%%%
+bone dragon armour
+{m}доспех костяного дракона
+%%%%
+bone dragon armour's
+{m}доспеха костяного дракона
+%%%%
+bone dragon armours
+{pl}доспехи костяного дракона
+%%%%
 bone dragon's
 {m}костяного дракона
 %%%%
@@ -10344,6 +10506,15 @@ chain mail's
 %%%%
 chain mails
 {pl}кольчуги
+%%%%
+chaos battleshape
+{m}боевой многогранник хаоса
+%%%%
+chaos battleshape's
+{m}боевого многогранника хаоса
+%%%%
+chaos battleshapes
+{pl}боевые многогранники хаоса
 %%%%
 cloak
 {m}плащ
@@ -11680,6 +11851,15 @@ mana viper's
 mana vipers
 {pl}мановые гадюки
 %%%%
+mannequin
+{m}манекен
+%%%%
+mannequin's
+{m}манекена
+%%%%
+mannequins
+{pl}манекены
+%%%%
 martyred shade
 {f}тень мученика
 %%%%
@@ -12142,6 +12322,12 @@ potion of berserk rage
 potion of berserk rage's
 {n}зелья ярости
 %%%%
+potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
+potion of berserk sage's
+{n}зелья мудреца-берсерка
+%%%%
 potion of blood
 {n}зелье крови
 %%%%
@@ -12171,6 +12357,12 @@ potion of enlightenment
 %%%%
 potion of enlightenment's
 {n}зелья просветления
+%%%%
+potion of expedience
+{n}зелье неудержимого натиска
+%%%%
+potion of expedience's
+{n}зелья неудержимого натиска
 %%%%
 potion of experience
 {n}зелье опыта
@@ -12253,6 +12445,9 @@ potions of attraction
 potions of berserk rage
 {pl}зелья ярости
 %%%%
+potions of berserk sage
+{pl}зелья мудреца-берсерка
+%%%%
 potions of blood
 {pl}зелья крови
 %%%%
@@ -12267,6 +12462,9 @@ potions of curing
 %%%%
 potions of enlightenment
 {pl}зелья просветления
+%%%%
+potions of expedience
+{pl}зелья неудержимого натиска
 %%%%
 potions of experience
 {pl}зелья опыта
@@ -12856,6 +13054,12 @@ scroll of fog
 scroll of fog's
 {m}свитка тумана
 %%%%
+scroll of frog
+{m}свиток лягушки
+%%%%
+scroll of frog's
+{m}свитка лягушки
+%%%%
 scroll of identify
 {m}свиток опознания
 %%%%
@@ -12873,6 +13077,12 @@ scroll of noise
 %%%%
 scroll of noise's
 {m}свитка шума
+%%%%
+scroll of plinking
+{m}свиток обстрела камешками
+%%%%
+scroll of plinking's
+{m}свитка обстрела камешками
 %%%%
 scroll of poison
 {m}свиток яда
@@ -12949,6 +13159,9 @@ scrolls of fear
 scrolls of fog
 {pl}свитки тумана
 %%%%
+scrolls of frog
+{pl}свитки лягушки
+%%%%
 scrolls of identify
 {pl}свитки опознания
 %%%%
@@ -12957,6 +13170,9 @@ scrolls of immolation
 %%%%
 scrolls of noise
 {pl}свитки шума
+%%%%
+scrolls of plinking
+{pl}свитки обстрела камешками
 %%%%
 scrolls of poison
 {pl}свитки яда
@@ -13515,6 +13731,24 @@ the Blorkula the Orcula's
 %%%%
 the Blorkula the Orculas
 {pl}Блоркулы Оркулы
+%%%%
+the Boreal Bulwark
+{m}Северный оплот
+%%%%
+the Boreal Bulwark's
+{m}Северного оплота
+%%%%
+the Boreal Bulwarks
+{pl}Северные оплоты
+%%%%
+the Boreas
+{m}Борей
+%%%%
+the Boreas's
+{m}Борея
+%%%%
+the Boreases
+{pl}Бореи
 %%%%
 the Brimstone Fiend
 {n}серное исчадие
@@ -14359,6 +14593,15 @@ the blizzard demons
 the bone dragon
 {m}костяной дракон
 %%%%
+the bone dragon armour
+{m}доспех костяного дракона
+%%%%
+the bone dragon armour's
+{m}доспеха костяного дракона
+%%%%
+the bone dragon armours
+{pl}доспехи костяного дракона
+%%%%
 the bone dragon's
 {m}костяного дракона
 %%%%
@@ -15039,6 +15282,15 @@ the chain mail's
 %%%%
 the chain mails
 {pl}кольчуги
+%%%%
+the chaos battleshape
+{m}боевой многогранник хаоса
+%%%%
+the chaos battleshape's
+{m}боевого многогранника хаоса
+%%%%
+the chaos battleshapes
+{pl}боевые многогранники хаоса
 %%%%
 the cloak
 {m}плащ
@@ -16375,6 +16627,15 @@ the mana viper's
 the mana vipers
 {pl}мановые гадюки
 %%%%
+the mannequin
+{m}манекен
+%%%%
+the mannequin's
+{m}манекена
+%%%%
+the mannequins
+{pl}манекены
+%%%%
 the martyred shade
 {f}тень мученика
 %%%%
@@ -16837,6 +17098,12 @@ the potion of berserk rage
 the potion of berserk rage's
 {n}зелья ярости
 %%%%
+the potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
+the potion of berserk sage's
+{n}зелья мудреца-берсерка
+%%%%
 the potion of blood
 {n}зелье крови
 %%%%
@@ -16866,6 +17133,12 @@ the potion of enlightenment
 %%%%
 the potion of enlightenment's
 {n}зелья просветления
+%%%%
+the potion of expedience
+{n}зелье неудержимого натиска
+%%%%
+the potion of expedience's
+{n}зелья неудержимого натиска
 %%%%
 the potion of experience
 {n}зелье опыта
@@ -16948,6 +17221,9 @@ the potions of attraction
 the potions of berserk rage
 {pl}зелья ярости
 %%%%
+the potions of berserk sage
+{pl}зелья мудреца-берсерка
+%%%%
 the potions of blood
 {pl}зелья крови
 %%%%
@@ -16962,6 +17238,9 @@ the potions of curing
 %%%%
 the potions of enlightenment
 {pl}зелья просветления
+%%%%
+the potions of expedience
+{pl}зелья неудержимого натиска
 %%%%
 the potions of experience
 {pl}зелья опыта
@@ -17551,6 +17830,12 @@ the scroll of fog
 the scroll of fog's
 {m}свитка тумана
 %%%%
+the scroll of frog
+{m}свиток лягушки
+%%%%
+the scroll of frog's
+{m}свитка лягушки
+%%%%
 the scroll of identify
 {m}свиток опознания
 %%%%
@@ -17568,6 +17853,12 @@ the scroll of noise
 %%%%
 the scroll of noise's
 {m}свитка шума
+%%%%
+the scroll of plinking
+{m}свиток обстрела камешками
+%%%%
+the scroll of plinking's
+{m}свитка обстрела камешками
 %%%%
 the scroll of poison
 {m}свиток яда
@@ -17644,6 +17935,9 @@ the scrolls of fear
 the scrolls of fog
 {pl}свитки тумана
 %%%%
+the scrolls of frog
+{pl}свитки лягушки
+%%%%
 the scrolls of identify
 {pl}свитки опознания
 %%%%
@@ -17652,6 +17946,9 @@ the scrolls of immolation
 %%%%
 the scrolls of noise
 {pl}свитки шума
+%%%%
+the scrolls of plinking
+{pl}свитки обстрела камешками
 %%%%
 the scrolls of poison
 {pl}свитки яда
@@ -19219,6 +19516,24 @@ your Blorkula the Orcula's
 your Blorkula the Orculas
 {pl}Блоркулы Оркулы
 %%%%
+your Boreal Bulwark
+{m}Северный оплот
+%%%%
+your Boreal Bulwark's
+{m}Северного оплота
+%%%%
+your Boreal Bulwarks
+{pl}Северные оплоты
+%%%%
+your Boreas
+{m}Борей
+%%%%
+your Boreas's
+{m}Борея
+%%%%
+your Boreases
+{pl}Бореи
+%%%%
 your Brimstone Fiend
 {n}серное исчадие
 %%%%
@@ -20062,6 +20377,15 @@ your blizzard demons
 your bone dragon
 {m}костяной дракон
 %%%%
+your bone dragon armour
+{m}доспех костяного дракона
+%%%%
+your bone dragon armour's
+{m}доспеха костяного дракона
+%%%%
+your bone dragon armours
+{pl}доспехи костяного дракона
+%%%%
 your bone dragon's
 {m}костяного дракона
 %%%%
@@ -20742,6 +21066,15 @@ your chain mail's
 %%%%
 your chain mails
 {pl}кольчуги
+%%%%
+your chaos battleshape
+{m}боевой многогранник хаоса
+%%%%
+your chaos battleshape's
+{m}боевого многогранника хаоса
+%%%%
+your chaos battleshapes
+{pl}боевые многогранники хаоса
 %%%%
 your cloak
 {m}плащ
@@ -22078,6 +22411,15 @@ your mana viper's
 your mana vipers
 {pl}мановые гадюки
 %%%%
+your mannequin
+{m}манекен
+%%%%
+your mannequin's
+{m}манекена
+%%%%
+your mannequins
+{pl}манекены
+%%%%
 your martyred shade
 {f}тень мученика
 %%%%
@@ -22540,6 +22882,12 @@ your potion of berserk rage
 your potion of berserk rage's
 {n}зелья ярости
 %%%%
+your potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
+your potion of berserk sage's
+{n}зелья мудреца-берсерка
+%%%%
 your potion of blood
 {n}зелье крови
 %%%%
@@ -22569,6 +22917,12 @@ your potion of enlightenment
 %%%%
 your potion of enlightenment's
 {n}зелья просветления
+%%%%
+your potion of expedience
+{n}зелье неудержимого натиска
+%%%%
+your potion of expedience's
+{n}зелья неудержимого натиска
 %%%%
 your potion of experience
 {n}зелье опыта
@@ -22651,6 +23005,9 @@ your potions of attraction
 your potions of berserk rage
 {pl}зелья ярости
 %%%%
+your potions of berserk sage
+{pl}зелья мудреца-берсерка
+%%%%
 your potions of blood
 {pl}зелья крови
 %%%%
@@ -22665,6 +23022,9 @@ your potions of curing
 %%%%
 your potions of enlightenment
 {pl}зелья просветления
+%%%%
+your potions of expedience
+{pl}зелья неудержимого натиска
 %%%%
 your potions of experience
 {pl}зелья опыта
@@ -23254,6 +23614,12 @@ your scroll of fog
 your scroll of fog's
 {m}свитка тумана
 %%%%
+your scroll of frog
+{m}свиток лягушки
+%%%%
+your scroll of frog's
+{m}свитка лягушки
+%%%%
 your scroll of identify
 {m}свиток опознания
 %%%%
@@ -23271,6 +23637,12 @@ your scroll of noise
 %%%%
 your scroll of noise's
 {m}свитка шума
+%%%%
+your scroll of plinking
+{m}свиток обстрела камешками
+%%%%
+your scroll of plinking's
+{m}свитка обстрела камешками
 %%%%
 your scroll of poison
 {m}свиток яда
@@ -23347,6 +23719,9 @@ your scrolls of fear
 your scrolls of fog
 {pl}свитки тумана
 %%%%
+your scrolls of frog
+{pl}свитки лягушки
+%%%%
 your scrolls of identify
 {pl}свитки опознания
 %%%%
@@ -23355,6 +23730,9 @@ your scrolls of immolation
 %%%%
 your scrolls of noise
 {pl}свитки шума
+%%%%
+your scrolls of plinking
+{pl}свитки обстрела камешками
 %%%%
 your scrolls of poison
 {pl}свитки яда
@@ -24379,6 +24757,12 @@ your ynoxinuls
 {acc_few}@num@ Blorkula the Orculas
 @num@ Блоркул Оркул
 %%%%
+{acc_few}@num@ Boreal Bulwarks
+@num@ Северных оплота
+%%%%
+{acc_few}@num@ Boreases
+@num@ Бореев
+%%%%
 {acc_few}@num@ Brimstone Fiends
 @num@ серных исчадий
 %%%%
@@ -24661,6 +25045,9 @@ your ynoxinuls
 {acc_few}@num@ blizzard demons
 @num@ демонов метели
 %%%%
+{acc_few}@num@ bone dragon armours
+@num@ доспеха костяного дракона
+%%%%
 {acc_few}@num@ bone dragons
 @num@ костяных драконов
 %%%%
@@ -24888,6 +25275,9 @@ your ynoxinuls
 %%%%
 {acc_few}@num@ chain mails
 @num@ кольчуги
+%%%%
+{acc_few}@num@ chaos battleshapes
+@num@ боевых многогранника хаоса
 %%%%
 {acc_few}@num@ cloaks
 @num@ плаща
@@ -25339,6 +25729,9 @@ your ynoxinuls
 {acc_few}@num@ mana vipers
 @num@ мановых гадюк
 %%%%
+{acc_few}@num@ mannequins
+@num@ манекена
+%%%%
 {acc_few}@num@ martyred shades
 @num@ теней мучеников
 %%%%
@@ -25501,6 +25894,9 @@ your ynoxinuls
 {acc_few}@num@ potions of berserk rage
 @num@ зелья ярости
 %%%%
+{acc_few}@num@ potions of berserk sage
+@num@ зелья мудреца-берсерка
+%%%%
 {acc_few}@num@ potions of blood
 @num@ зелья крови
 %%%%
@@ -25515,6 +25911,9 @@ your ynoxinuls
 %%%%
 {acc_few}@num@ potions of enlightenment
 @num@ зелья просветления
+%%%%
+{acc_few}@num@ potions of expedience
+@num@ зелья неудержимого натиска
 %%%%
 {acc_few}@num@ potions of experience
 @num@ зелья опыта
@@ -25747,6 +26146,9 @@ your ynoxinuls
 {acc_few}@num@ scrolls of fog
 @num@ свитка тумана
 %%%%
+{acc_few}@num@ scrolls of frog
+@num@ свитка лягушки
+%%%%
 {acc_few}@num@ scrolls of identify
 @num@ свитка опознания
 %%%%
@@ -25755,6 +26157,9 @@ your ynoxinuls
 %%%%
 {acc_few}@num@ scrolls of noise
 @num@ свитка шума
+%%%%
+{acc_few}@num@ scrolls of plinking
+@num@ свитка обстрела камешками
 %%%%
 {acc_few}@num@ scrolls of poison
 @num@ свитка яда
@@ -26131,6 +26536,12 @@ your ynoxinuls
 {acc_many}@num@ Blorkula the Orculas
 @num@ Блоркул Оркул
 %%%%
+{acc_many}@num@ Boreal Bulwarks
+@num@ Северных оплотов
+%%%%
+{acc_many}@num@ Boreases
+@num@ Бореев
+%%%%
 {acc_many}@num@ Brimstone Fiends
 @num@ серных исчадий
 %%%%
@@ -26413,6 +26824,9 @@ your ynoxinuls
 {acc_many}@num@ blizzard demons
 @num@ демонов метели
 %%%%
+{acc_many}@num@ bone dragon armours
+@num@ доспехов костяного дракона
+%%%%
 {acc_many}@num@ bone dragons
 @num@ костяных драконов
 %%%%
@@ -26640,6 +27054,9 @@ your ynoxinuls
 %%%%
 {acc_many}@num@ chain mails
 @num@ кольчуг
+%%%%
+{acc_many}@num@ chaos battleshapes
+@num@ боевых многогранников хаоса
 %%%%
 {acc_many}@num@ cloaks
 @num@ плащей
@@ -27091,6 +27508,9 @@ your ynoxinuls
 {acc_many}@num@ mana vipers
 @num@ мановых гадюк
 %%%%
+{acc_many}@num@ mannequins
+@num@ манекенов
+%%%%
 {acc_many}@num@ martyred shades
 @num@ теней мучеников
 %%%%
@@ -27253,6 +27673,9 @@ your ynoxinuls
 {acc_many}@num@ potions of berserk rage
 @num@ зелий ярости
 %%%%
+{acc_many}@num@ potions of berserk sage
+@num@ зелий мудреца-берсерка
+%%%%
 {acc_many}@num@ potions of blood
 @num@ зелий крови
 %%%%
@@ -27267,6 +27690,9 @@ your ynoxinuls
 %%%%
 {acc_many}@num@ potions of enlightenment
 @num@ зелий просветления
+%%%%
+{acc_many}@num@ potions of expedience
+@num@ зелий неудержимого натиска
 %%%%
 {acc_many}@num@ potions of experience
 @num@ зелий опыта
@@ -27499,6 +27925,9 @@ your ynoxinuls
 {acc_many}@num@ scrolls of fog
 @num@ свитков тумана
 %%%%
+{acc_many}@num@ scrolls of frog
+@num@ свитков лягушки
+%%%%
 {acc_many}@num@ scrolls of identify
 @num@ свитков опознания
 %%%%
@@ -27507,6 +27936,9 @@ your ynoxinuls
 %%%%
 {acc_many}@num@ scrolls of noise
 @num@ свитков шума
+%%%%
+{acc_many}@num@ scrolls of plinking
+@num@ свитков обстрела камешками
 %%%%
 {acc_many}@num@ scrolls of poison
 @num@ свитков яда
@@ -27883,6 +28315,12 @@ your ynoxinuls
 {acc_one}@num@ Blorkula the Orculas
 @num@ Блоркулу Оркулу
 %%%%
+{acc_one}@num@ Boreal Bulwarks
+@num@ Северный оплот
+%%%%
+{acc_one}@num@ Boreases
+@num@ Борея
+%%%%
 {acc_one}@num@ Brimstone Fiends
 @num@ серное исчадие
 %%%%
@@ -28165,6 +28603,9 @@ your ynoxinuls
 {acc_one}@num@ blizzard demons
 @num@ демона метели
 %%%%
+{acc_one}@num@ bone dragon armours
+@num@ доспех костяного дракона
+%%%%
 {acc_one}@num@ bone dragons
 @num@ костяного дракона
 %%%%
@@ -28392,6 +28833,9 @@ your ynoxinuls
 %%%%
 {acc_one}@num@ chain mails
 @num@ кольчугу
+%%%%
+{acc_one}@num@ chaos battleshapes
+@num@ боевой многогранник хаоса
 %%%%
 {acc_one}@num@ cloaks
 @num@ плащ
@@ -28843,6 +29287,9 @@ your ynoxinuls
 {acc_one}@num@ mana vipers
 @num@ мановую гадюку
 %%%%
+{acc_one}@num@ mannequins
+@num@ манекен
+%%%%
 {acc_one}@num@ martyred shades
 @num@ тень мученика
 %%%%
@@ -29005,6 +29452,9 @@ your ynoxinuls
 {acc_one}@num@ potions of berserk rage
 @num@ зелье ярости
 %%%%
+{acc_one}@num@ potions of berserk sage
+@num@ зелье мудреца-берсерка
+%%%%
 {acc_one}@num@ potions of blood
 @num@ зелье крови
 %%%%
@@ -29019,6 +29469,9 @@ your ynoxinuls
 %%%%
 {acc_one}@num@ potions of enlightenment
 @num@ зелье просветления
+%%%%
+{acc_one}@num@ potions of expedience
+@num@ зелье неудержимого натиска
 %%%%
 {acc_one}@num@ potions of experience
 @num@ зелье опыта
@@ -29251,6 +29704,9 @@ your ynoxinuls
 {acc_one}@num@ scrolls of fog
 @num@ свиток тумана
 %%%%
+{acc_one}@num@ scrolls of frog
+@num@ свиток лягушки
+%%%%
 {acc_one}@num@ scrolls of identify
 @num@ свиток опознания
 %%%%
@@ -29259,6 +29715,9 @@ your ynoxinuls
 %%%%
 {acc_one}@num@ scrolls of noise
 @num@ свиток шума
+%%%%
+{acc_one}@num@ scrolls of plinking
+@num@ свиток обстрела камешками
 %%%%
 {acc_one}@num@ scrolls of poison
 @num@ свиток яда
@@ -29653,6 +30112,18 @@ your ynoxinuls
 {acc}Blorkula the Orculas
 {pl}Блоркул Оркул
 %%%%
+{acc}Boreal Bulwark
+{m}Северный оплот
+%%%%
+{acc}Boreal Bulwarks
+{pl}Северные оплоты
+%%%%
+{acc}Boreas
+{m}Борея
+%%%%
+{acc}Boreases
+{pl}Бореев
+%%%%
 {acc}Brimstone Fiend
 {n}серное исчадие
 %%%%
@@ -30001,6 +30472,12 @@ your ynoxinuls
 {acc}a Blorkula the Orcula
 {m}Блоркулу Оркулу
 %%%%
+{acc}a Boreal Bulwark
+{m}Северный оплот
+%%%%
+{acc}a Boreas
+{m}Борея
+%%%%
 {acc}a Brimstone Fiend
 {n}серное исчадие
 %%%%
@@ -30286,6 +30763,9 @@ your ynoxinuls
 {acc}a bone dragon
 {m}костяного дракона
 %%%%
+{acc}a bone dragon armour
+{m}доспех костяного дракона
+%%%%
 {acc}a book of Air
 {f}книгу воздуха
 %%%%
@@ -30510,6 +30990,9 @@ your ynoxinuls
 %%%%
 {acc}a chain mail
 {f}кольчугу
+%%%%
+{acc}a chaos battleshape
+{m}боевой многогранник хаоса
 %%%%
 {acc}a cloak
 {m}плащ
@@ -30961,6 +31444,9 @@ your ynoxinuls
 {acc}a mana viper
 {f}мановую гадюку
 %%%%
+{acc}a mannequin
+{m}манекен
+%%%%
 {acc}a martyred shade
 {f}тень мученика
 %%%%
@@ -31123,6 +31609,9 @@ your ynoxinuls
 {acc}a potion of berserk rage
 {n}зелье ярости
 %%%%
+{acc}a potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
 {acc}a potion of blood
 {n}зелье крови
 %%%%
@@ -31137,6 +31626,9 @@ your ynoxinuls
 %%%%
 {acc}a potion of enlightenment
 {n}зелье просветления
+%%%%
+{acc}a potion of expedience
+{n}зелье неудержимого натиска
 %%%%
 {acc}a potion of experience
 {n}зелье опыта
@@ -31369,6 +31861,9 @@ your ynoxinuls
 {acc}a scroll of fog
 {m}свиток тумана
 %%%%
+{acc}a scroll of frog
+{m}свиток лягушки
+%%%%
 {acc}a scroll of identify
 {m}свиток опознания
 %%%%
@@ -31377,6 +31872,9 @@ your ynoxinuls
 %%%%
 {acc}a scroll of noise
 {m}свиток шума
+%%%%
+{acc}a scroll of plinking
+{m}свиток обстрела камешками
 %%%%
 {acc}a scroll of poison
 {m}свиток яда
@@ -31840,6 +32338,12 @@ your ynoxinuls
 {acc}an Blorkula the Orcula
 {m}Блоркулу Оркулу
 %%%%
+{acc}an Boreal Bulwark
+{m}Северный оплот
+%%%%
+{acc}an Boreas
+{m}Борея
+%%%%
 {acc}an Brimstone Fiend
 {n}серное исчадие
 %%%%
@@ -32125,6 +32629,9 @@ your ynoxinuls
 {acc}an bone dragon
 {m}костяного дракона
 %%%%
+{acc}an bone dragon armour
+{m}доспех костяного дракона
+%%%%
 {acc}an book of Air
 {f}книгу воздуха
 %%%%
@@ -32349,6 +32856,9 @@ your ynoxinuls
 %%%%
 {acc}an chain mail
 {f}кольчугу
+%%%%
+{acc}an chaos battleshape
+{m}боевой многогранник хаоса
 %%%%
 {acc}an cloak
 {m}плащ
@@ -32800,6 +33310,9 @@ your ynoxinuls
 {acc}an mana viper
 {f}мановую гадюку
 %%%%
+{acc}an mannequin
+{m}манекен
+%%%%
 {acc}an martyred shade
 {f}тень мученика
 %%%%
@@ -32962,6 +33475,9 @@ your ynoxinuls
 {acc}an potion of berserk rage
 {n}зелье ярости
 %%%%
+{acc}an potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
 {acc}an potion of blood
 {n}зелье крови
 %%%%
@@ -32976,6 +33492,9 @@ your ynoxinuls
 %%%%
 {acc}an potion of enlightenment
 {n}зелье просветления
+%%%%
+{acc}an potion of expedience
+{n}зелье неудержимого натиска
 %%%%
 {acc}an potion of experience
 {n}зелье опыта
@@ -33208,6 +33727,9 @@ your ynoxinuls
 {acc}an scroll of fog
 {m}свиток тумана
 %%%%
+{acc}an scroll of frog
+{m}свиток лягушки
+%%%%
 {acc}an scroll of identify
 {m}свиток опознания
 %%%%
@@ -33216,6 +33738,9 @@ your ynoxinuls
 %%%%
 {acc}an scroll of noise
 {m}свиток шума
+%%%%
+{acc}an scroll of plinking
+{m}свиток обстрела камешками
 %%%%
 {acc}an scroll of poison
 {m}свиток яда
@@ -33718,6 +34243,12 @@ your ynoxinuls
 {acc}bone dragon
 {m}костяного дракона
 %%%%
+{acc}bone dragon armour
+{m}доспех костяного дракона
+%%%%
+{acc}bone dragon armours
+{pl}доспехи костяного дракона
+%%%%
 {acc}bone dragons
 {pl}костяных драконов
 %%%%
@@ -34170,6 +34701,12 @@ your ynoxinuls
 %%%%
 {acc}chain mails
 {pl}кольчуги
+%%%%
+{acc}chaos battleshape
+{m}боевой многогранник хаоса
+%%%%
+{acc}chaos battleshapes
+{pl}боевые многогранники хаоса
 %%%%
 {acc}cloak
 {m}плащ
@@ -35056,6 +35593,12 @@ your ynoxinuls
 {acc}mana vipers
 {pl}мановых гадюк
 %%%%
+{acc}mannequin
+{m}манекен
+%%%%
+{acc}mannequins
+{pl}манекены
+%%%%
 {acc}martyred shade
 {f}тень мученика
 %%%%
@@ -35359,6 +35902,9 @@ your ynoxinuls
 {acc}potion of berserk rage
 {n}зелье ярости
 %%%%
+{acc}potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
 {acc}potion of blood
 {n}зелье крови
 %%%%
@@ -35373,6 +35919,9 @@ your ynoxinuls
 %%%%
 {acc}potion of enlightenment
 {n}зелье просветления
+%%%%
+{acc}potion of expedience
+{n}зелье неудержимого натиска
 %%%%
 {acc}potion of experience
 {n}зелье опыта
@@ -35419,6 +35968,9 @@ your ynoxinuls
 {acc}potions of berserk rage
 {pl}зелья ярости
 %%%%
+{acc}potions of berserk sage
+{pl}зелья мудреца-берсерка
+%%%%
 {acc}potions of blood
 {pl}зелья крови
 %%%%
@@ -35433,6 +35985,9 @@ your ynoxinuls
 %%%%
 {acc}potions of enlightenment
 {pl}зелья просветления
+%%%%
+{acc}potions of expedience
+{pl}зелья неудержимого натиска
 %%%%
 {acc}potions of experience
 {pl}зелья опыта
@@ -35827,6 +36382,9 @@ your ynoxinuls
 {acc}scroll of fog
 {m}свиток тумана
 %%%%
+{acc}scroll of frog
+{m}свиток лягушки
+%%%%
 {acc}scroll of identify
 {m}свиток опознания
 %%%%
@@ -35835,6 +36393,9 @@ your ynoxinuls
 %%%%
 {acc}scroll of noise
 {m}свиток шума
+%%%%
+{acc}scroll of plinking
+{m}свиток обстрела камешками
 %%%%
 {acc}scroll of poison
 {m}свиток яда
@@ -35887,6 +36448,9 @@ your ynoxinuls
 {acc}scrolls of fog
 {pl}свитки тумана
 %%%%
+{acc}scrolls of frog
+{pl}свитки лягушки
+%%%%
 {acc}scrolls of identify
 {pl}свитки опознания
 %%%%
@@ -35895,6 +36459,9 @@ your ynoxinuls
 %%%%
 {acc}scrolls of noise
 {pl}свитки шума
+%%%%
+{acc}scrolls of plinking
+{pl}свитки обстрела камешками
 %%%%
 {acc}scrolls of poison
 {pl}свитки яда
@@ -36267,6 +36834,18 @@ your ynoxinuls
 %%%%
 {acc}the Blorkula the Orculas
 {pl}Блоркул Оркул
+%%%%
+{acc}the Boreal Bulwark
+{m}Северный оплот
+%%%%
+{acc}the Boreal Bulwarks
+{pl}Северные оплоты
+%%%%
+{acc}the Boreas
+{m}Борея
+%%%%
+{acc}the Boreases
+{pl}Бореев
 %%%%
 {acc}the Brimstone Fiend
 {n}серное исчадие
@@ -36829,6 +37408,12 @@ your ynoxinuls
 {acc}the bone dragon
 {m}костяного дракона
 %%%%
+{acc}the bone dragon armour
+{m}доспех костяного дракона
+%%%%
+{acc}the bone dragon armours
+{pl}доспехи костяного дракона
+%%%%
 {acc}the bone dragons
 {pl}костяных драконов
 %%%%
@@ -37281,6 +37866,12 @@ your ynoxinuls
 %%%%
 {acc}the chain mails
 {pl}кольчуги
+%%%%
+{acc}the chaos battleshape
+{m}боевой многогранник хаоса
+%%%%
+{acc}the chaos battleshapes
+{pl}боевые многогранники хаоса
 %%%%
 {acc}the cloak
 {m}плащ
@@ -38167,6 +38758,12 @@ your ynoxinuls
 {acc}the mana vipers
 {pl}мановых гадюк
 %%%%
+{acc}the mannequin
+{m}манекен
+%%%%
+{acc}the mannequins
+{pl}манекены
+%%%%
 {acc}the martyred shade
 {f}тень мученика
 %%%%
@@ -38470,6 +39067,9 @@ your ynoxinuls
 {acc}the potion of berserk rage
 {n}зелье ярости
 %%%%
+{acc}the potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
 {acc}the potion of blood
 {n}зелье крови
 %%%%
@@ -38484,6 +39084,9 @@ your ynoxinuls
 %%%%
 {acc}the potion of enlightenment
 {n}зелье просветления
+%%%%
+{acc}the potion of expedience
+{n}зелье неудержимого натиска
 %%%%
 {acc}the potion of experience
 {n}зелье опыта
@@ -38530,6 +39133,9 @@ your ynoxinuls
 {acc}the potions of berserk rage
 {pl}зелья ярости
 %%%%
+{acc}the potions of berserk sage
+{pl}зелья мудреца-берсерка
+%%%%
 {acc}the potions of blood
 {pl}зелья крови
 %%%%
@@ -38544,6 +39150,9 @@ your ynoxinuls
 %%%%
 {acc}the potions of enlightenment
 {pl}зелья просветления
+%%%%
+{acc}the potions of expedience
+{pl}зелья неудержимого натиска
 %%%%
 {acc}the potions of experience
 {pl}зелья опыта
@@ -38938,6 +39547,9 @@ your ynoxinuls
 {acc}the scroll of fog
 {m}свиток тумана
 %%%%
+{acc}the scroll of frog
+{m}свиток лягушки
+%%%%
 {acc}the scroll of identify
 {m}свиток опознания
 %%%%
@@ -38946,6 +39558,9 @@ your ynoxinuls
 %%%%
 {acc}the scroll of noise
 {m}свиток шума
+%%%%
+{acc}the scroll of plinking
+{m}свиток обстрела камешками
 %%%%
 {acc}the scroll of poison
 {m}свиток яда
@@ -38998,6 +39613,9 @@ your ynoxinuls
 {acc}the scrolls of fog
 {pl}свитки тумана
 %%%%
+{acc}the scrolls of frog
+{pl}свитки лягушки
+%%%%
 {acc}the scrolls of identify
 {pl}свитки опознания
 %%%%
@@ -39006,6 +39624,9 @@ your ynoxinuls
 %%%%
 {acc}the scrolls of noise
 {pl}свитки шума
+%%%%
+{acc}the scrolls of plinking
+{pl}свитки обстрела камешками
 %%%%
 {acc}the scrolls of poison
 {pl}свитки яда
@@ -40051,6 +40672,18 @@ your ynoxinuls
 {acc}your Blorkula the Orculas
 {pl}Блоркул Оркул
 %%%%
+{acc}your Boreal Bulwark
+{m}Северный оплот
+%%%%
+{acc}your Boreal Bulwarks
+{pl}Северные оплоты
+%%%%
+{acc}your Boreas
+{m}Борея
+%%%%
+{acc}your Boreases
+{pl}Бореев
+%%%%
 {acc}your Brimstone Fiend
 {n}серное исчадие
 %%%%
@@ -40612,6 +41245,12 @@ your ynoxinuls
 {acc}your bone dragon
 {m}костяного дракона
 %%%%
+{acc}your bone dragon armour
+{m}доспех костяного дракона
+%%%%
+{acc}your bone dragon armours
+{pl}доспехи костяного дракона
+%%%%
 {acc}your bone dragons
 {pl}костяных драконов
 %%%%
@@ -41064,6 +41703,12 @@ your ynoxinuls
 %%%%
 {acc}your chain mails
 {pl}кольчуги
+%%%%
+{acc}your chaos battleshape
+{m}боевой многогранник хаоса
+%%%%
+{acc}your chaos battleshapes
+{pl}боевые многогранники хаоса
 %%%%
 {acc}your cloak
 {m}плащ
@@ -41950,6 +42595,12 @@ your ynoxinuls
 {acc}your mana vipers
 {pl}мановых гадюк
 %%%%
+{acc}your mannequin
+{m}манекен
+%%%%
+{acc}your mannequins
+{pl}манекены
+%%%%
 {acc}your martyred shade
 {f}тень мученика
 %%%%
@@ -42253,6 +42904,9 @@ your ynoxinuls
 {acc}your potion of berserk rage
 {n}зелье ярости
 %%%%
+{acc}your potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
 {acc}your potion of blood
 {n}зелье крови
 %%%%
@@ -42267,6 +42921,9 @@ your ynoxinuls
 %%%%
 {acc}your potion of enlightenment
 {n}зелье просветления
+%%%%
+{acc}your potion of expedience
+{n}зелье неудержимого натиска
 %%%%
 {acc}your potion of experience
 {n}зелье опыта
@@ -42313,6 +42970,9 @@ your ynoxinuls
 {acc}your potions of berserk rage
 {pl}зелья ярости
 %%%%
+{acc}your potions of berserk sage
+{pl}зелья мудреца-берсерка
+%%%%
 {acc}your potions of blood
 {pl}зелья крови
 %%%%
@@ -42327,6 +42987,9 @@ your ynoxinuls
 %%%%
 {acc}your potions of enlightenment
 {pl}зелья просветления
+%%%%
+{acc}your potions of expedience
+{pl}зелья неудержимого натиска
 %%%%
 {acc}your potions of experience
 {pl}зелья опыта
@@ -42721,6 +43384,9 @@ your ynoxinuls
 {acc}your scroll of fog
 {m}свиток тумана
 %%%%
+{acc}your scroll of frog
+{m}свиток лягушки
+%%%%
 {acc}your scroll of identify
 {m}свиток опознания
 %%%%
@@ -42729,6 +43395,9 @@ your ynoxinuls
 %%%%
 {acc}your scroll of noise
 {m}свиток шума
+%%%%
+{acc}your scroll of plinking
+{m}свиток обстрела камешками
 %%%%
 {acc}your scroll of poison
 {m}свиток яда
@@ -42781,6 +43450,9 @@ your ynoxinuls
 {acc}your scrolls of fog
 {pl}свитки тумана
 %%%%
+{acc}your scrolls of frog
+{pl}свитки лягушки
+%%%%
 {acc}your scrolls of identify
 {pl}свитки опознания
 %%%%
@@ -42789,6 +43461,9 @@ your ynoxinuls
 %%%%
 {acc}your scrolls of noise
 {pl}свитки шума
+%%%%
+{acc}your scrolls of plinking
+{pl}свитки обстрела камешками
 %%%%
 {acc}your scrolls of poison
 {pl}свитки яда
@@ -43480,6 +44155,12 @@ your ynoxinuls
 {dat_few}@num@ Blorkula the Orculas
 @num@ Блоркулам Оркулам
 %%%%
+{dat_few}@num@ Boreal Bulwarks
+@num@ Северным оплотам
+%%%%
+{dat_few}@num@ Boreases
+@num@ Бореям
+%%%%
 {dat_few}@num@ Brimstone Fiends
 @num@ серным исчадиям
 %%%%
@@ -43762,6 +44443,9 @@ your ynoxinuls
 {dat_few}@num@ blizzard demons
 @num@ демонам метели
 %%%%
+{dat_few}@num@ bone dragon armours
+@num@ доспехам костяного дракона
+%%%%
 {dat_few}@num@ bone dragons
 @num@ костяным драконам
 %%%%
@@ -43989,6 +44673,9 @@ your ynoxinuls
 %%%%
 {dat_few}@num@ chain mails
 @num@ кольчугам
+%%%%
+{dat_few}@num@ chaos battleshapes
+@num@ боевым многогранникам хаоса
 %%%%
 {dat_few}@num@ cloaks
 @num@ плащам
@@ -44440,6 +45127,9 @@ your ynoxinuls
 {dat_few}@num@ mana vipers
 @num@ мановым гадюкам
 %%%%
+{dat_few}@num@ mannequins
+@num@ манекенам
+%%%%
 {dat_few}@num@ martyred shades
 @num@ теням мучеников
 %%%%
@@ -44602,6 +45292,9 @@ your ynoxinuls
 {dat_few}@num@ potions of berserk rage
 @num@ зельям ярости
 %%%%
+{dat_few}@num@ potions of berserk sage
+@num@ зельям мудреца-берсерка
+%%%%
 {dat_few}@num@ potions of blood
 @num@ зельям крови
 %%%%
@@ -44616,6 +45309,9 @@ your ynoxinuls
 %%%%
 {dat_few}@num@ potions of enlightenment
 @num@ зельям просветления
+%%%%
+{dat_few}@num@ potions of expedience
+@num@ зельям неудержимого натиска
 %%%%
 {dat_few}@num@ potions of experience
 @num@ зельям опыта
@@ -44848,6 +45544,9 @@ your ynoxinuls
 {dat_few}@num@ scrolls of fog
 @num@ свиткам тумана
 %%%%
+{dat_few}@num@ scrolls of frog
+@num@ свиткам лягушки
+%%%%
 {dat_few}@num@ scrolls of identify
 @num@ свиткам опознания
 %%%%
@@ -44856,6 +45555,9 @@ your ynoxinuls
 %%%%
 {dat_few}@num@ scrolls of noise
 @num@ свиткам шума
+%%%%
+{dat_few}@num@ scrolls of plinking
+@num@ свиткам обстрела камешками
 %%%%
 {dat_few}@num@ scrolls of poison
 @num@ свиткам яда
@@ -45232,6 +45934,12 @@ your ynoxinuls
 {dat_many}@num@ Blorkula the Orculas
 @num@ Блоркулам Оркулам
 %%%%
+{dat_many}@num@ Boreal Bulwarks
+@num@ Северным оплотам
+%%%%
+{dat_many}@num@ Boreases
+@num@ Бореям
+%%%%
 {dat_many}@num@ Brimstone Fiends
 @num@ серным исчадиям
 %%%%
@@ -45514,6 +46222,9 @@ your ynoxinuls
 {dat_many}@num@ blizzard demons
 @num@ демонам метели
 %%%%
+{dat_many}@num@ bone dragon armours
+@num@ доспехам костяного дракона
+%%%%
 {dat_many}@num@ bone dragons
 @num@ костяным драконам
 %%%%
@@ -45741,6 +46452,9 @@ your ynoxinuls
 %%%%
 {dat_many}@num@ chain mails
 @num@ кольчугам
+%%%%
+{dat_many}@num@ chaos battleshapes
+@num@ боевым многогранникам хаоса
 %%%%
 {dat_many}@num@ cloaks
 @num@ плащам
@@ -46192,6 +46906,9 @@ your ynoxinuls
 {dat_many}@num@ mana vipers
 @num@ мановым гадюкам
 %%%%
+{dat_many}@num@ mannequins
+@num@ манекенам
+%%%%
 {dat_many}@num@ martyred shades
 @num@ теням мучеников
 %%%%
@@ -46354,6 +47071,9 @@ your ynoxinuls
 {dat_many}@num@ potions of berserk rage
 @num@ зельям ярости
 %%%%
+{dat_many}@num@ potions of berserk sage
+@num@ зельям мудреца-берсерка
+%%%%
 {dat_many}@num@ potions of blood
 @num@ зельям крови
 %%%%
@@ -46368,6 +47088,9 @@ your ynoxinuls
 %%%%
 {dat_many}@num@ potions of enlightenment
 @num@ зельям просветления
+%%%%
+{dat_many}@num@ potions of expedience
+@num@ зельям неудержимого натиска
 %%%%
 {dat_many}@num@ potions of experience
 @num@ зельям опыта
@@ -46600,6 +47323,9 @@ your ynoxinuls
 {dat_many}@num@ scrolls of fog
 @num@ свиткам тумана
 %%%%
+{dat_many}@num@ scrolls of frog
+@num@ свиткам лягушки
+%%%%
 {dat_many}@num@ scrolls of identify
 @num@ свиткам опознания
 %%%%
@@ -46608,6 +47334,9 @@ your ynoxinuls
 %%%%
 {dat_many}@num@ scrolls of noise
 @num@ свиткам шума
+%%%%
+{dat_many}@num@ scrolls of plinking
+@num@ свиткам обстрела камешками
 %%%%
 {dat_many}@num@ scrolls of poison
 @num@ свиткам яда
@@ -46984,6 +47713,12 @@ your ynoxinuls
 {dat_one}@num@ Blorkula the Orculas
 @num@ Блоркуле Оркуле
 %%%%
+{dat_one}@num@ Boreal Bulwarks
+@num@ Северному оплоту
+%%%%
+{dat_one}@num@ Boreases
+@num@ Борею
+%%%%
 {dat_one}@num@ Brimstone Fiends
 @num@ серному исчадию
 %%%%
@@ -47266,6 +48001,9 @@ your ynoxinuls
 {dat_one}@num@ blizzard demons
 @num@ демону метели
 %%%%
+{dat_one}@num@ bone dragon armours
+@num@ доспеху костяного дракона
+%%%%
 {dat_one}@num@ bone dragons
 @num@ костяному дракону
 %%%%
@@ -47493,6 +48231,9 @@ your ynoxinuls
 %%%%
 {dat_one}@num@ chain mails
 @num@ кольчуге
+%%%%
+{dat_one}@num@ chaos battleshapes
+@num@ боевому многограннику хаоса
 %%%%
 {dat_one}@num@ cloaks
 @num@ плащу
@@ -47944,6 +48685,9 @@ your ynoxinuls
 {dat_one}@num@ mana vipers
 @num@ мановой гадюке
 %%%%
+{dat_one}@num@ mannequins
+@num@ манекену
+%%%%
 {dat_one}@num@ martyred shades
 @num@ тени мученика
 %%%%
@@ -48106,6 +48850,9 @@ your ynoxinuls
 {dat_one}@num@ potions of berserk rage
 @num@ зелью ярости
 %%%%
+{dat_one}@num@ potions of berserk sage
+@num@ зелью мудреца-берсерка
+%%%%
 {dat_one}@num@ potions of blood
 @num@ зелью крови
 %%%%
@@ -48120,6 +48867,9 @@ your ynoxinuls
 %%%%
 {dat_one}@num@ potions of enlightenment
 @num@ зелью просветления
+%%%%
+{dat_one}@num@ potions of expedience
+@num@ зелью неудержимого натиска
 %%%%
 {dat_one}@num@ potions of experience
 @num@ зелью опыта
@@ -48352,6 +49102,9 @@ your ynoxinuls
 {dat_one}@num@ scrolls of fog
 @num@ свитку тумана
 %%%%
+{dat_one}@num@ scrolls of frog
+@num@ свитку лягушки
+%%%%
 {dat_one}@num@ scrolls of identify
 @num@ свитку опознания
 %%%%
@@ -48360,6 +49113,9 @@ your ynoxinuls
 %%%%
 {dat_one}@num@ scrolls of noise
 @num@ свитку шума
+%%%%
+{dat_one}@num@ scrolls of plinking
+@num@ свитку обстрела камешками
 %%%%
 {dat_one}@num@ scrolls of poison
 @num@ свитку яда
@@ -48754,6 +49510,18 @@ your ynoxinuls
 {dat}Blorkula the Orculas
 {pl}Блоркулам Оркулам
 %%%%
+{dat}Boreal Bulwark
+{m}Северному оплоту
+%%%%
+{dat}Boreal Bulwarks
+{pl}Северным оплотам
+%%%%
+{dat}Boreas
+{m}Борею
+%%%%
+{dat}Boreases
+{pl}Бореям
+%%%%
 {dat}Brimstone Fiend
 {n}серному исчадию
 %%%%
@@ -49102,6 +49870,12 @@ your ynoxinuls
 {dat}a Blorkula the Orcula
 {m}Блоркуле Оркуле
 %%%%
+{dat}a Boreal Bulwark
+{m}Северному оплоту
+%%%%
+{dat}a Boreas
+{m}Борею
+%%%%
 {dat}a Brimstone Fiend
 {n}серному исчадию
 %%%%
@@ -49387,6 +50161,9 @@ your ynoxinuls
 {dat}a bone dragon
 {m}костяному дракону
 %%%%
+{dat}a bone dragon armour
+{m}доспеху костяного дракона
+%%%%
 {dat}a book of Air
 {f}книге воздуха
 %%%%
@@ -49611,6 +50388,9 @@ your ynoxinuls
 %%%%
 {dat}a chain mail
 {f}кольчуге
+%%%%
+{dat}a chaos battleshape
+{m}боевому многограннику хаоса
 %%%%
 {dat}a cloak
 {m}плащу
@@ -50062,6 +50842,9 @@ your ynoxinuls
 {dat}a mana viper
 {f}мановой гадюке
 %%%%
+{dat}a mannequin
+{m}манекену
+%%%%
 {dat}a martyred shade
 {f}тени мученика
 %%%%
@@ -50224,6 +51007,9 @@ your ynoxinuls
 {dat}a potion of berserk rage
 {n}зелью ярости
 %%%%
+{dat}a potion of berserk sage
+{n}зелью мудреца-берсерка
+%%%%
 {dat}a potion of blood
 {n}зелью крови
 %%%%
@@ -50238,6 +51024,9 @@ your ynoxinuls
 %%%%
 {dat}a potion of enlightenment
 {n}зелью просветления
+%%%%
+{dat}a potion of expedience
+{n}зелью неудержимого натиска
 %%%%
 {dat}a potion of experience
 {n}зелью опыта
@@ -50470,6 +51259,9 @@ your ynoxinuls
 {dat}a scroll of fog
 {m}свитку тумана
 %%%%
+{dat}a scroll of frog
+{m}свитку лягушки
+%%%%
 {dat}a scroll of identify
 {m}свитку опознания
 %%%%
@@ -50478,6 +51270,9 @@ your ynoxinuls
 %%%%
 {dat}a scroll of noise
 {m}свитку шума
+%%%%
+{dat}a scroll of plinking
+{m}свитку обстрела камешками
 %%%%
 {dat}a scroll of poison
 {m}свитку яда
@@ -50941,6 +51736,12 @@ your ynoxinuls
 {dat}an Blorkula the Orcula
 {m}Блоркуле Оркуле
 %%%%
+{dat}an Boreal Bulwark
+{m}Северному оплоту
+%%%%
+{dat}an Boreas
+{m}Борею
+%%%%
 {dat}an Brimstone Fiend
 {n}серному исчадию
 %%%%
@@ -51226,6 +52027,9 @@ your ynoxinuls
 {dat}an bone dragon
 {m}костяному дракону
 %%%%
+{dat}an bone dragon armour
+{m}доспеху костяного дракона
+%%%%
 {dat}an book of Air
 {f}книге воздуха
 %%%%
@@ -51450,6 +52254,9 @@ your ynoxinuls
 %%%%
 {dat}an chain mail
 {f}кольчуге
+%%%%
+{dat}an chaos battleshape
+{m}боевому многограннику хаоса
 %%%%
 {dat}an cloak
 {m}плащу
@@ -51901,6 +52708,9 @@ your ynoxinuls
 {dat}an mana viper
 {f}мановой гадюке
 %%%%
+{dat}an mannequin
+{m}манекену
+%%%%
 {dat}an martyred shade
 {f}тени мученика
 %%%%
@@ -52063,6 +52873,9 @@ your ynoxinuls
 {dat}an potion of berserk rage
 {n}зелью ярости
 %%%%
+{dat}an potion of berserk sage
+{n}зелью мудреца-берсерка
+%%%%
 {dat}an potion of blood
 {n}зелью крови
 %%%%
@@ -52077,6 +52890,9 @@ your ynoxinuls
 %%%%
 {dat}an potion of enlightenment
 {n}зелью просветления
+%%%%
+{dat}an potion of expedience
+{n}зелью неудержимого натиска
 %%%%
 {dat}an potion of experience
 {n}зелью опыта
@@ -52309,6 +53125,9 @@ your ynoxinuls
 {dat}an scroll of fog
 {m}свитку тумана
 %%%%
+{dat}an scroll of frog
+{m}свитку лягушки
+%%%%
 {dat}an scroll of identify
 {m}свитку опознания
 %%%%
@@ -52317,6 +53136,9 @@ your ynoxinuls
 %%%%
 {dat}an scroll of noise
 {m}свитку шума
+%%%%
+{dat}an scroll of plinking
+{m}свитку обстрела камешками
 %%%%
 {dat}an scroll of poison
 {m}свитку яда
@@ -52819,6 +53641,12 @@ your ynoxinuls
 {dat}bone dragon
 {m}костяному дракону
 %%%%
+{dat}bone dragon armour
+{m}доспеху костяного дракона
+%%%%
+{dat}bone dragon armours
+{pl}доспехам костяного дракона
+%%%%
 {dat}bone dragons
 {pl}костяным драконам
 %%%%
@@ -53271,6 +54099,12 @@ your ynoxinuls
 %%%%
 {dat}chain mails
 {pl}кольчугам
+%%%%
+{dat}chaos battleshape
+{m}боевому многограннику хаоса
+%%%%
+{dat}chaos battleshapes
+{pl}боевым многогранникам хаоса
 %%%%
 {dat}cloak
 {m}плащу
@@ -54157,6 +54991,12 @@ your ynoxinuls
 {dat}mana vipers
 {pl}мановым гадюкам
 %%%%
+{dat}mannequin
+{m}манекену
+%%%%
+{dat}mannequins
+{pl}манекенам
+%%%%
 {dat}martyred shade
 {f}тени мученика
 %%%%
@@ -54460,6 +55300,9 @@ your ynoxinuls
 {dat}potion of berserk rage
 {n}зелью ярости
 %%%%
+{dat}potion of berserk sage
+{n}зелью мудреца-берсерка
+%%%%
 {dat}potion of blood
 {n}зелью крови
 %%%%
@@ -54474,6 +55317,9 @@ your ynoxinuls
 %%%%
 {dat}potion of enlightenment
 {n}зелью просветления
+%%%%
+{dat}potion of expedience
+{n}зелью неудержимого натиска
 %%%%
 {dat}potion of experience
 {n}зелью опыта
@@ -54520,6 +55366,9 @@ your ynoxinuls
 {dat}potions of berserk rage
 {pl}зельям ярости
 %%%%
+{dat}potions of berserk sage
+{pl}зельям мудреца-берсерка
+%%%%
 {dat}potions of blood
 {pl}зельям крови
 %%%%
@@ -54534,6 +55383,9 @@ your ynoxinuls
 %%%%
 {dat}potions of enlightenment
 {pl}зельям просветления
+%%%%
+{dat}potions of expedience
+{pl}зельям неудержимого натиска
 %%%%
 {dat}potions of experience
 {pl}зельям опыта
@@ -54928,6 +55780,9 @@ your ynoxinuls
 {dat}scroll of fog
 {m}свитку тумана
 %%%%
+{dat}scroll of frog
+{m}свитку лягушки
+%%%%
 {dat}scroll of identify
 {m}свитку опознания
 %%%%
@@ -54936,6 +55791,9 @@ your ynoxinuls
 %%%%
 {dat}scroll of noise
 {m}свитку шума
+%%%%
+{dat}scroll of plinking
+{m}свитку обстрела камешками
 %%%%
 {dat}scroll of poison
 {m}свитку яда
@@ -54988,6 +55846,9 @@ your ynoxinuls
 {dat}scrolls of fog
 {pl}свиткам тумана
 %%%%
+{dat}scrolls of frog
+{pl}свиткам лягушки
+%%%%
 {dat}scrolls of identify
 {pl}свиткам опознания
 %%%%
@@ -54996,6 +55857,9 @@ your ynoxinuls
 %%%%
 {dat}scrolls of noise
 {pl}свиткам шума
+%%%%
+{dat}scrolls of plinking
+{pl}свиткам обстрела камешками
 %%%%
 {dat}scrolls of poison
 {pl}свиткам яда
@@ -55368,6 +56232,18 @@ your ynoxinuls
 %%%%
 {dat}the Blorkula the Orculas
 {pl}Блоркулам Оркулам
+%%%%
+{dat}the Boreal Bulwark
+{m}Северному оплоту
+%%%%
+{dat}the Boreal Bulwarks
+{pl}Северным оплотам
+%%%%
+{dat}the Boreas
+{m}Борею
+%%%%
+{dat}the Boreases
+{pl}Бореям
 %%%%
 {dat}the Brimstone Fiend
 {n}серному исчадию
@@ -55930,6 +56806,12 @@ your ynoxinuls
 {dat}the bone dragon
 {m}костяному дракону
 %%%%
+{dat}the bone dragon armour
+{m}доспеху костяного дракона
+%%%%
+{dat}the bone dragon armours
+{pl}доспехам костяного дракона
+%%%%
 {dat}the bone dragons
 {pl}костяным драконам
 %%%%
@@ -56382,6 +57264,12 @@ your ynoxinuls
 %%%%
 {dat}the chain mails
 {pl}кольчугам
+%%%%
+{dat}the chaos battleshape
+{m}боевому многограннику хаоса
+%%%%
+{dat}the chaos battleshapes
+{pl}боевым многогранникам хаоса
 %%%%
 {dat}the cloak
 {m}плащу
@@ -57268,6 +58156,12 @@ your ynoxinuls
 {dat}the mana vipers
 {pl}мановым гадюкам
 %%%%
+{dat}the mannequin
+{m}манекену
+%%%%
+{dat}the mannequins
+{pl}манекенам
+%%%%
 {dat}the martyred shade
 {f}тени мученика
 %%%%
@@ -57571,6 +58465,9 @@ your ynoxinuls
 {dat}the potion of berserk rage
 {n}зелью ярости
 %%%%
+{dat}the potion of berserk sage
+{n}зелью мудреца-берсерка
+%%%%
 {dat}the potion of blood
 {n}зелью крови
 %%%%
@@ -57585,6 +58482,9 @@ your ynoxinuls
 %%%%
 {dat}the potion of enlightenment
 {n}зелью просветления
+%%%%
+{dat}the potion of expedience
+{n}зелью неудержимого натиска
 %%%%
 {dat}the potion of experience
 {n}зелью опыта
@@ -57631,6 +58531,9 @@ your ynoxinuls
 {dat}the potions of berserk rage
 {pl}зельям ярости
 %%%%
+{dat}the potions of berserk sage
+{pl}зельям мудреца-берсерка
+%%%%
 {dat}the potions of blood
 {pl}зельям крови
 %%%%
@@ -57645,6 +58548,9 @@ your ynoxinuls
 %%%%
 {dat}the potions of enlightenment
 {pl}зельям просветления
+%%%%
+{dat}the potions of expedience
+{pl}зельям неудержимого натиска
 %%%%
 {dat}the potions of experience
 {pl}зельям опыта
@@ -58039,6 +58945,9 @@ your ynoxinuls
 {dat}the scroll of fog
 {m}свитку тумана
 %%%%
+{dat}the scroll of frog
+{m}свитку лягушки
+%%%%
 {dat}the scroll of identify
 {m}свитку опознания
 %%%%
@@ -58047,6 +58956,9 @@ your ynoxinuls
 %%%%
 {dat}the scroll of noise
 {m}свитку шума
+%%%%
+{dat}the scroll of plinking
+{m}свитку обстрела камешками
 %%%%
 {dat}the scroll of poison
 {m}свитку яда
@@ -58099,6 +59011,9 @@ your ynoxinuls
 {dat}the scrolls of fog
 {pl}свиткам тумана
 %%%%
+{dat}the scrolls of frog
+{pl}свиткам лягушки
+%%%%
 {dat}the scrolls of identify
 {pl}свиткам опознания
 %%%%
@@ -58107,6 +59022,9 @@ your ynoxinuls
 %%%%
 {dat}the scrolls of noise
 {pl}свиткам шума
+%%%%
+{dat}the scrolls of plinking
+{pl}свиткам обстрела камешками
 %%%%
 {dat}the scrolls of poison
 {pl}свиткам яда
@@ -59152,6 +60070,18 @@ your ynoxinuls
 {dat}your Blorkula the Orculas
 {pl}Блоркулам Оркулам
 %%%%
+{dat}your Boreal Bulwark
+{m}Северному оплоту
+%%%%
+{dat}your Boreal Bulwarks
+{pl}Северным оплотам
+%%%%
+{dat}your Boreas
+{m}Борею
+%%%%
+{dat}your Boreases
+{pl}Бореям
+%%%%
 {dat}your Brimstone Fiend
 {n}серному исчадию
 %%%%
@@ -59713,6 +60643,12 @@ your ynoxinuls
 {dat}your bone dragon
 {m}костяному дракону
 %%%%
+{dat}your bone dragon armour
+{m}доспеху костяного дракона
+%%%%
+{dat}your bone dragon armours
+{pl}доспехам костяного дракона
+%%%%
 {dat}your bone dragons
 {pl}костяным драконам
 %%%%
@@ -60165,6 +61101,12 @@ your ynoxinuls
 %%%%
 {dat}your chain mails
 {pl}кольчугам
+%%%%
+{dat}your chaos battleshape
+{m}боевому многограннику хаоса
+%%%%
+{dat}your chaos battleshapes
+{pl}боевым многогранникам хаоса
 %%%%
 {dat}your cloak
 {m}плащу
@@ -61051,6 +61993,12 @@ your ynoxinuls
 {dat}your mana vipers
 {pl}мановым гадюкам
 %%%%
+{dat}your mannequin
+{m}манекену
+%%%%
+{dat}your mannequins
+{pl}манекенам
+%%%%
 {dat}your martyred shade
 {f}тени мученика
 %%%%
@@ -61354,6 +62302,9 @@ your ynoxinuls
 {dat}your potion of berserk rage
 {n}зелью ярости
 %%%%
+{dat}your potion of berserk sage
+{n}зелью мудреца-берсерка
+%%%%
 {dat}your potion of blood
 {n}зелью крови
 %%%%
@@ -61368,6 +62319,9 @@ your ynoxinuls
 %%%%
 {dat}your potion of enlightenment
 {n}зелью просветления
+%%%%
+{dat}your potion of expedience
+{n}зелью неудержимого натиска
 %%%%
 {dat}your potion of experience
 {n}зелью опыта
@@ -61414,6 +62368,9 @@ your ynoxinuls
 {dat}your potions of berserk rage
 {pl}зельям ярости
 %%%%
+{dat}your potions of berserk sage
+{pl}зельям мудреца-берсерка
+%%%%
 {dat}your potions of blood
 {pl}зельям крови
 %%%%
@@ -61428,6 +62385,9 @@ your ynoxinuls
 %%%%
 {dat}your potions of enlightenment
 {pl}зельям просветления
+%%%%
+{dat}your potions of expedience
+{pl}зельям неудержимого натиска
 %%%%
 {dat}your potions of experience
 {pl}зельям опыта
@@ -61822,6 +62782,9 @@ your ynoxinuls
 {dat}your scroll of fog
 {m}свитку тумана
 %%%%
+{dat}your scroll of frog
+{m}свитку лягушки
+%%%%
 {dat}your scroll of identify
 {m}свитку опознания
 %%%%
@@ -61830,6 +62793,9 @@ your ynoxinuls
 %%%%
 {dat}your scroll of noise
 {m}свитку шума
+%%%%
+{dat}your scroll of plinking
+{m}свитку обстрела камешками
 %%%%
 {dat}your scroll of poison
 {m}свитку яда
@@ -61882,6 +62848,9 @@ your ynoxinuls
 {dat}your scrolls of fog
 {pl}свиткам тумана
 %%%%
+{dat}your scrolls of frog
+{pl}свиткам лягушки
+%%%%
 {dat}your scrolls of identify
 {pl}свиткам опознания
 %%%%
@@ -61890,6 +62859,9 @@ your ynoxinuls
 %%%%
 {dat}your scrolls of noise
 {pl}свиткам шума
+%%%%
+{dat}your scrolls of plinking
+{pl}свиткам обстрела камешками
 %%%%
 {dat}your scrolls of poison
 {pl}свиткам яда
@@ -62581,6 +63553,12 @@ your ynoxinuls
 {few}@num@ Blorkula the Orculas
 @num@ Блоркулы Оркулы
 %%%%
+{few}@num@ Boreal Bulwarks
+@num@ Северных оплота
+%%%%
+{few}@num@ Boreases
+@num@ Борея
+%%%%
 {few}@num@ Brimstone Fiends
 @num@ серных исчадия
 %%%%
@@ -62863,6 +63841,9 @@ your ynoxinuls
 {few}@num@ blizzard demons
 @num@ демона метели
 %%%%
+{few}@num@ bone dragon armours
+@num@ доспеха костяного дракона
+%%%%
 {few}@num@ bone dragons
 @num@ костяных дракона
 %%%%
@@ -63090,6 +64071,9 @@ your ynoxinuls
 %%%%
 {few}@num@ chain mails
 @num@ кольчуги
+%%%%
+{few}@num@ chaos battleshapes
+@num@ боевых многогранника хаоса
 %%%%
 {few}@num@ cloaks
 @num@ плаща
@@ -63541,6 +64525,9 @@ your ynoxinuls
 {few}@num@ mana vipers
 @num@ мановые гадюки
 %%%%
+{few}@num@ mannequins
+@num@ манекена
+%%%%
 {few}@num@ martyred shades
 @num@ тени мучеников
 %%%%
@@ -63703,6 +64690,9 @@ your ynoxinuls
 {few}@num@ potions of berserk rage
 @num@ зелья ярости
 %%%%
+{few}@num@ potions of berserk sage
+@num@ зелья мудреца-берсерка
+%%%%
 {few}@num@ potions of blood
 @num@ зелья крови
 %%%%
@@ -63717,6 +64707,9 @@ your ynoxinuls
 %%%%
 {few}@num@ potions of enlightenment
 @num@ зелья просветления
+%%%%
+{few}@num@ potions of expedience
+@num@ зелья неудержимого натиска
 %%%%
 {few}@num@ potions of experience
 @num@ зелья опыта
@@ -63949,6 +64942,9 @@ your ynoxinuls
 {few}@num@ scrolls of fog
 @num@ свитка тумана
 %%%%
+{few}@num@ scrolls of frog
+@num@ свитка лягушки
+%%%%
 {few}@num@ scrolls of identify
 @num@ свитка опознания
 %%%%
@@ -63957,6 +64953,9 @@ your ynoxinuls
 %%%%
 {few}@num@ scrolls of noise
 @num@ свитка шума
+%%%%
+{few}@num@ scrolls of plinking
+@num@ свитка обстрела камешками
 %%%%
 {few}@num@ scrolls of poison
 @num@ свитка яда
@@ -64333,6 +65332,12 @@ your ynoxinuls
 {gen_few}@num@ Blorkula the Orculas
 @num@ Блоркул Оркул
 %%%%
+{gen_few}@num@ Boreal Bulwarks
+@num@ Северных оплотов
+%%%%
+{gen_few}@num@ Boreases
+@num@ Бореев
+%%%%
 {gen_few}@num@ Brimstone Fiends
 @num@ серных исчадий
 %%%%
@@ -64615,6 +65620,9 @@ your ynoxinuls
 {gen_few}@num@ blizzard demons
 @num@ демонов метели
 %%%%
+{gen_few}@num@ bone dragon armours
+@num@ доспехов костяного дракона
+%%%%
 {gen_few}@num@ bone dragons
 @num@ костяных драконов
 %%%%
@@ -64842,6 +65850,9 @@ your ynoxinuls
 %%%%
 {gen_few}@num@ chain mails
 @num@ кольчуг
+%%%%
+{gen_few}@num@ chaos battleshapes
+@num@ боевых многогранников хаоса
 %%%%
 {gen_few}@num@ cloaks
 @num@ плащей
@@ -65293,6 +66304,9 @@ your ynoxinuls
 {gen_few}@num@ mana vipers
 @num@ мановых гадюк
 %%%%
+{gen_few}@num@ mannequins
+@num@ манекенов
+%%%%
 {gen_few}@num@ martyred shades
 @num@ теней мучеников
 %%%%
@@ -65455,6 +66469,9 @@ your ynoxinuls
 {gen_few}@num@ potions of berserk rage
 @num@ зелий ярости
 %%%%
+{gen_few}@num@ potions of berserk sage
+@num@ зелий мудреца-берсерка
+%%%%
 {gen_few}@num@ potions of blood
 @num@ зелий крови
 %%%%
@@ -65469,6 +66486,9 @@ your ynoxinuls
 %%%%
 {gen_few}@num@ potions of enlightenment
 @num@ зелий просветления
+%%%%
+{gen_few}@num@ potions of expedience
+@num@ зелий неудержимого натиска
 %%%%
 {gen_few}@num@ potions of experience
 @num@ зелий опыта
@@ -65701,6 +66721,9 @@ your ynoxinuls
 {gen_few}@num@ scrolls of fog
 @num@ свитков тумана
 %%%%
+{gen_few}@num@ scrolls of frog
+@num@ свитков лягушки
+%%%%
 {gen_few}@num@ scrolls of identify
 @num@ свитков опознания
 %%%%
@@ -65709,6 +66732,9 @@ your ynoxinuls
 %%%%
 {gen_few}@num@ scrolls of noise
 @num@ свитков шума
+%%%%
+{gen_few}@num@ scrolls of plinking
+@num@ свитков обстрела камешками
 %%%%
 {gen_few}@num@ scrolls of poison
 @num@ свитков яда
@@ -66085,6 +67111,12 @@ your ynoxinuls
 {gen_many}@num@ Blorkula the Orculas
 @num@ Блоркул Оркул
 %%%%
+{gen_many}@num@ Boreal Bulwarks
+@num@ Северных оплотов
+%%%%
+{gen_many}@num@ Boreases
+@num@ Бореев
+%%%%
 {gen_many}@num@ Brimstone Fiends
 @num@ серных исчадий
 %%%%
@@ -66367,6 +67399,9 @@ your ynoxinuls
 {gen_many}@num@ blizzard demons
 @num@ демонов метели
 %%%%
+{gen_many}@num@ bone dragon armours
+@num@ доспехов костяного дракона
+%%%%
 {gen_many}@num@ bone dragons
 @num@ костяных драконов
 %%%%
@@ -66594,6 +67629,9 @@ your ynoxinuls
 %%%%
 {gen_many}@num@ chain mails
 @num@ кольчуг
+%%%%
+{gen_many}@num@ chaos battleshapes
+@num@ боевых многогранников хаоса
 %%%%
 {gen_many}@num@ cloaks
 @num@ плащей
@@ -67045,6 +68083,9 @@ your ynoxinuls
 {gen_many}@num@ mana vipers
 @num@ мановых гадюк
 %%%%
+{gen_many}@num@ mannequins
+@num@ манекенов
+%%%%
 {gen_many}@num@ martyred shades
 @num@ теней мучеников
 %%%%
@@ -67207,6 +68248,9 @@ your ynoxinuls
 {gen_many}@num@ potions of berserk rage
 @num@ зелий ярости
 %%%%
+{gen_many}@num@ potions of berserk sage
+@num@ зелий мудреца-берсерка
+%%%%
 {gen_many}@num@ potions of blood
 @num@ зелий крови
 %%%%
@@ -67221,6 +68265,9 @@ your ynoxinuls
 %%%%
 {gen_many}@num@ potions of enlightenment
 @num@ зелий просветления
+%%%%
+{gen_many}@num@ potions of expedience
+@num@ зелий неудержимого натиска
 %%%%
 {gen_many}@num@ potions of experience
 @num@ зелий опыта
@@ -67453,6 +68500,9 @@ your ynoxinuls
 {gen_many}@num@ scrolls of fog
 @num@ свитков тумана
 %%%%
+{gen_many}@num@ scrolls of frog
+@num@ свитков лягушки
+%%%%
 {gen_many}@num@ scrolls of identify
 @num@ свитков опознания
 %%%%
@@ -67461,6 +68511,9 @@ your ynoxinuls
 %%%%
 {gen_many}@num@ scrolls of noise
 @num@ свитков шума
+%%%%
+{gen_many}@num@ scrolls of plinking
+@num@ свитков обстрела камешками
 %%%%
 {gen_many}@num@ scrolls of poison
 @num@ свитков яда
@@ -67837,6 +68890,12 @@ your ynoxinuls
 {gen_one}@num@ Blorkula the Orculas
 @num@ Блоркулы Оркулы
 %%%%
+{gen_one}@num@ Boreal Bulwarks
+@num@ Северного оплота
+%%%%
+{gen_one}@num@ Boreases
+@num@ Борея
+%%%%
 {gen_one}@num@ Brimstone Fiends
 @num@ серного исчадия
 %%%%
@@ -68119,6 +69178,9 @@ your ynoxinuls
 {gen_one}@num@ blizzard demons
 @num@ демона метели
 %%%%
+{gen_one}@num@ bone dragon armours
+@num@ доспеха костяного дракона
+%%%%
 {gen_one}@num@ bone dragons
 @num@ костяного дракона
 %%%%
@@ -68346,6 +69408,9 @@ your ynoxinuls
 %%%%
 {gen_one}@num@ chain mails
 @num@ кольчуги
+%%%%
+{gen_one}@num@ chaos battleshapes
+@num@ боевого многогранника хаоса
 %%%%
 {gen_one}@num@ cloaks
 @num@ плаща
@@ -68797,6 +69862,9 @@ your ynoxinuls
 {gen_one}@num@ mana vipers
 @num@ мановой гадюки
 %%%%
+{gen_one}@num@ mannequins
+@num@ манекена
+%%%%
 {gen_one}@num@ martyred shades
 @num@ тени мученика
 %%%%
@@ -68959,6 +70027,9 @@ your ynoxinuls
 {gen_one}@num@ potions of berserk rage
 @num@ зелья ярости
 %%%%
+{gen_one}@num@ potions of berserk sage
+@num@ зелья мудреца-берсерка
+%%%%
 {gen_one}@num@ potions of blood
 @num@ зелья крови
 %%%%
@@ -68973,6 +70044,9 @@ your ynoxinuls
 %%%%
 {gen_one}@num@ potions of enlightenment
 @num@ зелья просветления
+%%%%
+{gen_one}@num@ potions of expedience
+@num@ зелья неудержимого натиска
 %%%%
 {gen_one}@num@ potions of experience
 @num@ зелья опыта
@@ -69205,6 +70279,9 @@ your ynoxinuls
 {gen_one}@num@ scrolls of fog
 @num@ свитка тумана
 %%%%
+{gen_one}@num@ scrolls of frog
+@num@ свитка лягушки
+%%%%
 {gen_one}@num@ scrolls of identify
 @num@ свитка опознания
 %%%%
@@ -69213,6 +70290,9 @@ your ynoxinuls
 %%%%
 {gen_one}@num@ scrolls of noise
 @num@ свитка шума
+%%%%
+{gen_one}@num@ scrolls of plinking
+@num@ свитка обстрела камешками
 %%%%
 {gen_one}@num@ scrolls of poison
 @num@ свитка яда
@@ -69607,6 +70687,18 @@ your ynoxinuls
 {gen}Blorkula the Orculas
 {pl}Блоркул Оркул
 %%%%
+{gen}Boreal Bulwark
+{m}Северного оплота
+%%%%
+{gen}Boreal Bulwarks
+{pl}Северных оплотов
+%%%%
+{gen}Boreas
+{m}Борея
+%%%%
+{gen}Boreases
+{pl}Бореев
+%%%%
 {gen}Brimstone Fiend
 {n}серного исчадия
 %%%%
@@ -69955,6 +71047,12 @@ your ynoxinuls
 {gen}a Blorkula the Orcula
 {m}Блоркулы Оркулы
 %%%%
+{gen}a Boreal Bulwark
+{m}Северного оплота
+%%%%
+{gen}a Boreas
+{m}Борея
+%%%%
 {gen}a Brimstone Fiend
 {n}серного исчадия
 %%%%
@@ -70240,6 +71338,9 @@ your ynoxinuls
 {gen}a bone dragon
 {m}костяного дракона
 %%%%
+{gen}a bone dragon armour
+{m}доспеха костяного дракона
+%%%%
 {gen}a book of Air
 {f}книги воздуха
 %%%%
@@ -70464,6 +71565,9 @@ your ynoxinuls
 %%%%
 {gen}a chain mail
 {f}кольчуги
+%%%%
+{gen}a chaos battleshape
+{m}боевого многогранника хаоса
 %%%%
 {gen}a cloak
 {m}плаща
@@ -70915,6 +72019,9 @@ your ynoxinuls
 {gen}a mana viper
 {f}мановой гадюки
 %%%%
+{gen}a mannequin
+{m}манекена
+%%%%
 {gen}a martyred shade
 {f}тени мученика
 %%%%
@@ -71077,6 +72184,9 @@ your ynoxinuls
 {gen}a potion of berserk rage
 {n}зелья ярости
 %%%%
+{gen}a potion of berserk sage
+{n}зелья мудреца-берсерка
+%%%%
 {gen}a potion of blood
 {n}зелья крови
 %%%%
@@ -71091,6 +72201,9 @@ your ynoxinuls
 %%%%
 {gen}a potion of enlightenment
 {n}зелья просветления
+%%%%
+{gen}a potion of expedience
+{n}зелья неудержимого натиска
 %%%%
 {gen}a potion of experience
 {n}зелья опыта
@@ -71323,6 +72436,9 @@ your ynoxinuls
 {gen}a scroll of fog
 {m}свитка тумана
 %%%%
+{gen}a scroll of frog
+{m}свитка лягушки
+%%%%
 {gen}a scroll of identify
 {m}свитка опознания
 %%%%
@@ -71331,6 +72447,9 @@ your ynoxinuls
 %%%%
 {gen}a scroll of noise
 {m}свитка шума
+%%%%
+{gen}a scroll of plinking
+{m}свитка обстрела камешками
 %%%%
 {gen}a scroll of poison
 {m}свитка яда
@@ -71794,6 +72913,12 @@ your ynoxinuls
 {gen}an Blorkula the Orcula
 {m}Блоркулы Оркулы
 %%%%
+{gen}an Boreal Bulwark
+{m}Северного оплота
+%%%%
+{gen}an Boreas
+{m}Борея
+%%%%
 {gen}an Brimstone Fiend
 {n}серного исчадия
 %%%%
@@ -72079,6 +73204,9 @@ your ynoxinuls
 {gen}an bone dragon
 {m}костяного дракона
 %%%%
+{gen}an bone dragon armour
+{m}доспеха костяного дракона
+%%%%
 {gen}an book of Air
 {f}книги воздуха
 %%%%
@@ -72303,6 +73431,9 @@ your ynoxinuls
 %%%%
 {gen}an chain mail
 {f}кольчуги
+%%%%
+{gen}an chaos battleshape
+{m}боевого многогранника хаоса
 %%%%
 {gen}an cloak
 {m}плаща
@@ -72754,6 +73885,9 @@ your ynoxinuls
 {gen}an mana viper
 {f}мановой гадюки
 %%%%
+{gen}an mannequin
+{m}манекена
+%%%%
 {gen}an martyred shade
 {f}тени мученика
 %%%%
@@ -72916,6 +74050,9 @@ your ynoxinuls
 {gen}an potion of berserk rage
 {n}зелья ярости
 %%%%
+{gen}an potion of berserk sage
+{n}зелья мудреца-берсерка
+%%%%
 {gen}an potion of blood
 {n}зелья крови
 %%%%
@@ -72930,6 +74067,9 @@ your ynoxinuls
 %%%%
 {gen}an potion of enlightenment
 {n}зелья просветления
+%%%%
+{gen}an potion of expedience
+{n}зелья неудержимого натиска
 %%%%
 {gen}an potion of experience
 {n}зелья опыта
@@ -73162,6 +74302,9 @@ your ynoxinuls
 {gen}an scroll of fog
 {m}свитка тумана
 %%%%
+{gen}an scroll of frog
+{m}свитка лягушки
+%%%%
 {gen}an scroll of identify
 {m}свитка опознания
 %%%%
@@ -73170,6 +74313,9 @@ your ynoxinuls
 %%%%
 {gen}an scroll of noise
 {m}свитка шума
+%%%%
+{gen}an scroll of plinking
+{m}свитка обстрела камешками
 %%%%
 {gen}an scroll of poison
 {m}свитка яда
@@ -73672,6 +74818,12 @@ your ynoxinuls
 {gen}bone dragon
 {m}костяного дракона
 %%%%
+{gen}bone dragon armour
+{m}доспеха костяного дракона
+%%%%
+{gen}bone dragon armours
+{pl}доспехов костяного дракона
+%%%%
 {gen}bone dragons
 {pl}костяных драконов
 %%%%
@@ -74124,6 +75276,12 @@ your ynoxinuls
 %%%%
 {gen}chain mails
 {pl}кольчуг
+%%%%
+{gen}chaos battleshape
+{m}боевого многогранника хаоса
+%%%%
+{gen}chaos battleshapes
+{pl}боевых многогранников хаоса
 %%%%
 {gen}cloak
 {m}плаща
@@ -75010,6 +76168,12 @@ your ynoxinuls
 {gen}mana vipers
 {pl}мановых гадюк
 %%%%
+{gen}mannequin
+{m}манекена
+%%%%
+{gen}mannequins
+{pl}манекенов
+%%%%
 {gen}martyred shade
 {f}тени мученика
 %%%%
@@ -75313,6 +76477,9 @@ your ynoxinuls
 {gen}potion of berserk rage
 {n}зелья ярости
 %%%%
+{gen}potion of berserk sage
+{n}зелья мудреца-берсерка
+%%%%
 {gen}potion of blood
 {n}зелья крови
 %%%%
@@ -75327,6 +76494,9 @@ your ynoxinuls
 %%%%
 {gen}potion of enlightenment
 {n}зелья просветления
+%%%%
+{gen}potion of expedience
+{n}зелья неудержимого натиска
 %%%%
 {gen}potion of experience
 {n}зелья опыта
@@ -75373,6 +76543,9 @@ your ynoxinuls
 {gen}potions of berserk rage
 {pl}зелий ярости
 %%%%
+{gen}potions of berserk sage
+{pl}зелий мудреца-берсерка
+%%%%
 {gen}potions of blood
 {pl}зелий крови
 %%%%
@@ -75387,6 +76560,9 @@ your ynoxinuls
 %%%%
 {gen}potions of enlightenment
 {pl}зелий просветления
+%%%%
+{gen}potions of expedience
+{pl}зелий неудержимого натиска
 %%%%
 {gen}potions of experience
 {pl}зелий опыта
@@ -75781,6 +76957,9 @@ your ynoxinuls
 {gen}scroll of fog
 {m}свитка тумана
 %%%%
+{gen}scroll of frog
+{m}свитка лягушки
+%%%%
 {gen}scroll of identify
 {m}свитка опознания
 %%%%
@@ -75789,6 +76968,9 @@ your ynoxinuls
 %%%%
 {gen}scroll of noise
 {m}свитка шума
+%%%%
+{gen}scroll of plinking
+{m}свитка обстрела камешками
 %%%%
 {gen}scroll of poison
 {m}свитка яда
@@ -75841,6 +77023,9 @@ your ynoxinuls
 {gen}scrolls of fog
 {pl}свитков тумана
 %%%%
+{gen}scrolls of frog
+{pl}свитков лягушки
+%%%%
 {gen}scrolls of identify
 {pl}свитков опознания
 %%%%
@@ -75849,6 +77034,9 @@ your ynoxinuls
 %%%%
 {gen}scrolls of noise
 {pl}свитков шума
+%%%%
+{gen}scrolls of plinking
+{pl}свитков обстрела камешками
 %%%%
 {gen}scrolls of poison
 {pl}свитков яда
@@ -76221,6 +77409,18 @@ your ynoxinuls
 %%%%
 {gen}the Blorkula the Orculas
 {pl}Блоркул Оркул
+%%%%
+{gen}the Boreal Bulwark
+{m}Северного оплота
+%%%%
+{gen}the Boreal Bulwarks
+{pl}Северных оплотов
+%%%%
+{gen}the Boreas
+{m}Борея
+%%%%
+{gen}the Boreases
+{pl}Бореев
 %%%%
 {gen}the Brimstone Fiend
 {n}серного исчадия
@@ -76783,6 +77983,12 @@ your ynoxinuls
 {gen}the bone dragon
 {m}костяного дракона
 %%%%
+{gen}the bone dragon armour
+{m}доспеха костяного дракона
+%%%%
+{gen}the bone dragon armours
+{pl}доспехов костяного дракона
+%%%%
 {gen}the bone dragons
 {pl}костяных драконов
 %%%%
@@ -77235,6 +78441,12 @@ your ynoxinuls
 %%%%
 {gen}the chain mails
 {pl}кольчуг
+%%%%
+{gen}the chaos battleshape
+{m}боевого многогранника хаоса
+%%%%
+{gen}the chaos battleshapes
+{pl}боевых многогранников хаоса
 %%%%
 {gen}the cloak
 {m}плаща
@@ -78121,6 +79333,12 @@ your ynoxinuls
 {gen}the mana vipers
 {pl}мановых гадюк
 %%%%
+{gen}the mannequin
+{m}манекена
+%%%%
+{gen}the mannequins
+{pl}манекенов
+%%%%
 {gen}the martyred shade
 {f}тени мученика
 %%%%
@@ -78424,6 +79642,9 @@ your ynoxinuls
 {gen}the potion of berserk rage
 {n}зелья ярости
 %%%%
+{gen}the potion of berserk sage
+{n}зелья мудреца-берсерка
+%%%%
 {gen}the potion of blood
 {n}зелья крови
 %%%%
@@ -78438,6 +79659,9 @@ your ynoxinuls
 %%%%
 {gen}the potion of enlightenment
 {n}зелья просветления
+%%%%
+{gen}the potion of expedience
+{n}зелья неудержимого натиска
 %%%%
 {gen}the potion of experience
 {n}зелья опыта
@@ -78484,6 +79708,9 @@ your ynoxinuls
 {gen}the potions of berserk rage
 {pl}зелий ярости
 %%%%
+{gen}the potions of berserk sage
+{pl}зелий мудреца-берсерка
+%%%%
 {gen}the potions of blood
 {pl}зелий крови
 %%%%
@@ -78498,6 +79725,9 @@ your ynoxinuls
 %%%%
 {gen}the potions of enlightenment
 {pl}зелий просветления
+%%%%
+{gen}the potions of expedience
+{pl}зелий неудержимого натиска
 %%%%
 {gen}the potions of experience
 {pl}зелий опыта
@@ -78892,6 +80122,9 @@ your ynoxinuls
 {gen}the scroll of fog
 {m}свитка тумана
 %%%%
+{gen}the scroll of frog
+{m}свитка лягушки
+%%%%
 {gen}the scroll of identify
 {m}свитка опознания
 %%%%
@@ -78900,6 +80133,9 @@ your ynoxinuls
 %%%%
 {gen}the scroll of noise
 {m}свитка шума
+%%%%
+{gen}the scroll of plinking
+{m}свитка обстрела камешками
 %%%%
 {gen}the scroll of poison
 {m}свитка яда
@@ -78952,6 +80188,9 @@ your ynoxinuls
 {gen}the scrolls of fog
 {pl}свитков тумана
 %%%%
+{gen}the scrolls of frog
+{pl}свитков лягушки
+%%%%
 {gen}the scrolls of identify
 {pl}свитков опознания
 %%%%
@@ -78960,6 +80199,9 @@ your ynoxinuls
 %%%%
 {gen}the scrolls of noise
 {pl}свитков шума
+%%%%
+{gen}the scrolls of plinking
+{pl}свитков обстрела камешками
 %%%%
 {gen}the scrolls of poison
 {pl}свитков яда
@@ -80005,6 +81247,18 @@ your ynoxinuls
 {gen}your Blorkula the Orculas
 {pl}Блоркул Оркул
 %%%%
+{gen}your Boreal Bulwark
+{m}Северного оплота
+%%%%
+{gen}your Boreal Bulwarks
+{pl}Северных оплотов
+%%%%
+{gen}your Boreas
+{m}Борея
+%%%%
+{gen}your Boreases
+{pl}Бореев
+%%%%
 {gen}your Brimstone Fiend
 {n}серного исчадия
 %%%%
@@ -80566,6 +81820,12 @@ your ynoxinuls
 {gen}your bone dragon
 {m}костяного дракона
 %%%%
+{gen}your bone dragon armour
+{m}доспеха костяного дракона
+%%%%
+{gen}your bone dragon armours
+{pl}доспехов костяного дракона
+%%%%
 {gen}your bone dragons
 {pl}костяных драконов
 %%%%
@@ -81018,6 +82278,12 @@ your ynoxinuls
 %%%%
 {gen}your chain mails
 {pl}кольчуг
+%%%%
+{gen}your chaos battleshape
+{m}боевого многогранника хаоса
+%%%%
+{gen}your chaos battleshapes
+{pl}боевых многогранников хаоса
 %%%%
 {gen}your cloak
 {m}плаща
@@ -81904,6 +83170,12 @@ your ynoxinuls
 {gen}your mana vipers
 {pl}мановых гадюк
 %%%%
+{gen}your mannequin
+{m}манекена
+%%%%
+{gen}your mannequins
+{pl}манекенов
+%%%%
 {gen}your martyred shade
 {f}тени мученика
 %%%%
@@ -82207,6 +83479,9 @@ your ynoxinuls
 {gen}your potion of berserk rage
 {n}зелья ярости
 %%%%
+{gen}your potion of berserk sage
+{n}зелья мудреца-берсерка
+%%%%
 {gen}your potion of blood
 {n}зелья крови
 %%%%
@@ -82221,6 +83496,9 @@ your ynoxinuls
 %%%%
 {gen}your potion of enlightenment
 {n}зелья просветления
+%%%%
+{gen}your potion of expedience
+{n}зелья неудержимого натиска
 %%%%
 {gen}your potion of experience
 {n}зелья опыта
@@ -82267,6 +83545,9 @@ your ynoxinuls
 {gen}your potions of berserk rage
 {pl}зелий ярости
 %%%%
+{gen}your potions of berserk sage
+{pl}зелий мудреца-берсерка
+%%%%
 {gen}your potions of blood
 {pl}зелий крови
 %%%%
@@ -82281,6 +83562,9 @@ your ynoxinuls
 %%%%
 {gen}your potions of enlightenment
 {pl}зелий просветления
+%%%%
+{gen}your potions of expedience
+{pl}зелий неудержимого натиска
 %%%%
 {gen}your potions of experience
 {pl}зелий опыта
@@ -82675,6 +83959,9 @@ your ynoxinuls
 {gen}your scroll of fog
 {m}свитка тумана
 %%%%
+{gen}your scroll of frog
+{m}свитка лягушки
+%%%%
 {gen}your scroll of identify
 {m}свитка опознания
 %%%%
@@ -82683,6 +83970,9 @@ your ynoxinuls
 %%%%
 {gen}your scroll of noise
 {m}свитка шума
+%%%%
+{gen}your scroll of plinking
+{m}свитка обстрела камешками
 %%%%
 {gen}your scroll of poison
 {m}свитка яда
@@ -82735,6 +84025,9 @@ your ynoxinuls
 {gen}your scrolls of fog
 {pl}свитков тумана
 %%%%
+{gen}your scrolls of frog
+{pl}свитков лягушки
+%%%%
 {gen}your scrolls of identify
 {pl}свитков опознания
 %%%%
@@ -82743,6 +84036,9 @@ your ynoxinuls
 %%%%
 {gen}your scrolls of noise
 {pl}свитков шума
+%%%%
+{gen}your scrolls of plinking
+{pl}свитков обстрела камешками
 %%%%
 {gen}your scrolls of poison
 {pl}свитков яда
@@ -83434,6 +84730,12 @@ your ynoxinuls
 {ins_few}@num@ Blorkula the Orculas
 @num@ Блоркулами Оркулами
 %%%%
+{ins_few}@num@ Boreal Bulwarks
+@num@ Северными оплотами
+%%%%
+{ins_few}@num@ Boreases
+@num@ Бореями
+%%%%
 {ins_few}@num@ Brimstone Fiends
 @num@ серными исчадиями
 %%%%
@@ -83716,6 +85018,9 @@ your ynoxinuls
 {ins_few}@num@ blizzard demons
 @num@ демонами метели
 %%%%
+{ins_few}@num@ bone dragon armours
+@num@ доспехами костяного дракона
+%%%%
 {ins_few}@num@ bone dragons
 @num@ костяными драконами
 %%%%
@@ -83943,6 +85248,9 @@ your ynoxinuls
 %%%%
 {ins_few}@num@ chain mails
 @num@ кольчугами
+%%%%
+{ins_few}@num@ chaos battleshapes
+@num@ боевыми многогранниками хаоса
 %%%%
 {ins_few}@num@ cloaks
 @num@ плащами
@@ -84394,6 +85702,9 @@ your ynoxinuls
 {ins_few}@num@ mana vipers
 @num@ мановыми гадюками
 %%%%
+{ins_few}@num@ mannequins
+@num@ манекенами
+%%%%
 {ins_few}@num@ martyred shades
 @num@ тенями мучеников
 %%%%
@@ -84556,6 +85867,9 @@ your ynoxinuls
 {ins_few}@num@ potions of berserk rage
 @num@ зельями ярости
 %%%%
+{ins_few}@num@ potions of berserk sage
+@num@ зельями мудреца-берсерка
+%%%%
 {ins_few}@num@ potions of blood
 @num@ зельями крови
 %%%%
@@ -84570,6 +85884,9 @@ your ynoxinuls
 %%%%
 {ins_few}@num@ potions of enlightenment
 @num@ зельями просветления
+%%%%
+{ins_few}@num@ potions of expedience
+@num@ зельями неудержимого натиска
 %%%%
 {ins_few}@num@ potions of experience
 @num@ зельями опыта
@@ -84802,6 +86119,9 @@ your ynoxinuls
 {ins_few}@num@ scrolls of fog
 @num@ свитками тумана
 %%%%
+{ins_few}@num@ scrolls of frog
+@num@ свитками лягушки
+%%%%
 {ins_few}@num@ scrolls of identify
 @num@ свитками опознания
 %%%%
@@ -84810,6 +86130,9 @@ your ynoxinuls
 %%%%
 {ins_few}@num@ scrolls of noise
 @num@ свитками шума
+%%%%
+{ins_few}@num@ scrolls of plinking
+@num@ свитками обстрела камешками
 %%%%
 {ins_few}@num@ scrolls of poison
 @num@ свитками яда
@@ -85186,6 +86509,12 @@ your ynoxinuls
 {ins_many}@num@ Blorkula the Orculas
 @num@ Блоркулами Оркулами
 %%%%
+{ins_many}@num@ Boreal Bulwarks
+@num@ Северными оплотами
+%%%%
+{ins_many}@num@ Boreases
+@num@ Бореями
+%%%%
 {ins_many}@num@ Brimstone Fiends
 @num@ серными исчадиями
 %%%%
@@ -85468,6 +86797,9 @@ your ynoxinuls
 {ins_many}@num@ blizzard demons
 @num@ демонами метели
 %%%%
+{ins_many}@num@ bone dragon armours
+@num@ доспехами костяного дракона
+%%%%
 {ins_many}@num@ bone dragons
 @num@ костяными драконами
 %%%%
@@ -85695,6 +87027,9 @@ your ynoxinuls
 %%%%
 {ins_many}@num@ chain mails
 @num@ кольчугами
+%%%%
+{ins_many}@num@ chaos battleshapes
+@num@ боевыми многогранниками хаоса
 %%%%
 {ins_many}@num@ cloaks
 @num@ плащами
@@ -86146,6 +87481,9 @@ your ynoxinuls
 {ins_many}@num@ mana vipers
 @num@ мановыми гадюками
 %%%%
+{ins_many}@num@ mannequins
+@num@ манекенами
+%%%%
 {ins_many}@num@ martyred shades
 @num@ тенями мучеников
 %%%%
@@ -86308,6 +87646,9 @@ your ynoxinuls
 {ins_many}@num@ potions of berserk rage
 @num@ зельями ярости
 %%%%
+{ins_many}@num@ potions of berserk sage
+@num@ зельями мудреца-берсерка
+%%%%
 {ins_many}@num@ potions of blood
 @num@ зельями крови
 %%%%
@@ -86322,6 +87663,9 @@ your ynoxinuls
 %%%%
 {ins_many}@num@ potions of enlightenment
 @num@ зельями просветления
+%%%%
+{ins_many}@num@ potions of expedience
+@num@ зельями неудержимого натиска
 %%%%
 {ins_many}@num@ potions of experience
 @num@ зельями опыта
@@ -86554,6 +87898,9 @@ your ynoxinuls
 {ins_many}@num@ scrolls of fog
 @num@ свитками тумана
 %%%%
+{ins_many}@num@ scrolls of frog
+@num@ свитками лягушки
+%%%%
 {ins_many}@num@ scrolls of identify
 @num@ свитками опознания
 %%%%
@@ -86562,6 +87909,9 @@ your ynoxinuls
 %%%%
 {ins_many}@num@ scrolls of noise
 @num@ свитками шума
+%%%%
+{ins_many}@num@ scrolls of plinking
+@num@ свитками обстрела камешками
 %%%%
 {ins_many}@num@ scrolls of poison
 @num@ свитками яда
@@ -86938,6 +88288,12 @@ your ynoxinuls
 {ins_one}@num@ Blorkula the Orculas
 @num@ Блоркулой Оркулой
 %%%%
+{ins_one}@num@ Boreal Bulwarks
+@num@ Северным оплотом
+%%%%
+{ins_one}@num@ Boreases
+@num@ Бореем
+%%%%
 {ins_one}@num@ Brimstone Fiends
 @num@ серным исчадием
 %%%%
@@ -87220,6 +88576,9 @@ your ynoxinuls
 {ins_one}@num@ blizzard demons
 @num@ демоном метели
 %%%%
+{ins_one}@num@ bone dragon armours
+@num@ доспехом костяного дракона
+%%%%
 {ins_one}@num@ bone dragons
 @num@ костяным драконом
 %%%%
@@ -87447,6 +88806,9 @@ your ynoxinuls
 %%%%
 {ins_one}@num@ chain mails
 @num@ кольчугой
+%%%%
+{ins_one}@num@ chaos battleshapes
+@num@ боевым многогранником хаоса
 %%%%
 {ins_one}@num@ cloaks
 @num@ плащом
@@ -87898,6 +89260,9 @@ your ynoxinuls
 {ins_one}@num@ mana vipers
 @num@ мановой гадюкой
 %%%%
+{ins_one}@num@ mannequins
+@num@ манекеном
+%%%%
 {ins_one}@num@ martyred shades
 @num@ тенью мученика
 %%%%
@@ -88060,6 +89425,9 @@ your ynoxinuls
 {ins_one}@num@ potions of berserk rage
 @num@ зельем ярости
 %%%%
+{ins_one}@num@ potions of berserk sage
+@num@ зельем мудреца-берсерка
+%%%%
 {ins_one}@num@ potions of blood
 @num@ зельем крови
 %%%%
@@ -88074,6 +89442,9 @@ your ynoxinuls
 %%%%
 {ins_one}@num@ potions of enlightenment
 @num@ зельем просветления
+%%%%
+{ins_one}@num@ potions of expedience
+@num@ зельем неудержимого натиска
 %%%%
 {ins_one}@num@ potions of experience
 @num@ зельем опыта
@@ -88306,6 +89677,9 @@ your ynoxinuls
 {ins_one}@num@ scrolls of fog
 @num@ свитком тумана
 %%%%
+{ins_one}@num@ scrolls of frog
+@num@ свитком лягушки
+%%%%
 {ins_one}@num@ scrolls of identify
 @num@ свитком опознания
 %%%%
@@ -88314,6 +89688,9 @@ your ynoxinuls
 %%%%
 {ins_one}@num@ scrolls of noise
 @num@ свитком шума
+%%%%
+{ins_one}@num@ scrolls of plinking
+@num@ свитком обстрела камешками
 %%%%
 {ins_one}@num@ scrolls of poison
 @num@ свитком яда
@@ -88708,6 +90085,18 @@ your ynoxinuls
 {ins}Blorkula the Orculas
 {pl}Блоркулами Оркулами
 %%%%
+{ins}Boreal Bulwark
+{m}Северным оплотом
+%%%%
+{ins}Boreal Bulwarks
+{pl}Северными оплотами
+%%%%
+{ins}Boreas
+{m}Бореем
+%%%%
+{ins}Boreases
+{pl}Бореями
+%%%%
 {ins}Brimstone Fiend
 {n}серным исчадием
 %%%%
@@ -89056,6 +90445,12 @@ your ynoxinuls
 {ins}a Blorkula the Orcula
 {m}Блоркулой Оркулой
 %%%%
+{ins}a Boreal Bulwark
+{m}Северным оплотом
+%%%%
+{ins}a Boreas
+{m}Бореем
+%%%%
 {ins}a Brimstone Fiend
 {n}серным исчадием
 %%%%
@@ -89341,6 +90736,9 @@ your ynoxinuls
 {ins}a bone dragon
 {m}костяным драконом
 %%%%
+{ins}a bone dragon armour
+{m}доспехом костяного дракона
+%%%%
 {ins}a book of Air
 {f}книгой воздуха
 %%%%
@@ -89565,6 +90963,9 @@ your ynoxinuls
 %%%%
 {ins}a chain mail
 {f}кольчугой
+%%%%
+{ins}a chaos battleshape
+{m}боевым многогранником хаоса
 %%%%
 {ins}a cloak
 {m}плащом
@@ -90016,6 +91417,9 @@ your ynoxinuls
 {ins}a mana viper
 {f}мановой гадюкой
 %%%%
+{ins}a mannequin
+{m}манекеном
+%%%%
 {ins}a martyred shade
 {f}тенью мученика
 %%%%
@@ -90178,6 +91582,9 @@ your ynoxinuls
 {ins}a potion of berserk rage
 {n}зельем ярости
 %%%%
+{ins}a potion of berserk sage
+{n}зельем мудреца-берсерка
+%%%%
 {ins}a potion of blood
 {n}зельем крови
 %%%%
@@ -90192,6 +91599,9 @@ your ynoxinuls
 %%%%
 {ins}a potion of enlightenment
 {n}зельем просветления
+%%%%
+{ins}a potion of expedience
+{n}зельем неудержимого натиска
 %%%%
 {ins}a potion of experience
 {n}зельем опыта
@@ -90424,6 +91834,9 @@ your ynoxinuls
 {ins}a scroll of fog
 {m}свитком тумана
 %%%%
+{ins}a scroll of frog
+{m}свитком лягушки
+%%%%
 {ins}a scroll of identify
 {m}свитком опознания
 %%%%
@@ -90432,6 +91845,9 @@ your ynoxinuls
 %%%%
 {ins}a scroll of noise
 {m}свитком шума
+%%%%
+{ins}a scroll of plinking
+{m}свитком обстрела камешками
 %%%%
 {ins}a scroll of poison
 {m}свитком яда
@@ -90895,6 +92311,12 @@ your ynoxinuls
 {ins}an Blorkula the Orcula
 {m}Блоркулой Оркулой
 %%%%
+{ins}an Boreal Bulwark
+{m}Северным оплотом
+%%%%
+{ins}an Boreas
+{m}Бореем
+%%%%
 {ins}an Brimstone Fiend
 {n}серным исчадием
 %%%%
@@ -91180,6 +92602,9 @@ your ynoxinuls
 {ins}an bone dragon
 {m}костяным драконом
 %%%%
+{ins}an bone dragon armour
+{m}доспехом костяного дракона
+%%%%
 {ins}an book of Air
 {f}книгой воздуха
 %%%%
@@ -91404,6 +92829,9 @@ your ynoxinuls
 %%%%
 {ins}an chain mail
 {f}кольчугой
+%%%%
+{ins}an chaos battleshape
+{m}боевым многогранником хаоса
 %%%%
 {ins}an cloak
 {m}плащом
@@ -91855,6 +93283,9 @@ your ynoxinuls
 {ins}an mana viper
 {f}мановой гадюкой
 %%%%
+{ins}an mannequin
+{m}манекеном
+%%%%
 {ins}an martyred shade
 {f}тенью мученика
 %%%%
@@ -92017,6 +93448,9 @@ your ynoxinuls
 {ins}an potion of berserk rage
 {n}зельем ярости
 %%%%
+{ins}an potion of berserk sage
+{n}зельем мудреца-берсерка
+%%%%
 {ins}an potion of blood
 {n}зельем крови
 %%%%
@@ -92031,6 +93465,9 @@ your ynoxinuls
 %%%%
 {ins}an potion of enlightenment
 {n}зельем просветления
+%%%%
+{ins}an potion of expedience
+{n}зельем неудержимого натиска
 %%%%
 {ins}an potion of experience
 {n}зельем опыта
@@ -92263,6 +93700,9 @@ your ynoxinuls
 {ins}an scroll of fog
 {m}свитком тумана
 %%%%
+{ins}an scroll of frog
+{m}свитком лягушки
+%%%%
 {ins}an scroll of identify
 {m}свитком опознания
 %%%%
@@ -92271,6 +93711,9 @@ your ynoxinuls
 %%%%
 {ins}an scroll of noise
 {m}свитком шума
+%%%%
+{ins}an scroll of plinking
+{m}свитком обстрела камешками
 %%%%
 {ins}an scroll of poison
 {m}свитком яда
@@ -92773,6 +94216,12 @@ your ynoxinuls
 {ins}bone dragon
 {m}костяным драконом
 %%%%
+{ins}bone dragon armour
+{m}доспехом костяного дракона
+%%%%
+{ins}bone dragon armours
+{pl}доспехами костяного дракона
+%%%%
 {ins}bone dragons
 {pl}костяными драконами
 %%%%
@@ -93225,6 +94674,12 @@ your ynoxinuls
 %%%%
 {ins}chain mails
 {pl}кольчугами
+%%%%
+{ins}chaos battleshape
+{m}боевым многогранником хаоса
+%%%%
+{ins}chaos battleshapes
+{pl}боевыми многогранниками хаоса
 %%%%
 {ins}cloak
 {m}плащом
@@ -94111,6 +95566,12 @@ your ynoxinuls
 {ins}mana vipers
 {pl}мановыми гадюками
 %%%%
+{ins}mannequin
+{m}манекеном
+%%%%
+{ins}mannequins
+{pl}манекенами
+%%%%
 {ins}martyred shade
 {f}тенью мученика
 %%%%
@@ -94414,6 +95875,9 @@ your ynoxinuls
 {ins}potion of berserk rage
 {n}зельем ярости
 %%%%
+{ins}potion of berserk sage
+{n}зельем мудреца-берсерка
+%%%%
 {ins}potion of blood
 {n}зельем крови
 %%%%
@@ -94428,6 +95892,9 @@ your ynoxinuls
 %%%%
 {ins}potion of enlightenment
 {n}зельем просветления
+%%%%
+{ins}potion of expedience
+{n}зельем неудержимого натиска
 %%%%
 {ins}potion of experience
 {n}зельем опыта
@@ -94474,6 +95941,9 @@ your ynoxinuls
 {ins}potions of berserk rage
 {pl}зельями ярости
 %%%%
+{ins}potions of berserk sage
+{pl}зельями мудреца-берсерка
+%%%%
 {ins}potions of blood
 {pl}зельями крови
 %%%%
@@ -94488,6 +95958,9 @@ your ynoxinuls
 %%%%
 {ins}potions of enlightenment
 {pl}зельями просветления
+%%%%
+{ins}potions of expedience
+{pl}зельями неудержимого натиска
 %%%%
 {ins}potions of experience
 {pl}зельями опыта
@@ -94882,6 +96355,9 @@ your ynoxinuls
 {ins}scroll of fog
 {m}свитком тумана
 %%%%
+{ins}scroll of frog
+{m}свитком лягушки
+%%%%
 {ins}scroll of identify
 {m}свитком опознания
 %%%%
@@ -94890,6 +96366,9 @@ your ynoxinuls
 %%%%
 {ins}scroll of noise
 {m}свитком шума
+%%%%
+{ins}scroll of plinking
+{m}свитком обстрела камешками
 %%%%
 {ins}scroll of poison
 {m}свитком яда
@@ -94942,6 +96421,9 @@ your ynoxinuls
 {ins}scrolls of fog
 {pl}свитками тумана
 %%%%
+{ins}scrolls of frog
+{pl}свитками лягушки
+%%%%
 {ins}scrolls of identify
 {pl}свитками опознания
 %%%%
@@ -94950,6 +96432,9 @@ your ynoxinuls
 %%%%
 {ins}scrolls of noise
 {pl}свитками шума
+%%%%
+{ins}scrolls of plinking
+{pl}свитками обстрела камешками
 %%%%
 {ins}scrolls of poison
 {pl}свитками яда
@@ -95322,6 +96807,18 @@ your ynoxinuls
 %%%%
 {ins}the Blorkula the Orculas
 {pl}Блоркулами Оркулами
+%%%%
+{ins}the Boreal Bulwark
+{m}Северным оплотом
+%%%%
+{ins}the Boreal Bulwarks
+{pl}Северными оплотами
+%%%%
+{ins}the Boreas
+{m}Бореем
+%%%%
+{ins}the Boreases
+{pl}Бореями
 %%%%
 {ins}the Brimstone Fiend
 {n}серным исчадием
@@ -95884,6 +97381,12 @@ your ynoxinuls
 {ins}the bone dragon
 {m}костяным драконом
 %%%%
+{ins}the bone dragon armour
+{m}доспехом костяного дракона
+%%%%
+{ins}the bone dragon armours
+{pl}доспехами костяного дракона
+%%%%
 {ins}the bone dragons
 {pl}костяными драконами
 %%%%
@@ -96336,6 +97839,12 @@ your ynoxinuls
 %%%%
 {ins}the chain mails
 {pl}кольчугами
+%%%%
+{ins}the chaos battleshape
+{m}боевым многогранником хаоса
+%%%%
+{ins}the chaos battleshapes
+{pl}боевыми многогранниками хаоса
 %%%%
 {ins}the cloak
 {m}плащом
@@ -97222,6 +98731,12 @@ your ynoxinuls
 {ins}the mana vipers
 {pl}мановыми гадюками
 %%%%
+{ins}the mannequin
+{m}манекеном
+%%%%
+{ins}the mannequins
+{pl}манекенами
+%%%%
 {ins}the martyred shade
 {f}тенью мученика
 %%%%
@@ -97525,6 +99040,9 @@ your ynoxinuls
 {ins}the potion of berserk rage
 {n}зельем ярости
 %%%%
+{ins}the potion of berserk sage
+{n}зельем мудреца-берсерка
+%%%%
 {ins}the potion of blood
 {n}зельем крови
 %%%%
@@ -97539,6 +99057,9 @@ your ynoxinuls
 %%%%
 {ins}the potion of enlightenment
 {n}зельем просветления
+%%%%
+{ins}the potion of expedience
+{n}зельем неудержимого натиска
 %%%%
 {ins}the potion of experience
 {n}зельем опыта
@@ -97585,6 +99106,9 @@ your ynoxinuls
 {ins}the potions of berserk rage
 {pl}зельями ярости
 %%%%
+{ins}the potions of berserk sage
+{pl}зельями мудреца-берсерка
+%%%%
 {ins}the potions of blood
 {pl}зельями крови
 %%%%
@@ -97599,6 +99123,9 @@ your ynoxinuls
 %%%%
 {ins}the potions of enlightenment
 {pl}зельями просветления
+%%%%
+{ins}the potions of expedience
+{pl}зельями неудержимого натиска
 %%%%
 {ins}the potions of experience
 {pl}зельями опыта
@@ -97993,6 +99520,9 @@ your ynoxinuls
 {ins}the scroll of fog
 {m}свитком тумана
 %%%%
+{ins}the scroll of frog
+{m}свитком лягушки
+%%%%
 {ins}the scroll of identify
 {m}свитком опознания
 %%%%
@@ -98001,6 +99531,9 @@ your ynoxinuls
 %%%%
 {ins}the scroll of noise
 {m}свитком шума
+%%%%
+{ins}the scroll of plinking
+{m}свитком обстрела камешками
 %%%%
 {ins}the scroll of poison
 {m}свитком яда
@@ -98053,6 +99586,9 @@ your ynoxinuls
 {ins}the scrolls of fog
 {pl}свитками тумана
 %%%%
+{ins}the scrolls of frog
+{pl}свитками лягушки
+%%%%
 {ins}the scrolls of identify
 {pl}свитками опознания
 %%%%
@@ -98061,6 +99597,9 @@ your ynoxinuls
 %%%%
 {ins}the scrolls of noise
 {pl}свитками шума
+%%%%
+{ins}the scrolls of plinking
+{pl}свитками обстрела камешками
 %%%%
 {ins}the scrolls of poison
 {pl}свитками яда
@@ -99106,6 +100645,18 @@ your ynoxinuls
 {ins}your Blorkula the Orculas
 {pl}Блоркулами Оркулами
 %%%%
+{ins}your Boreal Bulwark
+{m}Северным оплотом
+%%%%
+{ins}your Boreal Bulwarks
+{pl}Северными оплотами
+%%%%
+{ins}your Boreas
+{m}Бореем
+%%%%
+{ins}your Boreases
+{pl}Бореями
+%%%%
 {ins}your Brimstone Fiend
 {n}серным исчадием
 %%%%
@@ -99667,6 +101218,12 @@ your ynoxinuls
 {ins}your bone dragon
 {m}костяным драконом
 %%%%
+{ins}your bone dragon armour
+{m}доспехом костяного дракона
+%%%%
+{ins}your bone dragon armours
+{pl}доспехами костяного дракона
+%%%%
 {ins}your bone dragons
 {pl}костяными драконами
 %%%%
@@ -100119,6 +101676,12 @@ your ynoxinuls
 %%%%
 {ins}your chain mails
 {pl}кольчугами
+%%%%
+{ins}your chaos battleshape
+{m}боевым многогранником хаоса
+%%%%
+{ins}your chaos battleshapes
+{pl}боевыми многогранниками хаоса
 %%%%
 {ins}your cloak
 {m}плащом
@@ -101005,6 +102568,12 @@ your ynoxinuls
 {ins}your mana vipers
 {pl}мановыми гадюками
 %%%%
+{ins}your mannequin
+{m}манекеном
+%%%%
+{ins}your mannequins
+{pl}манекенами
+%%%%
 {ins}your martyred shade
 {f}тенью мученика
 %%%%
@@ -101308,6 +102877,9 @@ your ynoxinuls
 {ins}your potion of berserk rage
 {n}зельем ярости
 %%%%
+{ins}your potion of berserk sage
+{n}зельем мудреца-берсерка
+%%%%
 {ins}your potion of blood
 {n}зельем крови
 %%%%
@@ -101322,6 +102894,9 @@ your ynoxinuls
 %%%%
 {ins}your potion of enlightenment
 {n}зельем просветления
+%%%%
+{ins}your potion of expedience
+{n}зельем неудержимого натиска
 %%%%
 {ins}your potion of experience
 {n}зельем опыта
@@ -101368,6 +102943,9 @@ your ynoxinuls
 {ins}your potions of berserk rage
 {pl}зельями ярости
 %%%%
+{ins}your potions of berserk sage
+{pl}зельями мудреца-берсерка
+%%%%
 {ins}your potions of blood
 {pl}зельями крови
 %%%%
@@ -101382,6 +102960,9 @@ your ynoxinuls
 %%%%
 {ins}your potions of enlightenment
 {pl}зельями просветления
+%%%%
+{ins}your potions of expedience
+{pl}зельями неудержимого натиска
 %%%%
 {ins}your potions of experience
 {pl}зельями опыта
@@ -101776,6 +103357,9 @@ your ynoxinuls
 {ins}your scroll of fog
 {m}свитком тумана
 %%%%
+{ins}your scroll of frog
+{m}свитком лягушки
+%%%%
 {ins}your scroll of identify
 {m}свитком опознания
 %%%%
@@ -101784,6 +103368,9 @@ your ynoxinuls
 %%%%
 {ins}your scroll of noise
 {m}свитком шума
+%%%%
+{ins}your scroll of plinking
+{m}свитком обстрела камешками
 %%%%
 {ins}your scroll of poison
 {m}свитком яда
@@ -101836,6 +103423,9 @@ your ynoxinuls
 {ins}your scrolls of fog
 {pl}свитками тумана
 %%%%
+{ins}your scrolls of frog
+{pl}свитками лягушки
+%%%%
 {ins}your scrolls of identify
 {pl}свитками опознания
 %%%%
@@ -101844,6 +103434,9 @@ your ynoxinuls
 %%%%
 {ins}your scrolls of noise
 {pl}свитками шума
+%%%%
+{ins}your scrolls of plinking
+{pl}свитками обстрела камешками
 %%%%
 {ins}your scrolls of poison
 {pl}свитками яда
@@ -102514,6 +104107,9 @@ your ynoxinuls
 {ins}your ynoxinuls
 {pl}иноксинулами
 %%%%
+{item-base}Boreal Bulwark
+Северный оплот
+%%%%
 {item-base}Codex of Conductivity
 кодекс проводимости
 %%%%
@@ -102609,6 +104205,9 @@ your ynoxinuls
 %%%%
 {item-base}blade talisman
 талисман клинков
+%%%%
+{item-base}bone dragon armour
+доспех костяного дракона
 %%%%
 {item-base}book of Air
 книга воздуха
@@ -103021,6 +104620,9 @@ your ynoxinuls
 {item-base}potion of berserk rage
 зелье ярости
 %%%%
+{item-base}potion of berserk sage
+зелье мудреца-берсерка
+%%%%
 {item-base}potion of blood
 зелье крови
 %%%%
@@ -103035,6 +104637,9 @@ your ynoxinuls
 %%%%
 {item-base}potion of enlightenment
 зелье просветления
+%%%%
+{item-base}potion of expedience
+зелье неудержимого натиска
 %%%%
 {item-base}potion of experience
 зелье опыта
@@ -103213,6 +104818,9 @@ your ynoxinuls
 {item-base}scroll of fog
 свиток тумана
 %%%%
+{item-base}scroll of frog
+свиток лягушки
+%%%%
 {item-base}scroll of identify
 свиток опознания
 %%%%
@@ -103221,6 +104829,9 @@ your ynoxinuls
 %%%%
 {item-base}scroll of noise
 свиток шума
+%%%%
+{item-base}scroll of plinking
+свиток обстрела камешками
 %%%%
 {item-base}scroll of poison
 свиток яда
@@ -103416,6 +105027,12 @@ your ynoxinuls
 %%%%
 {many}@num@ Blorkula the Orculas
 @num@ Блоркул Оркул
+%%%%
+{many}@num@ Boreal Bulwarks
+@num@ Северных оплотов
+%%%%
+{many}@num@ Boreases
+@num@ Бореев
 %%%%
 {many}@num@ Brimstone Fiends
 @num@ серных исчадий
@@ -103699,6 +105316,9 @@ your ynoxinuls
 {many}@num@ blizzard demons
 @num@ демонов метели
 %%%%
+{many}@num@ bone dragon armours
+@num@ доспехов костяного дракона
+%%%%
 {many}@num@ bone dragons
 @num@ костяных драконов
 %%%%
@@ -103926,6 +105546,9 @@ your ynoxinuls
 %%%%
 {many}@num@ chain mails
 @num@ кольчуг
+%%%%
+{many}@num@ chaos battleshapes
+@num@ боевых многогранников хаоса
 %%%%
 {many}@num@ cloaks
 @num@ плащей
@@ -104377,6 +106000,9 @@ your ynoxinuls
 {many}@num@ mana vipers
 @num@ мановых гадюк
 %%%%
+{many}@num@ mannequins
+@num@ манекенов
+%%%%
 {many}@num@ martyred shades
 @num@ теней мучеников
 %%%%
@@ -104539,6 +106165,9 @@ your ynoxinuls
 {many}@num@ potions of berserk rage
 @num@ зелий ярости
 %%%%
+{many}@num@ potions of berserk sage
+@num@ зелий мудреца-берсерка
+%%%%
 {many}@num@ potions of blood
 @num@ зелий крови
 %%%%
@@ -104553,6 +106182,9 @@ your ynoxinuls
 %%%%
 {many}@num@ potions of enlightenment
 @num@ зелий просветления
+%%%%
+{many}@num@ potions of expedience
+@num@ зелий неудержимого натиска
 %%%%
 {many}@num@ potions of experience
 @num@ зелий опыта
@@ -104785,6 +106417,9 @@ your ynoxinuls
 {many}@num@ scrolls of fog
 @num@ свитков тумана
 %%%%
+{many}@num@ scrolls of frog
+@num@ свитков лягушки
+%%%%
 {many}@num@ scrolls of identify
 @num@ свитков опознания
 %%%%
@@ -104793,6 +106428,9 @@ your ynoxinuls
 %%%%
 {many}@num@ scrolls of noise
 @num@ свитков шума
+%%%%
+{many}@num@ scrolls of plinking
+@num@ свитков обстрела камешками
 %%%%
 {many}@num@ scrolls of poison
 @num@ свитков яда
@@ -105187,6 +106825,18 @@ your ynoxinuls
 {nom}Blorkula the Orculas
 {pl}Блоркулы Оркулы
 %%%%
+{nom}Boreal Bulwark
+{m}Северный оплот
+%%%%
+{nom}Boreal Bulwarks
+{pl}Северные оплоты
+%%%%
+{nom}Boreas
+{m}Борей
+%%%%
+{nom}Boreases
+{pl}Бореи
+%%%%
 {nom}Brimstone Fiend
 {n}серное исчадие
 %%%%
@@ -105535,6 +107185,12 @@ your ynoxinuls
 {nom}a Blorkula the Orcula
 {m}Блоркула Оркула
 %%%%
+{nom}a Boreal Bulwark
+{m}Северный оплот
+%%%%
+{nom}a Boreas
+{m}Борей
+%%%%
 {nom}a Brimstone Fiend
 {n}серное исчадие
 %%%%
@@ -105820,6 +107476,9 @@ your ynoxinuls
 {nom}a bone dragon
 {m}костяной дракон
 %%%%
+{nom}a bone dragon armour
+{m}доспех костяного дракона
+%%%%
 {nom}a book of Air
 {f}книга воздуха
 %%%%
@@ -106044,6 +107703,9 @@ your ynoxinuls
 %%%%
 {nom}a chain mail
 {f}кольчуга
+%%%%
+{nom}a chaos battleshape
+{m}боевой многогранник хаоса
 %%%%
 {nom}a cloak
 {m}плащ
@@ -106495,6 +108157,9 @@ your ynoxinuls
 {nom}a mana viper
 {f}мановая гадюка
 %%%%
+{nom}a mannequin
+{m}манекен
+%%%%
 {nom}a martyred shade
 {f}тень мученика
 %%%%
@@ -106657,6 +108322,9 @@ your ynoxinuls
 {nom}a potion of berserk rage
 {n}зелье ярости
 %%%%
+{nom}a potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
 {nom}a potion of blood
 {n}зелье крови
 %%%%
@@ -106671,6 +108339,9 @@ your ynoxinuls
 %%%%
 {nom}a potion of enlightenment
 {n}зелье просветления
+%%%%
+{nom}a potion of expedience
+{n}зелье неудержимого натиска
 %%%%
 {nom}a potion of experience
 {n}зелье опыта
@@ -106903,6 +108574,9 @@ your ynoxinuls
 {nom}a scroll of fog
 {m}свиток тумана
 %%%%
+{nom}a scroll of frog
+{m}свиток лягушки
+%%%%
 {nom}a scroll of identify
 {m}свиток опознания
 %%%%
@@ -106911,6 +108585,9 @@ your ynoxinuls
 %%%%
 {nom}a scroll of noise
 {m}свиток шума
+%%%%
+{nom}a scroll of plinking
+{m}свиток обстрела камешками
 %%%%
 {nom}a scroll of poison
 {m}свиток яда
@@ -107374,6 +109051,12 @@ your ynoxinuls
 {nom}an Blorkula the Orcula
 {m}Блоркула Оркула
 %%%%
+{nom}an Boreal Bulwark
+{m}Северный оплот
+%%%%
+{nom}an Boreas
+{m}Борей
+%%%%
 {nom}an Brimstone Fiend
 {n}серное исчадие
 %%%%
@@ -107659,6 +109342,9 @@ your ynoxinuls
 {nom}an bone dragon
 {m}костяной дракон
 %%%%
+{nom}an bone dragon armour
+{m}доспех костяного дракона
+%%%%
 {nom}an book of Air
 {f}книга воздуха
 %%%%
@@ -107883,6 +109569,9 @@ your ynoxinuls
 %%%%
 {nom}an chain mail
 {f}кольчуга
+%%%%
+{nom}an chaos battleshape
+{m}боевой многогранник хаоса
 %%%%
 {nom}an cloak
 {m}плащ
@@ -108334,6 +110023,9 @@ your ynoxinuls
 {nom}an mana viper
 {f}мановая гадюка
 %%%%
+{nom}an mannequin
+{m}манекен
+%%%%
 {nom}an martyred shade
 {f}тень мученика
 %%%%
@@ -108496,6 +110188,9 @@ your ynoxinuls
 {nom}an potion of berserk rage
 {n}зелье ярости
 %%%%
+{nom}an potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
 {nom}an potion of blood
 {n}зелье крови
 %%%%
@@ -108510,6 +110205,9 @@ your ynoxinuls
 %%%%
 {nom}an potion of enlightenment
 {n}зелье просветления
+%%%%
+{nom}an potion of expedience
+{n}зелье неудержимого натиска
 %%%%
 {nom}an potion of experience
 {n}зелье опыта
@@ -108742,6 +110440,9 @@ your ynoxinuls
 {nom}an scroll of fog
 {m}свиток тумана
 %%%%
+{nom}an scroll of frog
+{m}свиток лягушки
+%%%%
 {nom}an scroll of identify
 {m}свиток опознания
 %%%%
@@ -108750,6 +110451,9 @@ your ynoxinuls
 %%%%
 {nom}an scroll of noise
 {m}свиток шума
+%%%%
+{nom}an scroll of plinking
+{m}свиток обстрела камешками
 %%%%
 {nom}an scroll of poison
 {m}свиток яда
@@ -109252,6 +110956,12 @@ your ynoxinuls
 {nom}bone dragon
 {m}костяной дракон
 %%%%
+{nom}bone dragon armour
+{m}доспех костяного дракона
+%%%%
+{nom}bone dragon armours
+{pl}доспехи костяного дракона
+%%%%
 {nom}bone dragons
 {pl}костяные драконы
 %%%%
@@ -109704,6 +111414,12 @@ your ynoxinuls
 %%%%
 {nom}chain mails
 {pl}кольчуги
+%%%%
+{nom}chaos battleshape
+{m}боевой многогранник хаоса
+%%%%
+{nom}chaos battleshapes
+{pl}боевые многогранники хаоса
 %%%%
 {nom}cloak
 {m}плащ
@@ -110590,6 +112306,12 @@ your ynoxinuls
 {nom}mana vipers
 {pl}мановые гадюки
 %%%%
+{nom}mannequin
+{m}манекен
+%%%%
+{nom}mannequins
+{pl}манекены
+%%%%
 {nom}martyred shade
 {f}тень мученика
 %%%%
@@ -110893,6 +112615,9 @@ your ynoxinuls
 {nom}potion of berserk rage
 {n}зелье ярости
 %%%%
+{nom}potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
 {nom}potion of blood
 {n}зелье крови
 %%%%
@@ -110907,6 +112632,9 @@ your ynoxinuls
 %%%%
 {nom}potion of enlightenment
 {n}зелье просветления
+%%%%
+{nom}potion of expedience
+{n}зелье неудержимого натиска
 %%%%
 {nom}potion of experience
 {n}зелье опыта
@@ -110953,6 +112681,9 @@ your ynoxinuls
 {nom}potions of berserk rage
 {pl}зелья ярости
 %%%%
+{nom}potions of berserk sage
+{pl}зелья мудреца-берсерка
+%%%%
 {nom}potions of blood
 {pl}зелья крови
 %%%%
@@ -110967,6 +112698,9 @@ your ynoxinuls
 %%%%
 {nom}potions of enlightenment
 {pl}зелья просветления
+%%%%
+{nom}potions of expedience
+{pl}зелья неудержимого натиска
 %%%%
 {nom}potions of experience
 {pl}зелья опыта
@@ -111361,6 +113095,9 @@ your ynoxinuls
 {nom}scroll of fog
 {m}свиток тумана
 %%%%
+{nom}scroll of frog
+{m}свиток лягушки
+%%%%
 {nom}scroll of identify
 {m}свиток опознания
 %%%%
@@ -111369,6 +113106,9 @@ your ynoxinuls
 %%%%
 {nom}scroll of noise
 {m}свиток шума
+%%%%
+{nom}scroll of plinking
+{m}свиток обстрела камешками
 %%%%
 {nom}scroll of poison
 {m}свиток яда
@@ -111421,6 +113161,9 @@ your ynoxinuls
 {nom}scrolls of fog
 {pl}свитки тумана
 %%%%
+{nom}scrolls of frog
+{pl}свитки лягушки
+%%%%
 {nom}scrolls of identify
 {pl}свитки опознания
 %%%%
@@ -111429,6 +113172,9 @@ your ynoxinuls
 %%%%
 {nom}scrolls of noise
 {pl}свитки шума
+%%%%
+{nom}scrolls of plinking
+{pl}свитки обстрела камешками
 %%%%
 {nom}scrolls of poison
 {pl}свитки яда
@@ -111801,6 +113547,18 @@ your ynoxinuls
 %%%%
 {nom}the Blorkula the Orculas
 {pl}Блоркулы Оркулы
+%%%%
+{nom}the Boreal Bulwark
+{m}Северный оплот
+%%%%
+{nom}the Boreal Bulwarks
+{pl}Северные оплоты
+%%%%
+{nom}the Boreas
+{m}Борей
+%%%%
+{nom}the Boreases
+{pl}Бореи
 %%%%
 {nom}the Brimstone Fiend
 {n}серное исчадие
@@ -112363,6 +114121,12 @@ your ynoxinuls
 {nom}the bone dragon
 {m}костяной дракон
 %%%%
+{nom}the bone dragon armour
+{m}доспех костяного дракона
+%%%%
+{nom}the bone dragon armours
+{pl}доспехи костяного дракона
+%%%%
 {nom}the bone dragons
 {pl}костяные драконы
 %%%%
@@ -112815,6 +114579,12 @@ your ynoxinuls
 %%%%
 {nom}the chain mails
 {pl}кольчуги
+%%%%
+{nom}the chaos battleshape
+{m}боевой многогранник хаоса
+%%%%
+{nom}the chaos battleshapes
+{pl}боевые многогранники хаоса
 %%%%
 {nom}the cloak
 {m}плащ
@@ -113701,6 +115471,12 @@ your ynoxinuls
 {nom}the mana vipers
 {pl}мановые гадюки
 %%%%
+{nom}the mannequin
+{m}манекен
+%%%%
+{nom}the mannequins
+{pl}манекены
+%%%%
 {nom}the martyred shade
 {f}тень мученика
 %%%%
@@ -114004,6 +115780,9 @@ your ynoxinuls
 {nom}the potion of berserk rage
 {n}зелье ярости
 %%%%
+{nom}the potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
 {nom}the potion of blood
 {n}зелье крови
 %%%%
@@ -114018,6 +115797,9 @@ your ynoxinuls
 %%%%
 {nom}the potion of enlightenment
 {n}зелье просветления
+%%%%
+{nom}the potion of expedience
+{n}зелье неудержимого натиска
 %%%%
 {nom}the potion of experience
 {n}зелье опыта
@@ -114064,6 +115846,9 @@ your ynoxinuls
 {nom}the potions of berserk rage
 {pl}зелья ярости
 %%%%
+{nom}the potions of berserk sage
+{pl}зелья мудреца-берсерка
+%%%%
 {nom}the potions of blood
 {pl}зелья крови
 %%%%
@@ -114078,6 +115863,9 @@ your ynoxinuls
 %%%%
 {nom}the potions of enlightenment
 {pl}зелья просветления
+%%%%
+{nom}the potions of expedience
+{pl}зелья неудержимого натиска
 %%%%
 {nom}the potions of experience
 {pl}зелья опыта
@@ -114472,6 +116260,9 @@ your ynoxinuls
 {nom}the scroll of fog
 {m}свиток тумана
 %%%%
+{nom}the scroll of frog
+{m}свиток лягушки
+%%%%
 {nom}the scroll of identify
 {m}свиток опознания
 %%%%
@@ -114480,6 +116271,9 @@ your ynoxinuls
 %%%%
 {nom}the scroll of noise
 {m}свиток шума
+%%%%
+{nom}the scroll of plinking
+{m}свиток обстрела камешками
 %%%%
 {nom}the scroll of poison
 {m}свиток яда
@@ -114532,6 +116326,9 @@ your ynoxinuls
 {nom}the scrolls of fog
 {pl}свитки тумана
 %%%%
+{nom}the scrolls of frog
+{pl}свитки лягушки
+%%%%
 {nom}the scrolls of identify
 {pl}свитки опознания
 %%%%
@@ -114540,6 +116337,9 @@ your ynoxinuls
 %%%%
 {nom}the scrolls of noise
 {pl}свитки шума
+%%%%
+{nom}the scrolls of plinking
+{pl}свитки обстрела камешками
 %%%%
 {nom}the scrolls of poison
 {pl}свитки яда
@@ -115585,6 +117385,18 @@ your ynoxinuls
 {nom}your Blorkula the Orculas
 {pl}Блоркулы Оркулы
 %%%%
+{nom}your Boreal Bulwark
+{m}Северный оплот
+%%%%
+{nom}your Boreal Bulwarks
+{pl}Северные оплоты
+%%%%
+{nom}your Boreas
+{m}Борей
+%%%%
+{nom}your Boreases
+{pl}Бореи
+%%%%
 {nom}your Brimstone Fiend
 {n}серное исчадие
 %%%%
@@ -116146,6 +117958,12 @@ your ynoxinuls
 {nom}your bone dragon
 {m}костяной дракон
 %%%%
+{nom}your bone dragon armour
+{m}доспех костяного дракона
+%%%%
+{nom}your bone dragon armours
+{pl}доспехи костяного дракона
+%%%%
 {nom}your bone dragons
 {pl}костяные драконы
 %%%%
@@ -116598,6 +118416,12 @@ your ynoxinuls
 %%%%
 {nom}your chain mails
 {pl}кольчуги
+%%%%
+{nom}your chaos battleshape
+{m}боевой многогранник хаоса
+%%%%
+{nom}your chaos battleshapes
+{pl}боевые многогранники хаоса
 %%%%
 {nom}your cloak
 {m}плащ
@@ -117484,6 +119308,12 @@ your ynoxinuls
 {nom}your mana vipers
 {pl}мановые гадюки
 %%%%
+{nom}your mannequin
+{m}манекен
+%%%%
+{nom}your mannequins
+{pl}манекены
+%%%%
 {nom}your martyred shade
 {f}тень мученика
 %%%%
@@ -117787,6 +119617,9 @@ your ynoxinuls
 {nom}your potion of berserk rage
 {n}зелье ярости
 %%%%
+{nom}your potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
 {nom}your potion of blood
 {n}зелье крови
 %%%%
@@ -117801,6 +119634,9 @@ your ynoxinuls
 %%%%
 {nom}your potion of enlightenment
 {n}зелье просветления
+%%%%
+{nom}your potion of expedience
+{n}зелье неудержимого натиска
 %%%%
 {nom}your potion of experience
 {n}зелье опыта
@@ -117847,6 +119683,9 @@ your ynoxinuls
 {nom}your potions of berserk rage
 {pl}зелья ярости
 %%%%
+{nom}your potions of berserk sage
+{pl}зелья мудреца-берсерка
+%%%%
 {nom}your potions of blood
 {pl}зелья крови
 %%%%
@@ -117861,6 +119700,9 @@ your ynoxinuls
 %%%%
 {nom}your potions of enlightenment
 {pl}зелья просветления
+%%%%
+{nom}your potions of expedience
+{pl}зелья неудержимого натиска
 %%%%
 {nom}your potions of experience
 {pl}зелья опыта
@@ -118255,6 +120097,9 @@ your ynoxinuls
 {nom}your scroll of fog
 {m}свиток тумана
 %%%%
+{nom}your scroll of frog
+{m}свиток лягушки
+%%%%
 {nom}your scroll of identify
 {m}свиток опознания
 %%%%
@@ -118263,6 +120108,9 @@ your ynoxinuls
 %%%%
 {nom}your scroll of noise
 {m}свиток шума
+%%%%
+{nom}your scroll of plinking
+{m}свиток обстрела камешками
 %%%%
 {nom}your scroll of poison
 {m}свиток яда
@@ -118315,6 +120163,9 @@ your ynoxinuls
 {nom}your scrolls of fog
 {pl}свитки тумана
 %%%%
+{nom}your scrolls of frog
+{pl}свитки лягушки
+%%%%
 {nom}your scrolls of identify
 {pl}свитки опознания
 %%%%
@@ -118323,6 +120174,9 @@ your ynoxinuls
 %%%%
 {nom}your scrolls of noise
 {pl}свитки шума
+%%%%
+{nom}your scrolls of plinking
+{pl}свитки обстрела камешками
 %%%%
 {nom}your scrolls of poison
 {pl}свитки яда
@@ -119014,6 +120868,12 @@ your ynoxinuls
 {one}@num@ Blorkula the Orculas
 @num@ Блоркула Оркула
 %%%%
+{one}@num@ Boreal Bulwarks
+@num@ Северный оплот
+%%%%
+{one}@num@ Boreases
+@num@ Борей
+%%%%
 {one}@num@ Brimstone Fiends
 @num@ серное исчадие
 %%%%
@@ -119296,6 +121156,9 @@ your ynoxinuls
 {one}@num@ blizzard demons
 @num@ демон метели
 %%%%
+{one}@num@ bone dragon armours
+@num@ доспех костяного дракона
+%%%%
 {one}@num@ bone dragons
 @num@ костяной дракон
 %%%%
@@ -119523,6 +121386,9 @@ your ynoxinuls
 %%%%
 {one}@num@ chain mails
 @num@ кольчуга
+%%%%
+{one}@num@ chaos battleshapes
+@num@ боевой многогранник хаоса
 %%%%
 {one}@num@ cloaks
 @num@ плащ
@@ -119974,6 +121840,9 @@ your ynoxinuls
 {one}@num@ mana vipers
 @num@ мановая гадюка
 %%%%
+{one}@num@ mannequins
+@num@ манекен
+%%%%
 {one}@num@ martyred shades
 @num@ тень мученика
 %%%%
@@ -120136,6 +122005,9 @@ your ynoxinuls
 {one}@num@ potions of berserk rage
 @num@ зелье ярости
 %%%%
+{one}@num@ potions of berserk sage
+@num@ зелье мудреца-берсерка
+%%%%
 {one}@num@ potions of blood
 @num@ зелье крови
 %%%%
@@ -120150,6 +122022,9 @@ your ynoxinuls
 %%%%
 {one}@num@ potions of enlightenment
 @num@ зелье просветления
+%%%%
+{one}@num@ potions of expedience
+@num@ зелье неудержимого натиска
 %%%%
 {one}@num@ potions of experience
 @num@ зелье опыта
@@ -120382,6 +122257,9 @@ your ynoxinuls
 {one}@num@ scrolls of fog
 @num@ свиток тумана
 %%%%
+{one}@num@ scrolls of frog
+@num@ свиток лягушки
+%%%%
 {one}@num@ scrolls of identify
 @num@ свиток опознания
 %%%%
@@ -120390,6 +122268,9 @@ your ynoxinuls
 %%%%
 {one}@num@ scrolls of noise
 @num@ свиток шума
+%%%%
+{one}@num@ scrolls of plinking
+@num@ свиток обстрела камешками
 %%%%
 {one}@num@ scrolls of poison
 @num@ свиток яда
@@ -120766,6 +122647,12 @@ your ynoxinuls
 {prep_few}@num@ Blorkula the Orculas
 @num@ Блоркулах Оркулах
 %%%%
+{prep_few}@num@ Boreal Bulwarks
+@num@ Северных оплотах
+%%%%
+{prep_few}@num@ Boreases
+@num@ Бореях
+%%%%
 {prep_few}@num@ Brimstone Fiends
 @num@ серных исчадиях
 %%%%
@@ -121048,6 +122935,9 @@ your ynoxinuls
 {prep_few}@num@ blizzard demons
 @num@ демонах метели
 %%%%
+{prep_few}@num@ bone dragon armours
+@num@ доспехах костяного дракона
+%%%%
 {prep_few}@num@ bone dragons
 @num@ костяных драконах
 %%%%
@@ -121275,6 +123165,9 @@ your ynoxinuls
 %%%%
 {prep_few}@num@ chain mails
 @num@ кольчугах
+%%%%
+{prep_few}@num@ chaos battleshapes
+@num@ боевых многогранниках хаоса
 %%%%
 {prep_few}@num@ cloaks
 @num@ плащах
@@ -121726,6 +123619,9 @@ your ynoxinuls
 {prep_few}@num@ mana vipers
 @num@ мановых гадюках
 %%%%
+{prep_few}@num@ mannequins
+@num@ манекенах
+%%%%
 {prep_few}@num@ martyred shades
 @num@ тенях мучеников
 %%%%
@@ -121888,6 +123784,9 @@ your ynoxinuls
 {prep_few}@num@ potions of berserk rage
 @num@ зельях ярости
 %%%%
+{prep_few}@num@ potions of berserk sage
+@num@ зельях мудреца-берсерка
+%%%%
 {prep_few}@num@ potions of blood
 @num@ зельях крови
 %%%%
@@ -121902,6 +123801,9 @@ your ynoxinuls
 %%%%
 {prep_few}@num@ potions of enlightenment
 @num@ зельях просветления
+%%%%
+{prep_few}@num@ potions of expedience
+@num@ зельях неудержимого натиска
 %%%%
 {prep_few}@num@ potions of experience
 @num@ зельях опыта
@@ -122134,6 +124036,9 @@ your ynoxinuls
 {prep_few}@num@ scrolls of fog
 @num@ свитках тумана
 %%%%
+{prep_few}@num@ scrolls of frog
+@num@ свитках лягушки
+%%%%
 {prep_few}@num@ scrolls of identify
 @num@ свитках опознания
 %%%%
@@ -122142,6 +124047,9 @@ your ynoxinuls
 %%%%
 {prep_few}@num@ scrolls of noise
 @num@ свитках шума
+%%%%
+{prep_few}@num@ scrolls of plinking
+@num@ свитках обстрела камешками
 %%%%
 {prep_few}@num@ scrolls of poison
 @num@ свитках яда
@@ -122518,6 +124426,12 @@ your ynoxinuls
 {prep_many}@num@ Blorkula the Orculas
 @num@ Блоркулах Оркулах
 %%%%
+{prep_many}@num@ Boreal Bulwarks
+@num@ Северных оплотах
+%%%%
+{prep_many}@num@ Boreases
+@num@ Бореях
+%%%%
 {prep_many}@num@ Brimstone Fiends
 @num@ серных исчадиях
 %%%%
@@ -122800,6 +124714,9 @@ your ynoxinuls
 {prep_many}@num@ blizzard demons
 @num@ демонах метели
 %%%%
+{prep_many}@num@ bone dragon armours
+@num@ доспехах костяного дракона
+%%%%
 {prep_many}@num@ bone dragons
 @num@ костяных драконах
 %%%%
@@ -123027,6 +124944,9 @@ your ynoxinuls
 %%%%
 {prep_many}@num@ chain mails
 @num@ кольчугах
+%%%%
+{prep_many}@num@ chaos battleshapes
+@num@ боевых многогранниках хаоса
 %%%%
 {prep_many}@num@ cloaks
 @num@ плащах
@@ -123478,6 +125398,9 @@ your ynoxinuls
 {prep_many}@num@ mana vipers
 @num@ мановых гадюках
 %%%%
+{prep_many}@num@ mannequins
+@num@ манекенах
+%%%%
 {prep_many}@num@ martyred shades
 @num@ тенях мучеников
 %%%%
@@ -123640,6 +125563,9 @@ your ynoxinuls
 {prep_many}@num@ potions of berserk rage
 @num@ зельях ярости
 %%%%
+{prep_many}@num@ potions of berserk sage
+@num@ зельях мудреца-берсерка
+%%%%
 {prep_many}@num@ potions of blood
 @num@ зельях крови
 %%%%
@@ -123654,6 +125580,9 @@ your ynoxinuls
 %%%%
 {prep_many}@num@ potions of enlightenment
 @num@ зельях просветления
+%%%%
+{prep_many}@num@ potions of expedience
+@num@ зельях неудержимого натиска
 %%%%
 {prep_many}@num@ potions of experience
 @num@ зельях опыта
@@ -123886,6 +125815,9 @@ your ynoxinuls
 {prep_many}@num@ scrolls of fog
 @num@ свитках тумана
 %%%%
+{prep_many}@num@ scrolls of frog
+@num@ свитках лягушки
+%%%%
 {prep_many}@num@ scrolls of identify
 @num@ свитках опознания
 %%%%
@@ -123894,6 +125826,9 @@ your ynoxinuls
 %%%%
 {prep_many}@num@ scrolls of noise
 @num@ свитках шума
+%%%%
+{prep_many}@num@ scrolls of plinking
+@num@ свитках обстрела камешками
 %%%%
 {prep_many}@num@ scrolls of poison
 @num@ свитках яда
@@ -124270,6 +126205,12 @@ your ynoxinuls
 {prep_one}@num@ Blorkula the Orculas
 @num@ Блоркуле Оркуле
 %%%%
+{prep_one}@num@ Boreal Bulwarks
+@num@ Северном оплоте
+%%%%
+{prep_one}@num@ Boreases
+@num@ Борее
+%%%%
 {prep_one}@num@ Brimstone Fiends
 @num@ серном исчадии
 %%%%
@@ -124552,6 +126493,9 @@ your ynoxinuls
 {prep_one}@num@ blizzard demons
 @num@ демоне метели
 %%%%
+{prep_one}@num@ bone dragon armours
+@num@ доспехе костяного дракона
+%%%%
 {prep_one}@num@ bone dragons
 @num@ костяном драконе
 %%%%
@@ -124779,6 +126723,9 @@ your ynoxinuls
 %%%%
 {prep_one}@num@ chain mails
 @num@ кольчуге
+%%%%
+{prep_one}@num@ chaos battleshapes
+@num@ боевом многограннике хаоса
 %%%%
 {prep_one}@num@ cloaks
 @num@ плаще
@@ -125230,6 +127177,9 @@ your ynoxinuls
 {prep_one}@num@ mana vipers
 @num@ мановой гадюке
 %%%%
+{prep_one}@num@ mannequins
+@num@ манекене
+%%%%
 {prep_one}@num@ martyred shades
 @num@ тени мученика
 %%%%
@@ -125392,6 +127342,9 @@ your ynoxinuls
 {prep_one}@num@ potions of berserk rage
 @num@ зелье ярости
 %%%%
+{prep_one}@num@ potions of berserk sage
+@num@ зелье мудреца-берсерка
+%%%%
 {prep_one}@num@ potions of blood
 @num@ зелье крови
 %%%%
@@ -125406,6 +127359,9 @@ your ynoxinuls
 %%%%
 {prep_one}@num@ potions of enlightenment
 @num@ зелье просветления
+%%%%
+{prep_one}@num@ potions of expedience
+@num@ зелье неудержимого натиска
 %%%%
 {prep_one}@num@ potions of experience
 @num@ зелье опыта
@@ -125638,6 +127594,9 @@ your ynoxinuls
 {prep_one}@num@ scrolls of fog
 @num@ свитке тумана
 %%%%
+{prep_one}@num@ scrolls of frog
+@num@ свитке лягушки
+%%%%
 {prep_one}@num@ scrolls of identify
 @num@ свитке опознания
 %%%%
@@ -125646,6 +127605,9 @@ your ynoxinuls
 %%%%
 {prep_one}@num@ scrolls of noise
 @num@ свитке шума
+%%%%
+{prep_one}@num@ scrolls of plinking
+@num@ свитке обстрела камешками
 %%%%
 {prep_one}@num@ scrolls of poison
 @num@ свитке яда
@@ -126040,6 +128002,18 @@ your ynoxinuls
 {prep}Blorkula the Orculas
 {pl}Блоркулах Оркулах
 %%%%
+{prep}Boreal Bulwark
+{m}Северном оплоте
+%%%%
+{prep}Boreal Bulwarks
+{pl}Северных оплотах
+%%%%
+{prep}Boreas
+{m}Борее
+%%%%
+{prep}Boreases
+{pl}Бореях
+%%%%
 {prep}Brimstone Fiend
 {n}серном исчадии
 %%%%
@@ -126388,6 +128362,12 @@ your ynoxinuls
 {prep}a Blorkula the Orcula
 {m}Блоркуле Оркуле
 %%%%
+{prep}a Boreal Bulwark
+{m}Северном оплоте
+%%%%
+{prep}a Boreas
+{m}Борее
+%%%%
 {prep}a Brimstone Fiend
 {n}серном исчадии
 %%%%
@@ -126673,6 +128653,9 @@ your ynoxinuls
 {prep}a bone dragon
 {m}костяном драконе
 %%%%
+{prep}a bone dragon armour
+{m}доспехе костяного дракона
+%%%%
 {prep}a book of Air
 {f}книге воздуха
 %%%%
@@ -126897,6 +128880,9 @@ your ynoxinuls
 %%%%
 {prep}a chain mail
 {f}кольчуге
+%%%%
+{prep}a chaos battleshape
+{m}боевом многограннике хаоса
 %%%%
 {prep}a cloak
 {m}плаще
@@ -127348,6 +129334,9 @@ your ynoxinuls
 {prep}a mana viper
 {f}мановой гадюке
 %%%%
+{prep}a mannequin
+{m}манекене
+%%%%
 {prep}a martyred shade
 {f}тени мученика
 %%%%
@@ -127510,6 +129499,9 @@ your ynoxinuls
 {prep}a potion of berserk rage
 {n}зелье ярости
 %%%%
+{prep}a potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
 {prep}a potion of blood
 {n}зелье крови
 %%%%
@@ -127524,6 +129516,9 @@ your ynoxinuls
 %%%%
 {prep}a potion of enlightenment
 {n}зелье просветления
+%%%%
+{prep}a potion of expedience
+{n}зелье неудержимого натиска
 %%%%
 {prep}a potion of experience
 {n}зелье опыта
@@ -127756,6 +129751,9 @@ your ynoxinuls
 {prep}a scroll of fog
 {m}свитке тумана
 %%%%
+{prep}a scroll of frog
+{m}свитке лягушки
+%%%%
 {prep}a scroll of identify
 {m}свитке опознания
 %%%%
@@ -127764,6 +129762,9 @@ your ynoxinuls
 %%%%
 {prep}a scroll of noise
 {m}свитке шума
+%%%%
+{prep}a scroll of plinking
+{m}свитке обстрела камешками
 %%%%
 {prep}a scroll of poison
 {m}свитке яда
@@ -128227,6 +130228,12 @@ your ynoxinuls
 {prep}an Blorkula the Orcula
 {m}Блоркуле Оркуле
 %%%%
+{prep}an Boreal Bulwark
+{m}Северном оплоте
+%%%%
+{prep}an Boreas
+{m}Борее
+%%%%
 {prep}an Brimstone Fiend
 {n}серном исчадии
 %%%%
@@ -128512,6 +130519,9 @@ your ynoxinuls
 {prep}an bone dragon
 {m}костяном драконе
 %%%%
+{prep}an bone dragon armour
+{m}доспехе костяного дракона
+%%%%
 {prep}an book of Air
 {f}книге воздуха
 %%%%
@@ -128736,6 +130746,9 @@ your ynoxinuls
 %%%%
 {prep}an chain mail
 {f}кольчуге
+%%%%
+{prep}an chaos battleshape
+{m}боевом многограннике хаоса
 %%%%
 {prep}an cloak
 {m}плаще
@@ -129187,6 +131200,9 @@ your ynoxinuls
 {prep}an mana viper
 {f}мановой гадюке
 %%%%
+{prep}an mannequin
+{m}манекене
+%%%%
 {prep}an martyred shade
 {f}тени мученика
 %%%%
@@ -129349,6 +131365,9 @@ your ynoxinuls
 {prep}an potion of berserk rage
 {n}зелье ярости
 %%%%
+{prep}an potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
 {prep}an potion of blood
 {n}зелье крови
 %%%%
@@ -129363,6 +131382,9 @@ your ynoxinuls
 %%%%
 {prep}an potion of enlightenment
 {n}зелье просветления
+%%%%
+{prep}an potion of expedience
+{n}зелье неудержимого натиска
 %%%%
 {prep}an potion of experience
 {n}зелье опыта
@@ -129595,6 +131617,9 @@ your ynoxinuls
 {prep}an scroll of fog
 {m}свитке тумана
 %%%%
+{prep}an scroll of frog
+{m}свитке лягушки
+%%%%
 {prep}an scroll of identify
 {m}свитке опознания
 %%%%
@@ -129603,6 +131628,9 @@ your ynoxinuls
 %%%%
 {prep}an scroll of noise
 {m}свитке шума
+%%%%
+{prep}an scroll of plinking
+{m}свитке обстрела камешками
 %%%%
 {prep}an scroll of poison
 {m}свитке яда
@@ -130105,6 +132133,12 @@ your ynoxinuls
 {prep}bone dragon
 {m}костяном драконе
 %%%%
+{prep}bone dragon armour
+{m}доспехе костяного дракона
+%%%%
+{prep}bone dragon armours
+{pl}доспехах костяного дракона
+%%%%
 {prep}bone dragons
 {pl}костяных драконах
 %%%%
@@ -130557,6 +132591,12 @@ your ynoxinuls
 %%%%
 {prep}chain mails
 {pl}кольчугах
+%%%%
+{prep}chaos battleshape
+{m}боевом многограннике хаоса
+%%%%
+{prep}chaos battleshapes
+{pl}боевых многогранниках хаоса
 %%%%
 {prep}cloak
 {m}плаще
@@ -131443,6 +133483,12 @@ your ynoxinuls
 {prep}mana vipers
 {pl}мановых гадюках
 %%%%
+{prep}mannequin
+{m}манекене
+%%%%
+{prep}mannequins
+{pl}манекенах
+%%%%
 {prep}martyred shade
 {f}тени мученика
 %%%%
@@ -131746,6 +133792,9 @@ your ynoxinuls
 {prep}potion of berserk rage
 {n}зелье ярости
 %%%%
+{prep}potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
 {prep}potion of blood
 {n}зелье крови
 %%%%
@@ -131760,6 +133809,9 @@ your ynoxinuls
 %%%%
 {prep}potion of enlightenment
 {n}зелье просветления
+%%%%
+{prep}potion of expedience
+{n}зелье неудержимого натиска
 %%%%
 {prep}potion of experience
 {n}зелье опыта
@@ -131806,6 +133858,9 @@ your ynoxinuls
 {prep}potions of berserk rage
 {pl}зельях ярости
 %%%%
+{prep}potions of berserk sage
+{pl}зельях мудреца-берсерка
+%%%%
 {prep}potions of blood
 {pl}зельях крови
 %%%%
@@ -131820,6 +133875,9 @@ your ynoxinuls
 %%%%
 {prep}potions of enlightenment
 {pl}зельях просветления
+%%%%
+{prep}potions of expedience
+{pl}зельях неудержимого натиска
 %%%%
 {prep}potions of experience
 {pl}зельях опыта
@@ -132214,6 +134272,9 @@ your ynoxinuls
 {prep}scroll of fog
 {m}свитке тумана
 %%%%
+{prep}scroll of frog
+{m}свитке лягушки
+%%%%
 {prep}scroll of identify
 {m}свитке опознания
 %%%%
@@ -132222,6 +134283,9 @@ your ynoxinuls
 %%%%
 {prep}scroll of noise
 {m}свитке шума
+%%%%
+{prep}scroll of plinking
+{m}свитке обстрела камешками
 %%%%
 {prep}scroll of poison
 {m}свитке яда
@@ -132274,6 +134338,9 @@ your ynoxinuls
 {prep}scrolls of fog
 {pl}свитках тумана
 %%%%
+{prep}scrolls of frog
+{pl}свитках лягушки
+%%%%
 {prep}scrolls of identify
 {pl}свитках опознания
 %%%%
@@ -132282,6 +134349,9 @@ your ynoxinuls
 %%%%
 {prep}scrolls of noise
 {pl}свитках шума
+%%%%
+{prep}scrolls of plinking
+{pl}свитках обстрела камешками
 %%%%
 {prep}scrolls of poison
 {pl}свитках яда
@@ -132654,6 +134724,18 @@ your ynoxinuls
 %%%%
 {prep}the Blorkula the Orculas
 {pl}Блоркулах Оркулах
+%%%%
+{prep}the Boreal Bulwark
+{m}Северном оплоте
+%%%%
+{prep}the Boreal Bulwarks
+{pl}Северных оплотах
+%%%%
+{prep}the Boreas
+{m}Борее
+%%%%
+{prep}the Boreases
+{pl}Бореях
 %%%%
 {prep}the Brimstone Fiend
 {n}серном исчадии
@@ -133216,6 +135298,12 @@ your ynoxinuls
 {prep}the bone dragon
 {m}костяном драконе
 %%%%
+{prep}the bone dragon armour
+{m}доспехе костяного дракона
+%%%%
+{prep}the bone dragon armours
+{pl}доспехах костяного дракона
+%%%%
 {prep}the bone dragons
 {pl}костяных драконах
 %%%%
@@ -133668,6 +135756,12 @@ your ynoxinuls
 %%%%
 {prep}the chain mails
 {pl}кольчугах
+%%%%
+{prep}the chaos battleshape
+{m}боевом многограннике хаоса
+%%%%
+{prep}the chaos battleshapes
+{pl}боевых многогранниках хаоса
 %%%%
 {prep}the cloak
 {m}плаще
@@ -134554,6 +136648,12 @@ your ynoxinuls
 {prep}the mana vipers
 {pl}мановых гадюках
 %%%%
+{prep}the mannequin
+{m}манекене
+%%%%
+{prep}the mannequins
+{pl}манекенах
+%%%%
 {prep}the martyred shade
 {f}тени мученика
 %%%%
@@ -134857,6 +136957,9 @@ your ynoxinuls
 {prep}the potion of berserk rage
 {n}зелье ярости
 %%%%
+{prep}the potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
 {prep}the potion of blood
 {n}зелье крови
 %%%%
@@ -134871,6 +136974,9 @@ your ynoxinuls
 %%%%
 {prep}the potion of enlightenment
 {n}зелье просветления
+%%%%
+{prep}the potion of expedience
+{n}зелье неудержимого натиска
 %%%%
 {prep}the potion of experience
 {n}зелье опыта
@@ -134917,6 +137023,9 @@ your ynoxinuls
 {prep}the potions of berserk rage
 {pl}зельях ярости
 %%%%
+{prep}the potions of berserk sage
+{pl}зельях мудреца-берсерка
+%%%%
 {prep}the potions of blood
 {pl}зельях крови
 %%%%
@@ -134931,6 +137040,9 @@ your ynoxinuls
 %%%%
 {prep}the potions of enlightenment
 {pl}зельях просветления
+%%%%
+{prep}the potions of expedience
+{pl}зельях неудержимого натиска
 %%%%
 {prep}the potions of experience
 {pl}зельях опыта
@@ -135325,6 +137437,9 @@ your ynoxinuls
 {prep}the scroll of fog
 {m}свитке тумана
 %%%%
+{prep}the scroll of frog
+{m}свитке лягушки
+%%%%
 {prep}the scroll of identify
 {m}свитке опознания
 %%%%
@@ -135333,6 +137448,9 @@ your ynoxinuls
 %%%%
 {prep}the scroll of noise
 {m}свитке шума
+%%%%
+{prep}the scroll of plinking
+{m}свитке обстрела камешками
 %%%%
 {prep}the scroll of poison
 {m}свитке яда
@@ -135385,6 +137503,9 @@ your ynoxinuls
 {prep}the scrolls of fog
 {pl}свитках тумана
 %%%%
+{prep}the scrolls of frog
+{pl}свитках лягушки
+%%%%
 {prep}the scrolls of identify
 {pl}свитках опознания
 %%%%
@@ -135393,6 +137514,9 @@ your ynoxinuls
 %%%%
 {prep}the scrolls of noise
 {pl}свитках шума
+%%%%
+{prep}the scrolls of plinking
+{pl}свитках обстрела камешками
 %%%%
 {prep}the scrolls of poison
 {pl}свитках яда
@@ -136438,6 +138562,18 @@ your ynoxinuls
 {prep}your Blorkula the Orculas
 {pl}Блоркулах Оркулах
 %%%%
+{prep}your Boreal Bulwark
+{m}Северном оплоте
+%%%%
+{prep}your Boreal Bulwarks
+{pl}Северных оплотах
+%%%%
+{prep}your Boreas
+{m}Борее
+%%%%
+{prep}your Boreases
+{pl}Бореях
+%%%%
 {prep}your Brimstone Fiend
 {n}серном исчадии
 %%%%
@@ -136999,6 +139135,12 @@ your ynoxinuls
 {prep}your bone dragon
 {m}костяном драконе
 %%%%
+{prep}your bone dragon armour
+{m}доспехе костяного дракона
+%%%%
+{prep}your bone dragon armours
+{pl}доспехах костяного дракона
+%%%%
 {prep}your bone dragons
 {pl}костяных драконах
 %%%%
@@ -137451,6 +139593,12 @@ your ynoxinuls
 %%%%
 {prep}your chain mails
 {pl}кольчугах
+%%%%
+{prep}your chaos battleshape
+{m}боевом многограннике хаоса
+%%%%
+{prep}your chaos battleshapes
+{pl}боевых многогранниках хаоса
 %%%%
 {prep}your cloak
 {m}плаще
@@ -138337,6 +140485,12 @@ your ynoxinuls
 {prep}your mana vipers
 {pl}мановых гадюках
 %%%%
+{prep}your mannequin
+{m}манекене
+%%%%
+{prep}your mannequins
+{pl}манекенах
+%%%%
 {prep}your martyred shade
 {f}тени мученика
 %%%%
@@ -138640,6 +140794,9 @@ your ynoxinuls
 {prep}your potion of berserk rage
 {n}зелье ярости
 %%%%
+{prep}your potion of berserk sage
+{n}зелье мудреца-берсерка
+%%%%
 {prep}your potion of blood
 {n}зелье крови
 %%%%
@@ -138654,6 +140811,9 @@ your ynoxinuls
 %%%%
 {prep}your potion of enlightenment
 {n}зелье просветления
+%%%%
+{prep}your potion of expedience
+{n}зелье неудержимого натиска
 %%%%
 {prep}your potion of experience
 {n}зелье опыта
@@ -138700,6 +140860,9 @@ your ynoxinuls
 {prep}your potions of berserk rage
 {pl}зельях ярости
 %%%%
+{prep}your potions of berserk sage
+{pl}зельях мудреца-берсерка
+%%%%
 {prep}your potions of blood
 {pl}зельях крови
 %%%%
@@ -138714,6 +140877,9 @@ your ynoxinuls
 %%%%
 {prep}your potions of enlightenment
 {pl}зельях просветления
+%%%%
+{prep}your potions of expedience
+{pl}зельях неудержимого натиска
 %%%%
 {prep}your potions of experience
 {pl}зельях опыта
@@ -139108,6 +141274,9 @@ your ynoxinuls
 {prep}your scroll of fog
 {m}свитке тумана
 %%%%
+{prep}your scroll of frog
+{m}свитке лягушки
+%%%%
 {prep}your scroll of identify
 {m}свитке опознания
 %%%%
@@ -139116,6 +141285,9 @@ your ynoxinuls
 %%%%
 {prep}your scroll of noise
 {m}свитке шума
+%%%%
+{prep}your scroll of plinking
+{m}свитке обстрела камешками
 %%%%
 {prep}your scroll of poison
 {m}свитке яда
@@ -139168,6 +141340,9 @@ your ynoxinuls
 {prep}your scrolls of fog
 {pl}свитках тумана
 %%%%
+{prep}your scrolls of frog
+{pl}свитках лягушки
+%%%%
 {prep}your scrolls of identify
 {pl}свитках опознания
 %%%%
@@ -139176,6 +141351,9 @@ your ynoxinuls
 %%%%
 {prep}your scrolls of noise
 {pl}свитках шума
+%%%%
+{prep}your scrolls of plinking
+{pl}свитках обстрела камешками
 %%%%
 {prep}your scrolls of poison
 {pl}свитках яда

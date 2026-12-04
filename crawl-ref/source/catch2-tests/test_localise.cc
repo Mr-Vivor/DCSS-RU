@@ -4,6 +4,7 @@
 #include "database.h"
 #include "artefact.h"
 #include "ability.h"
+#include "attack.h"
 #include "clua.h"
 #include "command.h"
 #include "describe.h"
@@ -33,11 +34,13 @@
 #include "religion.h"
 #include "skill-menu.h"
 #include "stringutil.h"
+#include "status.h"
 #include "travel.h"
 #include "spl-cast.h"
 #include "spl-util.h"
 #include "unicode.h"
 #include "unwind.h"
+#include "xom.h"
 
 namespace
 {
@@ -260,6 +263,27 @@ TEST_CASE("Russian apostle cards translate before formatting and wrapping", "[lo
     CHECK(english.find("**Available to recruit**") != string::npos);
     CHECK(english.find("HP: 123") != string::npos);
     CHECK(english.find("Scorch") != string::npos);
+    Options.language = lang_t::RU;
+}
+
+TEST_CASE("Stable release block events and Xom rainbow labels keep Russian text", "[localise][single-file]")
+{
+    russian_localisation language;
+    CHECK(block_event_string(&you, "the magic dart", false)
+          == "Вы блокируете атаку: магический дротик.");
+    CHECK(block_event_string(&you, "the arrow", true)
+          == "Вы блокируете и отражаете атаку: стрела!");
+
+    unwind_var<int> blessing(you.attribute[ATTR_XOM_BLESSING], XOM_BLESSING_PROTEAN);
+    status_info info;
+    REQUIRE(fill_status_info(STATUS_XOM_BLESSING, info));
+    CHECK(formatted_string::parse_string(info.light_text_formatted).tostring() == "Изменчивость");
+    CHECK(info.light_text_formatted.find("<red>") != string::npos);
+
+    Options.language = lang_t::EN;
+    CHECK(block_event_string(&you, "the arrow", true).find("reflect it back!") != string::npos);
+    REQUIRE(fill_status_info(STATUS_XOM_BLESSING, info));
+    CHECK(formatted_string::parse_string(info.light_text_formatted).tostring() == "Protean");
     Options.language = lang_t::RU;
 }
 
@@ -998,7 +1022,7 @@ TEST_CASE("Russian ability costs preserve resources, failure costs and raw abili
     CHECK(get_ability_desc(ABIL_EVOKE_TURN_INVISIBLE).find("Затраты способности: нет.") == string::npos);
     CHECK(get_ability_desc(ABIL_IMBUE_SERVITOR).find("после некоторой подготовки") != string::npos);
     CHECK(get_ability_desc(ABIL_RU_SACRIFICE_HAND).find("Жертвы необратимы.") != string::npos);
-    CHECK(get_ability_desc(ABIL_GOZAG_POTION_PETITION).find("Золото: ") != string::npos);
+    CHECK(get_ability_desc(ABIL_GOZAG_PURCHASE_BLESSING).find("Золото: ") != string::npos);
     CHECK(get_ability_desc(ABIL_USKAYAW_STOMP).find("текущего здоровья цели") != string::npos);
     const talent tal = { ABIL_OKAWARU_FINESSE, 'b', 0, true };
     CHECK(strwidth(describe_talent(tal)) <= 76);

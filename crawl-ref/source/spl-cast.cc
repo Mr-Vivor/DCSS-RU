@@ -86,6 +86,7 @@
 #include "unwind.h"
 #include "view.h"
 #include "viewchar.h" // stringize_glyph
+#include "xom.h"
 
 static int _spell_enhancement(spell_type spell);
 static int _apply_enhancement(const int initial_power,
@@ -576,6 +577,10 @@ int raw_spell_fail(spell_type spell, bool enkindled, bool include_temp)
  */
 int calc_spell_power(spell_type spell)
 {
+    // Eisegesis completely ignores your skills and other bonuses
+    if (you.chaos_eisegesis)
+        return 15 + you.experience_level * 5;
+
     int power = _skill_power(spell);
 
     if (you.divine_exegesis)
@@ -1146,6 +1151,9 @@ void do_post_spellcast_effects(spell_type spell)
     if (you.props.exists(BATTLESPHERE_KEY) && battlesphere_can_mirror(spell))
         trigger_battlesphere(&you);
 
+    if (you.props.exists(CHAOS_BATTLESHAPE_KEY))
+        trigger_chaos_battleshape_spell(spell_difficulty(spell));
+
     if (will_have_passive(passive_t::shadow_spells))
         dithmenos_shadow_spell(spell);
 
@@ -1358,8 +1366,7 @@ unique_ptr<targeter> find_spell_targeter(spell_type spell, int pow, int range)
         return make_unique<targeter_beam>(&you, range, ZAP_HURL_TORCHLIGHT,
                                           spell, pow, 1, 1);
     case SPELL_MEPHITIC_CLOUD:
-        return make_unique<targeter_beam>(&you, range, ZAP_MEPHITIC, spell, pow,
-                                          pow >= 100 ? 1 : 0, 1);
+        return make_unique<targeter_mephitic>(&you, range, pow);
     case SPELL_RUST_BREATH:
         return make_unique<targeter_beam>(&you, 4, ZAP_RUST_BREATH, spell, pow,
                                           pow >= 25 ? 2 : 1, 2);
@@ -1386,9 +1393,7 @@ unique_ptr<targeter> find_spell_targeter(spell_type spell, int pow, int range)
     case SPELL_VIOLENT_UNRAVELLING:
         return make_unique<targeter_unravelling>();
     case SPELL_INFESTATION:
-        return make_unique<targeter_smite>(&you, range, 2, 2, true, false, true,
-                                           [](const coord_def& p) -> bool {
-                                              return you.pos() != p; });
+        return make_unique<targeter_infestation>(range);
     case SPELL_PASSWALL:
         return make_unique<targeter_passwall>(range);
     case SPELL_DIG:
@@ -1431,6 +1436,7 @@ unique_ptr<targeter> find_spell_targeter(spell_type spell, int pow, int range)
     case SPELL_FROZEN_RAMPARTS:
         return make_unique<targeter_walls>(&you, find_ramparts_walls());
     case SPELL_DISPERSAL:
+        return make_unique<targeter_dispersal>(&you, range);
     case SPELL_DISJUNCTION:
     case SPELL_GLOOM:
         return make_unique<targeter_maybe_radius>(&you, LOS_SOLID_SEE, range,
@@ -1867,8 +1873,11 @@ static vector<string> _desc_mercury_weak_chance(const monster_info& mi)
                             get_mercury_weaken_chance(mi.hd))};
 }
 
-static vector<string> _desc_warp_space_chance(int pow)
+static vector<string> _desc_warp_space_chance(const monster_info& mi, int pow)
 {
+    if (mi.is(MB_NO_TELE))
+        return vector<string>{localise_in_context("spell-target-hint", "immune to blinking")};
+
     return vector<string>{make_stringf(localise("chance to blink: %d%%").c_str(),
                             get_warp_space_chance(pow))};
 }
@@ -1943,8 +1952,8 @@ static vector<string> _desc_rimeblight_valid(const monster_info& mi)
 static vector<string> _desc_dispersal_chance(const monster_info& mi, int pow)
 {
     const int wl = mi.willpower();
-    if (mons_class_is_stationary(mi.type))
-        return vector<string>{localise_in_context("spell-target-hint", "stationary")};
+    if (mi.is(MB_NO_TELE))
+        return vector<string>{localise_in_context("spell-target-hint", "immune to dispersal")};
 
     if (wl == WILL_INVULN)
         return vector<string>{localise_in_context("spell-target-hint", "will blink")};
@@ -1957,7 +1966,8 @@ static vector<string> _desc_enfeeble_chance(const monster_info& mi, int pow)
 {
     vector<string> base_effects;
     vector<string> all_effects;
-    const int wl = mi.willpower();
+    int wl = mi.willpower();
+    wl = apply_willpower_bypass(you, wl);
 
     if (!mi.is(MB_NO_ATTACKS))
         base_effects.push_back(localise_in_context("enfeeble-effect", "inflict weakness"));
@@ -2042,6 +2052,15 @@ vector<string> desc_wl_success_chance(const monster_info& mi, int pow,
     return descs;
 }
 
+static vector<string> _desc_teleport_other_chance(const monster_info& mi,
+                                                  int pow, targeter* hitfunc)
+{
+    if (mi.is(MB_NO_TELE))
+        return vector<string>{"immune to teleportation"};
+
+    return desc_wl_success_chance(mi, pow, hitfunc);
+}
+
 static vector<string> _desc_beckoning_valid(const monster_info& mi)
 {
     if (!can_beckon(mi))
@@ -2098,6 +2117,11 @@ desc_filter targeter_addl_desc(spell_type spell, int powc, spell_flags flags,
 
         if (spell == SPELL_ENFEEBLE)
             return bind(_desc_enfeeble_chance, placeholders::_1, eff_pow);
+        else if (spell == SPELL_TELEPORT_OTHER)
+        {
+            return bind(_desc_teleport_other_chance, placeholders::_1, eff_pow,
+                        hitfunc);
+        }
         else
             return bind(desc_wl_success_chance, placeholders::_1, eff_pow,
                         hitfunc);
@@ -2138,7 +2162,7 @@ desc_filter targeter_addl_desc(spell_type spell, int powc, spell_flags flags,
         case SPELL_MERCURY_ARROW:
             return _desc_mercury_weak_chance;
         case SPELL_WARP_SPACE:
-            return bind(_desc_warp_space_chance, powc);
+            return bind(_desc_warp_space_chance, placeholders::_1, powc);
         case SPELL_BECKONING:
             return bind(_desc_beckoning_valid, placeholders::_1);
         default:
@@ -2446,6 +2470,9 @@ spret your_spells(spell_type spell, int powc, bool actual_spell,
 
         if (enkindled && --you.props[ENKINDLE_CHARGES_KEY].get_int() == 0)
             end_enkindled_status();
+
+        if (god == GOD_NO_GOD)
+            xom_end_disguise();
 
         return spret::success;
     }
@@ -3224,6 +3251,11 @@ static dice_def _spell_damage(spell_type spell, int power)
     return zap_damage(zap, power, false, false);
 }
 
+static bool _at_max_spell_power(spell_type spell)
+{
+    return calc_spell_power(spell) >= spell_power_cap(spell);
+}
+
 string spell_max_damage_string(spell_type spell)
 {
     switch (spell)
@@ -3244,11 +3276,9 @@ string spell_max_damage_string(spell_type spell)
     }
     // Only show a distinct max damage string if we're not at max power
     // already. Otherwise, it's redundant!
-    const int pow = calc_spell_power(spell);
-    const int max_pow = spell_power_cap(spell);
-    if (pow >= max_pow)
+    if (_at_max_spell_power(spell))
         return "";
-    return spell_damage_string(spell, false, max_pow);
+    return spell_damage_string(spell, false, spell_power_cap(spell));
 }
 
 string spell_damage_string(spell_type spell, bool evoked, int pow, bool terse)
@@ -3352,6 +3382,57 @@ string spell_damage_string(spell_type spell, bool evoked, int pow, bool terse)
     return dam_str;
 }
 
+pair<string, string> effect_description(spell_type spell, bool evoked, int pow,
+                                        bool terse)
+{
+    if (pow == -1)
+        pow = evoked ? wand_power(spell) : calc_spell_power(spell);
+    switch (spell)
+    {
+    case SPELL_BLINK:
+        return make_pair("Cooldown", blink_cooldown_description(pow)
+                                     + (terse ? "" : " turns"));
+    case SPELL_BORGNJORS_REVIVIFICATION:
+        return make_pair("Max HP loss",
+                         revivification_loss_description(pow, terse));
+    case SPELL_MAXWELLS_COUPLING:
+        return make_pair("Charge time",
+            maxwells_coupling_charge_description(pow) + (terse ? "" : " turns"));
+    case SPELL_OZOCUBUS_ARMOUR:
+    {
+        double ac_bonus = ice_armour_ac(pow) / 100.0;
+        return make_pair("Bonus AC", make_stringf("%.1f", ac_bonus));
+    }
+    case SPELL_PASSWALL:
+    {
+        double ac_bonus = passwall_ac(pow) / 100.0;
+        return make_pair("Bonus AC",
+                         make_stringf("%.1f", ac_bonus));
+    }
+    case SPELL_PHALANX_BEETLE:
+    {
+        double ac_bonus = phalanx_beetle_barrier_ac(pow) / 100.0;
+        return make_pair("Bonus AC", make_stringf("%.1f", ac_bonus));
+    }
+    case SPELL_PUTREFACTION:
+    {
+        const int hp_loss = player_drain_hp_loss(
+                                putrefaction_drain_amount(pow, false), false);
+        return make_pair("Self drain", make_stringf("~%d%s", hp_loss,
+                                                    terse ? "" : " HP"));
+    }
+    default:
+        return make_pair("", "");
+    }
+}
+
+string spell_max_effect_string(spell_type spell)
+{
+    if (_at_max_spell_power(spell))
+        return "";
+    return effect_description(spell, false, spell_power_cap(spell), true).second;
+}
+
 int spell_acc(spell_type spell)
 {
     const zap_type zap = spell_to_zap(spell);
@@ -3423,7 +3504,7 @@ static const map<spell_type, spell_defence_info> _spell_defences =
     { SPELL_FROZEN_RAMPARTS,
       { ac_type::normal, false, false, false, { BEAM_COLD } } },
     { SPELL_FULSOME_FUSILLADE,
-      { ac_type::normal, false, false, false, {}, "Varies", "Varies" } },
+      { ac_type::normal, false, false, false, {}, "Varies (rF / rC / rElec / rPois)", "AC (50% for electric explosions, 100% otherwise)" } },
     { SPELL_FULMINANT_PRISM, _ac_only },
     { SPELL_GELLS_GAVOTTE, _ac_only },
     { SPELL_GLACIATE,
@@ -3453,13 +3534,81 @@ static const map<spell_type, spell_defence_info> _spell_defences =
     { SPELL_SCORCH,
       { ac_type::normal, false, false, false, { BEAM_FIRE } } },
     { SPELL_SHATTER,
-      { ac_type::normal, false, false, false, {}, "Flying, gelatinous, insubstantial" } },
+      { ac_type::normal, false, false, false, {}, "flying, gelatinous, insubstantial" } },
     { SPELL_SLEETSTRIKE,
       { ac_type::normal, false, false, false, { BEAM_ICE } } },
     { SPELL_THUNDERBOLT,
       { ac_type::half, false, false, false, { BEAM_ELECTRICITY } } },
     { SPELL_WATERSTRIKE,
       { ac_type::normal, false, false, false, { BEAM_WATER } } },
+    { SPELL_FREEZE,
+      { ac_type::none, false, false, false, { BEAM_COLD } } },
+    { SPELL_DRAIN_LIFE,
+      { ac_type::none, false, false, false, { BEAM_NEG } } },
+    { SPELL_DRAINING_GAZE,
+      { ac_type::none, false, false, false, { BEAM_NEG } } },
+    { SPELL_VIOLENT_UNRAVELLING, _ac_only},
+    { SPELL_CLEANSING_FLAME, _ac_only},
+    { SPELL_THROW_ALLY, _ac_only},
+    { SPELL_COMBUSTION_BREATH,
+      { ac_type::normal, false, false, false, { BEAM_FIRE } } },
+    { SPELL_SPIKE_LAUNCHER, _ac_only},
+    { SPELL_CREEPING_FROST,
+      { ac_type::normal, false, false, false, { BEAM_COLD } } },
+    { SPELL_ENTROPIC_WEAVE,
+      { ac_type::none, false, false, false, { BEAM_ACID } } },
+    { SPELL_IGNITE_POISON,
+      { ac_type::none, false, false, false, { BEAM_FIRE } } },
+    { SPELL_MARCH_OF_SORROWS,
+      { ac_type::none, false, false, false, { BEAM_NEG } } },
+    { SPELL_OLGREBS_TOXIC_RADIANCE,
+      { ac_type::none, false, false, false, { BEAM_POISON } } },
+    { SPELL_IOOD,
+      { ac_type::normal, false, true, false, { } } },
+    { SPELL_PYRE_ARROW,
+      { ac_type::none, true, true, false, {}, "rF, insubstantial" } },
+    { SPELL_PYROCLASTIC_SURGE,
+      { ac_type::normal, false, false, false, { BEAM_FIRE } } },
+    { SPELL_FLAMING_CLOUD,
+      { ac_type::normal, false, false, false, { BEAM_FIRE } } },
+    { SPELL_STICKY_FLAME,
+      { ac_type::none, false, false, false, {}, "rF, insubstantial" } },
+    { SPELL_HIBERNATION,
+      { ac_type::none, false, false, true, { BEAM_COLD } } },
+    { SPELL_ENGLACIATION,
+      { ac_type::none, false, false, false, { BEAM_COLD } } },
+    { SPELL_SEISMIC_STOMP,
+      { ac_type::normal, false, false, false, {}, "flying" } },
+    { SPELL_SMITING,
+      { ac_type::none, false, false, false, {} } },
+    { SPELL_BRAIN_BITE,
+      { ac_type::none, false, false, false, {} } },
+    { SPELL_DRAGON_VEINS,
+      { ac_type::normal, false, false, false, {}, "Varies" } },
+    { SPELL_MEPHITIC_CLOUD,
+      { ac_type::none, false, false, false, { BEAM_POISON } } },
+    { SPELL_NOXIOUS_CLOUD,
+      { ac_type::none, false, false, false, { BEAM_POISON } } },
+    { SPELL_NOXIOUS_BREATH,
+      { ac_type::none, false, false, false, { BEAM_POISON } } },
+    { SPELL_FREEZING_CLOUD,
+      { ac_type::none, false, false, false, { BEAM_POISON } } },
+    { SPELL_UPHEAVAL,
+      { ac_type::normal, false, false, false, {}, "Varies (rF (50%) / rC (50%) / none)", "AC (x3 for rubble, x1 otherwise)" } },
+    { SPELL_SPECTRAL_CLOUD, _ac_only },
+    { SPELL_SYMBOL_OF_TORMENT,
+      { ac_type::none, false, false, false, {}, "rNeg (5% per level), rTorment"} },
+    { SPELL_BORGNJORS_VILE_CLUTCH,
+      { ac_type::half, false, false, false, {}} },
+    { SPELL_FASTROOT,
+      { ac_type::half, false, false, false, {}} },
+    { SPELL_GRASPING_ROOTS,
+      { ac_type::half, false, false, false, {}} },
+    { SPELL_POISONOUS_CLOUD,
+      { ac_type::normal, false, false, false, { BEAM_POISON }, "", "AC (initial damage only), EV (initial damage only)" } },
+    { SPELL_RIMEBLIGHT,
+      { ac_type::normal, false, false, false, {}, "rC (50% for explosion, 100% otherwise)",
+                                                  "AC (explosion only)" } },
 };
 
 // Player facing name of the resist for a given beam flavour.
@@ -3474,6 +3623,8 @@ static const char *beam_resist_name(beam_type flavour)
         case BEAM_NEG:         return "rNeg";
         case BEAM_ACID:        return "rCorr";
         case BEAM_STEAM:       return "rSteam";
+        case BEAM_WATER:       return "rDrown";
+        case BEAM_HOLY:        return "rHoly";
         default:               return nullptr;
     }
 }
@@ -3660,7 +3811,7 @@ string spell_range_string(spell_type spell)
 string range_string(int range, int maxrange, int minrange)
 {
     if (range <= 0)
-        return "N/A";
+        return "";
 
     string ret = to_string(range);
     if (maxrange > -1)

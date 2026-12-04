@@ -110,6 +110,7 @@
 | the Shoals | Мелководья |
 | the Realm of Zot | Царство Зота |
 | Realm of Zot | Царство Зота |
+| Arena? | Арена Ксома |
 
 ## gods
 
@@ -546,6 +547,7 @@
 | Sting | Жало |
 | Symbol of Torment | Символ мучений |
 | Berserker Rage | Ярость берсерка |
+| Plinking | Обстрел камешками |
 
 ## items
 
@@ -919,6 +921,10 @@
 | amulet | амулет |
 | amulet of reflection | амулет отражения |
 | amulet of regeneration | амулет регенерации |
+| potion of berserk sage | зелье мудреца-берсерка |
+| potion of expedience | зелье неудержимого натиска |
+| scroll of frog | свиток лягушки |
+| scroll of plinking | свиток обстрела камешками |
 
 ## ability
 
@@ -1079,6 +1085,8 @@
 | Jump | Прыжок |
 | Watery Grave | Водяная могила |
 | Bestial Takedown | Звериный бросок |
+| Chaos Eisegesis | Хаотическое толкование |
+| Purchase Blessing | Покупка благословения |
 
 ## cards
 
@@ -1267,6 +1275,9 @@
 | bone scales | костяная чешуя |
 | Forgewarden's cuirass | кираса Хранителя кузни |
 | Hermit's Pendant | подвеска Отшельника |
+| bone dragon armour | доспех костяного дракона |
+| Boreal Bulwark | Северный оплот |
+| boreal bulwark | Северный оплот |
 
 ## banes
 
@@ -2071,6 +2082,9 @@
 | sulphuric acid blob | сернокислотный сгусток |
 | vault guard captain | капитан стражи Хранилищ |
 | grandmaster elementalist | великий мастер стихий |
+| Boreas | Борей |
+| chaos battleshape | боевой многогранник хаоса |
+| mannequin | манекен |
 
 ## genus
 

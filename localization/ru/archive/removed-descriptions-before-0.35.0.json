@@ -1,0 +1,23 @@
+{
+  "ability": {
+    "Potion Petition ability": {
+      "source_sha256": "b0acbe37bfcfc22760aaba454e244b38143633d3c59fb89e117a56d9e2d3fee3",
+      "text": "Позволяет купить у Гозага действие зелий: предлагаются три набора эффектов с разными ценами. Выбранные эффекты применяются сразу; сами зелья не выдаются, и пить их не требуется.",
+      "context": "Current ability.txt and god-abil.cc; targets, exceptions, skill scaling, delays and permanent sacrifices checked."
+    }
+  },
+  "status": {
+    "Cleave status": {
+      "source_sha256": "13776c7b400502b4947961c0e07f2e8fb9193e6e18f71a252a5ff93e35f9d683",
+      "text": "Ваши атаки в ближнем бою рассекают соседние цели, поражая их все.",
+      "context": "Current status.txt combat restrictions, enchantments, divine powers and shapeshifting. Separate reduced Will from immunity; petrifying from fully petrified; movement speed from attack speed. Heroism boosts combat skills, Finesse attacks; Death Door blocks healing and has recast delay. Slime next successful hit and eligible corporeal victims preserved. Ambrosia regeneration ends with confusion; Dragon Call spends magic per dragon. Contamination is not Strength, Flux equipment restrictions and melee penalty retained. Status lookup keys and all mechanics unchanged."
+    }
+  },
+  "unrand": {
+    "bone scales": {
+      "source_sha256": "80aa4b948de6084bda279bc2d7d0ec43a6c9b2fdc1eeb6c8913db146f9ff870c",
+      "text": "Наполовину сшитое — или распоротое — туловище костяного дракона, превращённое, если так можно выразиться, в поистине жалкий доспех. Острые кости словно пульсируют нежизнью, ожидая приказа нечестивого хозяина.",
+      "context": "Current unrand.txt; lore, names, affected creatures, immunity exceptions and temporary effects checked."
+    }
+  }
+}

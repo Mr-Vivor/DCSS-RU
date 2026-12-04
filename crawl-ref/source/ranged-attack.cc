@@ -182,43 +182,14 @@ bool ranged_attack::handle_phase_attempted()
 void ranged_attack::handle_phase_blocked()
 {
     ASSERT(!ignores_shield());
-    string punctuation = ".";
 
     if (defender->reflection())
-    {
         reflected = true;
-        if (defender->observable())
-        {
-            if (defender_shield && shield_reflects(*defender_shield))
-            {
-                if (Options.language == lang_t::RU && localisation_active())
-                    punctuation = make_stringf(localise_in_context("projectile-impact", " with a shield (%s)").c_str(),
-                        localise(defender_shield->name(DESC_PLAIN)).c_str());
-                else
-                    punctuation = " with " + defender->pronoun(PRONOUN_POSSESSIVE)
-                                  + " " + defender_shield->name(DESC_PLAIN).c_str();
-            }
-            else if (defender->divinely_shielded())
-                punctuation = localise_in_context("projectile-impact", " with a divine shield");
-            else
-                punctuation = localise_in_context("projectile-impact", " with an invisible shield");
-        }
-
-        punctuation += make_stringf(localise_in_context("projectile-impact", "... and %s it back!").c_str(),
-            localise_in_context("projectile-defence-verb", defender->conj_verb("reflect")).c_str());
-    }
     else
         range_used = BEAM_STOP;
 
     if (needs_message)
-    {
-        string message = make_stringf(localise_in_context("projectile-impact", "%s %s the %s").c_str(),
-             localise(defender_name(false)).c_str(),
-             localise_in_context("projectile-defence-verb", defender->conj_verb("block")).c_str(),
-             localise_in_context("beam-name", proj_name).c_str());
-        message += punctuation;
-        mprf("%s", message.c_str());
-    }
+        mpr(block_event_string(defender, make_stringf("the %s", proj_name.c_str()), reflected));
 
     if (!weapon->is_type(OBJ_MISSILES, MI_DART)
         && !weapon->is_type(OBJ_MISSILES, MI_THROWING_NET))
@@ -699,7 +670,7 @@ bool ranged_attack::apply_missile_brand()
     case SPMSL_CURARE:
         obvious_effect = curare_actor(attacker, defender,
                                       proj_name,
-                                      atk_name(DESC_A));
+                                      attacker->name(DESC_A));
         break;
     case SPMSL_CHAOS:
         obvious_effect = chaos_affects_actor(defender, attacker);
